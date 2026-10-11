@@ -1,4 +1,4 @@
-**Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
+**Estado: 14 guiones reproducibles tras sus expedientes, con subtítulos; modelos, voces y animaciones cinematográficas pendientes.**
 
 # Las vidas detrás de las figuras
 

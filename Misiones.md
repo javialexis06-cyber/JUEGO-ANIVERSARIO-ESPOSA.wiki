@@ -6,9 +6,9 @@
 
 [Proyectos por correspondencia: elección de rama y recetas](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Correo)
 
-## Expansión narrativa diseñada
+## Astra: adaptación parcial
 
-217 misiones sin activar todavía en el motor: 36 principales (P01–P24 y F01–F12), 142 personales, 12 secretos originales, 19 encuentros y 8 arcos secundarios elementales. T08 añade un secreto; está contado dentro de esos ocho.
+Hay 36 expedientes de investigación jugables, correspondientes a P01–P24 y F01–F12. Incluyen lecturas, testimonios, decisiones y objetivos respaldados por el motor. No equivalen a completar las 36 misiones finales. Quedan 181 historias adicionales por activar: 142 personales, 12 secretos originales, 19 encuentros y 8 arcos secundarios elementales. Los efectos de los 217 premios narrativos también siguen pendientes. T08 añade un secreto contado dentro de los ocho arcos.
 
 - [Misiones-Principales](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Misiones-Principales)
 - [Misiones-Personales](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Misiones-Personales)

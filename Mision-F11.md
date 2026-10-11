@@ -2,6 +2,8 @@
 
 **Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
 
+**Adaptación disponible:** el expediente del mismo ID permite investigar, leer testimonios y registrar una decisión. No acredita todos los retos originales ni entrega los efectos del premio diseñado. [Capacidades y límites del motor actual](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Astra-Integracion)
+
 ## Cómo iniciar
 
 Completar [F07 · El horno que sabe detenerse](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-F07), [F08 · La orilla que devuelve](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-F08), [F09 · Lo que sostiene una raíz](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-F09), [F10 · El aire no firma obediencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-F10).

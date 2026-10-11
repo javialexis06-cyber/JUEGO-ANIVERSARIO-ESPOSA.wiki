@@ -1,10 +1,12 @@
 # Raimundo
 
-**Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
+**Estado: presencia, domicilio y recuerdo inicial integrados; misión personal, conversación posterior y consecuencias pendientes.**
 
 ID estable: `esmeralda_raimundo`. Naturaleza: `persona_viva`.
 
-Lugar: [Cantera de Esmeralda](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Lugar-cantera_esmeralda). Mundo: `astra`. Hogar previsto: `cantera_esmeralda_vivienda_02`.
+Lugar: [Cantera de Esmeralda](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Lugar-cantera_esmeralda). Mundo: `astra`. Hogar: `cantera_esmeralda_vivienda_02`.
+
+[Cómo encontrarlo y escuchar sus recuerdos en la partida](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Astra-Integracion)
 
 ## Oficio y papel
 

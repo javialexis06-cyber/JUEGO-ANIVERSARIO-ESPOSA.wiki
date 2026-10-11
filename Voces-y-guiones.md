@@ -6,7 +6,7 @@
 
 No se ha ejecutado generación ni gasto en ElevenLabs. La promoción y los modelos deben comprobarse al producir; los diálogos de pareja necesitan su adaptación antes de ir a la edición de amigos.
 
-[Dirección, prioridades, 22 encargos musicales y animación](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Astra-Voces-musica-y-produccion)
+[Dirección, prioridades y encargos musicales originales; M23 se añade en el contrato de Astra](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Astra-Voces-musica-y-produccion)
 
 ## Guiones por voz
 

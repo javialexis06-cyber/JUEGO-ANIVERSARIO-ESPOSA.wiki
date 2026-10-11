@@ -1,10 +1,12 @@
 # Nerea
 
-**Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
+**Estado: presencia, domicilio y recuerdo inicial integrados; misión personal, conversación posterior y consecuencias pendientes.**
 
 ID estable: `astronoma`. Naturaleza: `persona_viva`.
 
-Lugar: [Pueblo del Sol](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Lugar-pueblo_sol). Mundo: `celia`. Hogar previsto: `pueblo_sol_vivienda_16`.
+Lugar: [Pueblo del Sol](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Lugar-pueblo_sol). Mundo: `celia`. Hogar: `pueblo_sol_vivienda_16`.
+
+[Cómo encontrarlo y escuchar sus recuerdos en la partida](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Astra-Integracion)
 
 ## Oficio y papel
 

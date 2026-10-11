@@ -2,6 +2,8 @@
 
 **Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
 
+**Adaptación disponible:** el expediente del mismo ID permite investigar, leer testimonios y registrar una decisión. No acredita todos los retos originales ni entrega los efectos del premio diseñado. [Capacidades y límites del motor actual](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Astra-Integracion)
+
 ## Cómo iniciar
 
 Completar [P04 · Las Afueras](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-P04).

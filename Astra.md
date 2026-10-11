@@ -1,6 +1,6 @@
 # Astra · La vida que no cabe en una vasija
 
-**Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
+**Estado: región y acceso integrados con escenario provisional; actividades propias, misiones finales y presentación pendientes.**
 
 Mitología que conecta Sangre y Ceniza con Nuestra Granjita. Autoría nueva sobre el canon conservado; no es recuperación de la conversación perdida. Los pasados, conflictos y relaciones añadidos son ficción.
 

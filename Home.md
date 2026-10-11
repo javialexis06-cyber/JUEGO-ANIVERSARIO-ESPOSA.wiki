@@ -14,7 +14,8 @@ Guías de todos los juegos, sistemas de la granja y biblia completa de Astra. **
 - [Pueblos y mundos](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Lugares)
 - [Fuatia: historia, personalidad y poderes](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Fuatia)
 - [Confluencia y recursos de cada mundo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Recursos-de-los-mundos)
-- [Armas: reglas y primer motor integrado](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Armas-y-combate)
+- [Armas y arenas elementales de práctica](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Armas-y-combate)
+- [Claude: integrar modelos, voces y música; qué falta del motor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Astra-Integracion)
 - [Relaciones y secretos](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Relaciones-y-secretos)
 - [Guiones por voz, música y narración](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voces-y-guiones)
 - [Fuentes y criterio de actualización](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Datos-y-fuentes)
@@ -27,4 +28,4 @@ Guías de todos los juegos, sistemas de la granja y biblia completa de Astra. **
 - **Diseño narrativo / plan:** historia o mecánica especificada; todavía no se puede completar en el juego.
 - **Idea:** propuesta pendiente de desarrollo.
 
-La expansión incluye 36 misiones principales, 142 personales, 12 secretos originales, 19 encuentros y 8 secundarios elementales (T08 es un nuevo secreto), 98 relaciones, 284 conversaciones personales, 14 escenas cinematográficas y 152 guiones de voz. Tiene un catálogo de recursos para 24 territorios. El primer combate de armas está integrado en las expediciones actuales; Confluencia y las misiones siguen en diseño. Publicar estos textos no activa la expansión ni modifica las partidas.
+La expansión incluye 36 misiones principales, 142 personales, 12 secretos originales, 19 encuentros y 8 secundarios elementales (T08 es un nuevo secreto), 98 relaciones, 284 conversaciones personales, 14 escenas cinematográficas y 152 guiones de voz. Tiene un catálogo de recursos para 24 territorios. La base actual incluye 28 lugares, 27 rutas, 142 habitantes, 76 domicilios, bancos regionales, 24 cultivos nuevos y cuatro arenas elementales de práctica. Hay 36 expedientes parciales; 181 historias adicionales, los retos finales y los efectos de los 217 premios siguen pendientes. La conversación posterior de cada NPC permanece cerrada hasta implementar su misión personal.

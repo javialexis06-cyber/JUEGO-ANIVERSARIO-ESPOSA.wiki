@@ -1,10 +1,12 @@
 # Tarek
 
-**Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
+**Estado: presencia, domicilio y recuerdo inicial integrados; misión personal, conversación posterior y consecuencias pendientes.**
 
 ID estable: `brasa_tarek`. Naturaleza: `persona_viva`.
 
-Lugar: [Brasaviva](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Lugar-brasaviva). Mundo: `celia`. Hogar previsto: `brasaviva_vivienda_01`.
+Lugar: [Brasaviva](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Lugar-brasaviva). Mundo: `celia`. Hogar: `brasaviva_vivienda_01`.
+
+[Cómo encontrarlo y escuchar sus recuerdos en la partida](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Astra-Integracion)
 
 ## Oficio y papel
 

@@ -4,6 +4,19 @@
 
 # Plan del motor completo: capacidades, variedad y aceptación
 
+## Base de Astra para producción · 11 de octubre de 2026
+
+Se integraron 28 lugares, 27 rutas físicas, 142 identidades y 76 domicilios; 118 residentes y
+59 interiores son nuevos. Hay 24 bancos regionales, 24 cultivos adicionales, 72 recetas regionales,
+mantenimiento local de ocho estancias, cuatro arenas elementales y lectura de hitos de Sangre y Ceniza.
+Los 36 expedientes adaptan la campaña a investigación y escenas: **no certifican las 36 misiones finales**.
+Las 181 historias adicionales y los efectos de 217 premios siguen pendientes.
+
+[ASTRA-INTEGRACION.md](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Astra-Integracion) reúne lo que puede producir el frente visual, el manifiesto
+de modelos/voz/música, las reglas de guardado y la lista actual de pendientes. El jugador de escenas
+tiene subtítulos y claves para 284 guiones de recuerdos y 14 cinematográficas. Se reproducen los 142 recuerdos iniciales; los 142 posteriores esperan sus misiones personales. El audio nuevo no se ha generado.
+El cuidado, el crecimiento al dormir y las economías anteriores se conservan.
+
 ## Libros y pistas útiles integrados
 
 Actualización del 11 de octubre de 2026: tres cuadernos técnicos se recuperan junto a campamentos existentes
@@ -13,7 +26,7 @@ con antorchas/energía o dos recetas más rápidas de cobre/vidrio con los mater
 Los efectos, descubrimientos y pagos persisten; importaciones incoherentes se rechazan y el guardado fallido
 revierte toda la operación. Se conserva V5 y se utilizan paneles sencillos, sin trabajo de arte.
 
-[LIBROS-INTEGRACION.md](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/d345275a45a5b6b2ed027943bd80ddd25cb9ed2f/juego/web/src/granja-v3/LIBROS-INTEGRACION.md) documenta fuentes, costes, recetas, API y límites.
+[LIBROS-INTEGRACION.md](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/17b457bb00dd3cc95446fccecc2d005e85161696/juego/web/src/granja-v3/LIBROS-INTEGRACION.md) documenta fuentes, costes, recetas, API y límites.
 K07 pasa a parcial: tres hallazgos y textos técnicos propuestos, sin canon nuevo; faltan libros regionales,
 variedad y conexiones narrativas. K06 sigue parcial aunque ya distingue cuaderno encontrado y leído.
 Siguiente bloque previsto: hallazgos mineros, identificación de geodas/tesoros/artefactos y uso en museo/equipo (F11).
@@ -126,7 +139,7 @@ El sistema de misiones sigue parcial: faltan ampliaciones de encargos especiales
 
 Se documenta la totalidad del reparto propuesto de granja, Ceniza y Sangre, reinos y Astra: **147 identidades**, 142 interlocutores/aliados y cinco figuras del lore. Son **19 núcleos habitados, 76 alojamientos y 142 ejemplos de encargos**. Los 24 IDs del pueblo actual se conservan; los 118 interlocutores nuevos y las escenas de las figuras narrativas siguen pendientes de implementación. Esta fase no cambia el runtime, el guardado ni el estado de aceptación de las capacidades.
 
-[REPARTO-COMPLETO.md](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Catalogo-tecnico-del-reparto) contiene todos los nombres, funciones y encargos. [PLAN-PUEBLOS-MUNDOS.md](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Plan-de-pueblos-y-mundos) contiene distribución, acceso, servicios, restauración, eventos y viviendas. [REPARTO-MUNDOS.json](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/d345275a45a5b6b2ed027943bd80ddd25cb9ed2f/juego/web/src/granja-v3/REPARTO-MUNDOS.json) registra IDs y conexiones para futura integración; no se importa automáticamente al motor. La planificación distingue canon recibido de propuestas, conserva los diez destinos de aventura y evita interpretar Nox como una ciudad de almas inocentes o Verdia como una mina de combate.
+[REPARTO-COMPLETO.md](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Catalogo-tecnico-del-reparto) contiene todos los nombres, funciones y encargos. [PLAN-PUEBLOS-MUNDOS.md](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Plan-de-pueblos-y-mundos) contiene distribución, acceso, servicios, restauración, eventos y viviendas. [REPARTO-MUNDOS.json](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/17b457bb00dd3cc95446fccecc2d005e85161696/juego/web/src/granja-v3/REPARTO-MUNDOS.json) registra IDs y conexiones para futura integración; no se importa automáticamente al motor. La planificación distingue canon recibido de propuestas, conserva los diez destinos de aventura y evita interpretar Nox como una ciudad de almas inocentes o Verdia como una mina de combate.
 
 Comprobación de integridad: identidades y nombres únicos, población por núcleo/mundo, viviendas asignadas una vez, 24 IDs actuales preservados, 19 núcleos alcanzables en el grafo propuesto y diez destinos de aventura referenciados. Es evidencia de coherencia de contenido, no de jugabilidad implementada ni de rendimiento físico.
 
@@ -394,7 +407,7 @@ Referencias: [Socializar](https://es.stardewvalleywiki.com/Amistades), [Expanded
 
 | ID | Capacidad | Estado base | Criterio propio para cerrar |
 |---|---|---|---|
-| H01 | NPC independientes | Parcial · 24 habitantes con apariencia, rutina y relación; alojamiento compartido provisional | Identidad, apariencia, hogar, oficio y estado propio; hablar con una persona abre diálogo, no siempre la tienda. |
+| H01 | NPC independientes | Parcial · 142 identidades presentes, 76 domicilios y recuerdos; regalos/comercios completos solo en el primer pueblo | Identidad, apariencia, hogar, oficio y estado propio; hablar con una persona abre diálogo, no siempre la tienda. |
 | H02 | Horario y navegación | Parcial · rutas por hora, día y lluvia; pendientes estaciones/eventos y viajes entre regiones | Agenda por día, hora, estación, clima y evento; caminar entre nodos, entrar/salir, atender/descansar; sin teletransporte visible injustificado. |
 | H03 | Horarios comerciales | Parcial · apertura, cierre y días libres integrados; pendientes cierres especiales y alternativas de entrega | Edificio y mostrador pueden tener disponibilidad distinta; cartel/UI anticipan cierres; no bloquear una entrega sin alternativa razonable. |
 | H04 | Diálogo contextual | Parcial · diálogos propios por día/amistad y lluvia; pendientes misión, elecciones y escenas | Estado de misión, relación, lugar, evento y conversación previa eligen texto coherente; alternativas y condiciones persistidas. |
@@ -465,11 +478,11 @@ Referencias: red de regiones de [Expanded](https://stardew-valley-expanded.fando
 | L01 | Red de mapas | Parcial | Exteriores, interiores y transiciones definidos con acceso, salida, colisiones, recursos, NPC y estado persistente; mostrar mapa con rutas y restricciones. |
 | L02 | Diversidad regional | Parcial | Costa, río, montaña, bosque, subsuelo, ruinas y regiones avanzadas difieren en silueta, recorrido, encuentro, recurso y actividad. |
 | L03 | Desbloquear rutas | Parcial | Obra, equipo, misión, relación o colección abre acceso verificable; la barrera explica falta y no puede saltarse con UI de viaje. |
-| L04 | Portales | Pendiente | Descubrir, activar, seleccionar destino y cruzar un portal físico; validar requisitos/coste; regreso seguro incluso con inventario lleno o derrota. |
-| L05 | Verdia | Pendiente | Región propia con mapa recorrible, recursos/plantas, NPC o encuentro, cadena de actividad y recompensa que se use fuera de ella; contenido narrativo provisional. |
-| L06 | Senda | Pendiente | Región distinta de Verdia por actividad, distribución y materiales; entrada/salida y desbloqueo funcionan; no es recolor del mismo plano. |
-| L07 | Nox | Pendiente | Identidad mecánica, recursos, peligros/equipo apropiado, hallazgo y vuelta segura; no asignar doctrina o historia definitiva sin fuente del usuario. |
-| L08 | Espacio | Pendiente | Acceso avanzado, mapa navegable, actividad propia, recursos usados en fabricación y pedidos, gestión de peligros y retorno; fondo estrellado no cuenta como sistema. |
+| L04 | Portales | Parcial · accesos físicos, habitantes y recursos presentes; ver ASTRA-INTEGRACION.md para límites | Descubrir, activar, seleccionar destino y cruzar un portal físico; validar requisitos/coste; regreso seguro incluso con inventario lleno o derrota. |
+| L05 | Verdia | Parcial · accesos físicos, habitantes y recursos presentes; ver ASTRA-INTEGRACION.md para límites | Región propia con mapa recorrible, recursos/plantas, NPC o encuentro, cadena de actividad y recompensa que se use fuera de ella; contenido narrativo provisional. |
+| L06 | Senda | Parcial · accesos físicos, habitantes y recursos presentes; ver ASTRA-INTEGRACION.md para límites | Región distinta de Verdia por actividad, distribución y materiales; entrada/salida y desbloqueo funcionan; no es recolor del mismo plano. |
+| L07 | Nox | Parcial · accesos físicos, habitantes y recursos presentes; ver ASTRA-INTEGRACION.md para límites | Identidad mecánica, recursos, peligros/equipo apropiado, hallazgo y vuelta segura; no asignar doctrina o historia definitiva sin fuente del usuario. |
+| L08 | Espacio | Parcial · accesos físicos, habitantes y recursos presentes; ver ASTRA-INTEGRACION.md para límites | Acceso avanzado, mapa navegable, actividad propia, recursos usados en fabricación y pedidos, gestión de peligros y retorno; fondo estrellado no cuenta como sistema. |
 | L09 | Mundo que recuerda | Parcial | Cofres, nodos, encuentros, obras, NPC y pedidos conservan estado por zona; entrar/salir no reinicia recompensas ni desbloquea rutas ajenas. |
 | L10 | Casa y juegos existentes | Implementado | Viajar a casa y volver mantiene personaje, posición segura, inventario y sesión; nuevos sistemas no sustituyen ni rompen minijuegos existentes. |
 
@@ -648,4 +661,4 @@ Separar tres comprobaciones: **funciona la regla**, **se puede usar desde la int
 Los nombres e historias de Celia, Aura, Lara, Verdia, Senda, Nox y el espacio se mantienen como material recibido o etiquetas provisionales. La tecnología debe admitir contenido narrativo posterior sin que esta auditoría invente canon, diálogos definitivos o relaciones no autorizadas.
 
 
-Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/d345275a45a5b6b2ed027943bd80ddd25cb9ed2f/juego/web/src/granja-v3/PLAN-MOTOR-COMPLETO.md). Esta página no certifica la versión de la APK instalada.
+Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/17b457bb00dd3cc95446fccecc2d005e85161696/juego/web/src/granja-v3/PLAN-MOTOR-COMPLETO.md). Esta página no certifica la versión de la APK instalada.

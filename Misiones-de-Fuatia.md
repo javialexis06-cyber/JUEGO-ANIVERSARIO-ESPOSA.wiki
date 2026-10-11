@@ -1,5 +1,7 @@
 **Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
 
+Los 36 expedientes de investigación tienen una adaptación parcial; los retos originales y premios de estas misiones siguen pendientes. [Contrato y pendientes actuales](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Astra-Integracion)
+
 # Misiones secundarias de Fuatia
 
 **Diseño no integrado.** T08 es un secreto nuevo, además de los doce secretos originales. No bloquean la campaña.

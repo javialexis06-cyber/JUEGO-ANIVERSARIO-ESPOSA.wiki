@@ -1,6 +1,8 @@
 # Recursos de los mundos
 
-**24 territorios de recursos diseñados; no todos existen todavía en el juego.** Conservan 19 asentamientos: los Fragmentos tienen dos rutas y Confluencia cuatro territorios sin nuevas aldeas.
+**24 territorios con bancos de recursos integrados.** Conservan 19 asentamientos: los Fragmentos tienen dos rutas y Confluencia cuatro territorios sin nuevas aldeas. Hay 24 cultivos adicionales y 72 recetas regionales. Los cupos se renuevan al dormir; la fauna se registra como observación. Jefes, obtenciones especiales y nuevas especies criables siguen pendientes.
+
+[Reglas reales de cupos, recetas y mantenimiento](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Astra-Integracion)
 
 - [Pueblo del Sol](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Recursos-pueblo_sol)
 - [Puerto de los Lirios](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Recursos-puerto_lirios)

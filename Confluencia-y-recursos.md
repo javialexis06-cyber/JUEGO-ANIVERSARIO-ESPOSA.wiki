@@ -1,4 +1,6 @@
-**Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
+**Estado: región y acceso integrados con escenario provisional; actividades propias, misiones finales y presentación pendientes.**
+
+El catálogo siguiente incluye usos y actividades todavía por implementar. [Bancos, cultivos, recetas y arenas actuales](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Astra-Integracion)
 
 # Confluencia y los recursos de los mundos
 

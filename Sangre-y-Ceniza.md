@@ -1,6 +1,6 @@
 # Sangre y Ceniza
 
-**Estado:** Juego existente. La campaña Astra ampliada de 36 misiones es una expansión diseñada y aún no integrada.
+**Estado:** Juego existente. Astra consulta sus hitos reales mediante un puente de lectura; sus 36 expedientes no equivalen a las 36 misiones finales.
 
 # Sangre y Ceniza (survivors oscuro en 3D, hasta 4 jugadores)
 
@@ -628,4 +628,4 @@ blancas para teñirlas.
 La guía de las figuras (piezas, materiales, alias y cómo regenerarlas) está en [`sangre-figuras.md`](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Sangre-Figuras).
 
 
-Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/d345275a45a5b6b2ed027943bd80ddd25cb9ed2f/docs/sistemas/sangre-y-ceniza.md). Esta página no certifica la versión de la APK instalada.
+Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/17b457bb00dd3cc95446fccecc2d005e85161696/docs/sistemas/sangre-y-ceniza.md). Esta página no certifica la versión de la APK instalada.

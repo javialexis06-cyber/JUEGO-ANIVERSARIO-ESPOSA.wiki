@@ -1,6 +1,6 @@
 # Lugares de Astra
 
-**Mapa narrativo y expansión planificada.**
+**28 lugares recorribles, 27 rutas bidireccionales y 76 domicilios.** Los 19 asentamientos conservan el reparto. Los otros nueve lugares conectan caminos, estación, Fragmentos y Confluencia. Sus accesos requieren presencia y, cuando corresponde, expedientes y portales construidos.
 
 - [Pueblo del Sol](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Lugar-pueblo_sol) · 24 habitantes
 - [Puerto de los Lirios](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Lugar-puerto_lirios) · 8 habitantes

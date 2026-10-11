@@ -2,10 +2,10 @@
 
 La wiki se exporta desde documentos y catálogos estructurados; no carga estos datos automáticamente en el juego.
 
-- Documentación remota de juegos: [d345275](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/tree/d345275a45a5b6b2ed027943bd80ddd25cb9ed2f), rama `claude/supermarket-mania-minigame-xn2it8`.
+- Documentación remota de juegos: [17b457b](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/tree/17b457bb00dd3cc95446fccecc2d005e85161696), rama `claude/supermarket-mania-minigame-xn2it8`.
 - Show: [ab7d01a](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/tree/ab7d01a9ff836b529526b33a54c06e7b50bf14ab), rama `trabajo/show`, pendiente de integración.
-- Biblia Astra: [`docs/narrativa`](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/tree/d345275a45a5b6b2ed027943bd80ddd25cb9ed2f/docs/narrativa), incorporada a la revisión del juego; expansión narrativa documentada, pendiente de adaptación al motor.
-- Cuadernos K07 y primeras armas: código integrado en la revisión `d345275`; Confluencia y sus misiones siguen pendientes.
+- Biblia Astra: [`docs/narrativa`](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/tree/17b457bb00dd3cc95446fccecc2d005e85161696/docs/narrativa), incorporada a la revisión del juego; base parcial de regiones, presencia, expedientes y reproducción de escenas integrada.
+- Base Astra, cuadernos K07 y armas: código integrado en la revisión `17b457b`; el motor completo, las misiones finales y sus premios siguen pendientes.
 
 Para actualizar se usa `docs/wiki/generar.py` desde el repositorio del juego, con una revisión remota explícita y un checkout separado de la wiki. El exportador no hace commits ni pushes. Los NPC usan IDs estables y cada misión enlaza la recompensa de su catálogo.
 

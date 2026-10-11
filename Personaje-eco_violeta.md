@@ -1,10 +1,12 @@
 # Violeta
 
-**Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
+**Estado: presencia, domicilio y recuerdo inicial integrados; misión personal, conversación posterior y consecuencias pendientes.**
 
 ID estable: `eco_violeta`. Naturaleza: `cuidador_de_verdia`.
 
-Lugar: [Jardines del Eco](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Lugar-jardines_eco). Mundo: `verdia`. Hogar previsto: `jardines_eco_vivienda_02`.
+Lugar: [Jardines del Eco](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Lugar-jardines_eco). Mundo: `verdia`. Hogar: `jardines_eco_vivienda_02`.
+
+[Cómo encontrarlo y escuchar sus recuerdos en la partida](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Astra-Integracion)
 
 ## Oficio y papel
 

@@ -1,10 +1,12 @@
 # Tecla
 
-**Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
+**Estado: presencia, domicilio y recuerdo inicial integrados; misión personal, conversación posterior y consecuencias pendientes.**
 
 ID estable: `hilos_tecla`. Naturaleza: `persona_viva`.
 
-Lugar: [Refugio de los Hilos](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Lugar-refugio_hilos). Mundo: `senda`. Hogar previsto: `refugio_hilos_vivienda_01`.
+Lugar: [Refugio de los Hilos](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Lugar-refugio_hilos). Mundo: `senda`. Hogar: `refugio_hilos_vivienda_01`.
+
+[Cómo encontrarlo y escuchar sus recuerdos en la partida](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Astra-Integracion)
 
 ## Oficio y papel
 

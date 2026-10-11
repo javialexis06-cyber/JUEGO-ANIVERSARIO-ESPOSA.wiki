@@ -1,10 +1,12 @@
 # Kiara
 
-**Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
+**Estado: presencia, domicilio y recuerdo inicial integrados; misión personal, conversación posterior y consecuencias pendientes.**
 
 ID estable: `aurelia_kiara`. Naturaleza: `persona_viva`.
 
-Lugar: [Huerto de Aurelia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Lugar-huerto_aurelia). Mundo: `astra`. Hogar previsto: `huerto_aurelia_vivienda_02`.
+Lugar: [Huerto de Aurelia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Lugar-huerto_aurelia). Mundo: `astra`. Hogar: `huerto_aurelia_vivienda_02`.
+
+[Cómo encontrarlo y escuchar sus recuerdos en la partida](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Astra-Integracion)
 
 ## Oficio y papel
 

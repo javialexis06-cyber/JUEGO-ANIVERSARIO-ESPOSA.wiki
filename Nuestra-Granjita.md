@@ -1,6 +1,6 @@
 # Nuestra Granjita
 
-**Estado:** Motor integrado parcialmente. La mitología ampliada se documenta como diseño futuro.
+**Estado:** Motor integrado parcialmente. Astra añade regiones, habitantes, recursos y expedientes; consultar Granja Astra Integracion para los límites actuales.
 
 # Nuestra granjita · integración actual
 
@@ -42,7 +42,7 @@ El monte que rodea cada zona (robles, pinos, helechos, matas, hongos y troncos c
 
 El cargador `src/granja-v2/biblioteca.ts` y los modelos de `public/modelos/granja-v2/` son dependencias visuales. Los antiguos motores y demos no se publican. No hay nuevas dependencias runtime. Las pruebas se ejecutan con `npm run probar:granja`; al integrar también se revisan `npm run build` y `npm run build:amigos` y el flujo de casa/retorno.
 
-El reparto de trabajo solicitado por Él está en [`../en-obra/granja-coordinacion.md`](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/d345275a45a5b6b2ed027943bd80ddd25cb9ed2f/docs/en-obra/granja-coordinacion.md): motor, historia y sistemas en el frente de granja; gráficos, personajes y presentación a cargo de Claude. Cada avance probado se sube al repositorio.
+El reparto de trabajo solicitado por Él está en [`../en-obra/granja-coordinacion.md`](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/17b457bb00dd3cc95446fccecc2d005e85161696/docs/en-obra/granja-coordinacion.md): motor, historia y sistemas en el frente de granja; gráficos, personajes y presentación a cargo de Claude. Cada avance probado se sube al repositorio.
 
 
-Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/d345275a45a5b6b2ed027943bd80ddd25cb9ed2f/docs/sistemas/granja.md). Esta página no certifica la versión de la APK instalada.
+Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/17b457bb00dd3cc95446fccecc2d005e85161696/docs/sistemas/granja.md). Esta página no certifica la versión de la APK instalada.

@@ -1,4 +1,4 @@
-**Estado: primer motor de armas integrado en las expediciones existentes; Confluencia, ajustes y jefes pendientes.**
+**Estado: armas integradas y cuatro arenas elementales de práctica; actividades regionales y jefes finales pendientes.**
 
 # Armas, dominio y combate
 

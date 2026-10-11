@@ -1,6 +1,10 @@
 # Campamento de los Fragmentos
 
-**Estado: región y contenidos planificados; consultar Nuestra Granjita para los sistemas ya integrados.**
+**Estado: región y acceso integrados con escenario provisional; actividades propias, misiones finales y presentación pendientes.**
+
+[Rutas físicas, requisitos, viviendas y horarios actuales](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Astra-Integracion)
+
+El siguiente documento conserva la planificación original; el contrato anterior indica qué partes ya funcionan.
 
 ## Campamento de los Fragmentos
 

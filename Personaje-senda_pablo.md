@@ -1,10 +1,12 @@
 # Pablo
 
-**Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
+**Estado: presencia, domicilio y recuerdo inicial integrados; misión personal, conversación posterior y consecuencias pendientes.**
 
 ID estable: `senda_pablo`. Naturaleza: `alma_en_reparacion`.
 
-Lugar: [Umbral de la Travesía](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Lugar-travesia). Mundo: `senda`. Hogar previsto: `travesia_vivienda_04`.
+Lugar: [Umbral de la Travesía](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Lugar-travesia). Mundo: `senda`. Hogar: `travesia_vivienda_04`.
+
+[Cómo encontrarlo y escuchar sus recuerdos en la partida](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Astra-Integracion)
 
 ## Oficio y papel
 

@@ -1,6 +1,10 @@
 # Iridalia · recursos
 
-**Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
+**Estado: región y acceso integrados con escenario provisional; actividades propias, misiones finales y presentación pendientes.**
+
+Banco local de mineral, madera y semilla con cupos por jornadas dormidas; fauna como observación, todavía sin genética regional. Las obtenciones y usos que siguen son el diseño completo, no todos están implementados.
+
+[Cupos, cultivos y recetas que funcionan ahora](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Astra-Integracion)
 
 Mundo: Planeta Iridalia. Acceso: P20; convenio de observación y nave.
 

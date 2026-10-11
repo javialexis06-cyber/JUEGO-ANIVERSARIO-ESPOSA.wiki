@@ -1,10 +1,12 @@
 # Petra
 
-**Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
+**Estado: presencia, domicilio y recuerdo inicial integrados; misión personal, conversación posterior y consecuencias pendientes.**
 
 ID estable: `piedra_petra`. Naturaleza: `persona_viva`.
 
-Lugar: [Piedralumbre](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Lugar-piedralumbre). Mundo: `celia`. Hogar previsto: `piedralumbre_vivienda_02`.
+Lugar: [Piedralumbre](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Lugar-piedralumbre). Mundo: `celia`. Hogar: `piedralumbre_vivienda_02`.
+
+[Cómo encontrarlo y escuchar sus recuerdos en la partida](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Astra-Integracion)
 
 ## Oficio y papel
 

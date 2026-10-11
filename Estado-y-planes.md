@@ -15,11 +15,12 @@ La documentación distingue el juego existente de los diseños. El estado de una
 | Sala de Juegos | Seis familias de juegos para amigos | Mantener economías y contenido separados |
 | Granja | Motor V5 y módulos integrados parcialmente | Capacidades pendientes del plan del motor |
 | Cuadernos de mina K07 | Integrados: tres cuadernos, prospección y recetas alternativas | Ampliaciones del plan del motor |
-| Armas de granja | Espada, arco, bastón y cuatro invocaciones integrados; dominio limitado | Confluencia, ajustes regionales y jefes elementales |
-| Astra ampliada | Biblia ampliada con Fuatia, 142 NPC, 217 misiones y guiones completos | Implementación de estados, condiciones, escenas y premios; producción de audio posterior |
+| Armas de granja | Espada, arco, bastón, cuatro invocaciones y cuatro arenas elementales de práctica; 14 destinos | Actividades regionales y jefes elementales propios |
+| Astra ampliada | 28 lugares, 27 rutas, 142 habitantes, 76 domicilios, recursos y 36 expedientes parciales | 36 misiones finales, 181 historias adicionales, efectos de 217 premios, vida social ampliada y jefes propios |
+| Producción Astra | Catálogo de modelos, 2.750 líneas, 152 guiones y 23 briefs musicales; medios vacíos | Claude puede integrar arte, animaciones, voces y música usando Granja Astra Integracion |
 | Sótano de terror y teléfono de crímenes | Ideas iniciales | Diseñar; no existen campañas completas jugables ni guiones cerrados |
 
-El usuario autorizó publicar todo el trabajo. Los textos de Astra documentan la expansión; sus misiones y Confluencia todavía no se activan en el juego. Consultar la revisión de código en Datos y fuentes.
+El motor completo sigue en desarrollo. La base de regiones y presencia está integrada, incluida Confluencia; las lecturas de expedientes no acreditan los retos finales. Consultar Granja Astra Integracion y la revisión de código en Datos y fuentes.
 
 
 - [Plan-del-motor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Plan-del-motor)
