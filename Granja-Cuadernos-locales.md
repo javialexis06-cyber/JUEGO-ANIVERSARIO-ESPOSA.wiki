@@ -1,6 +1,6 @@
 # Cuadernos de mina
 
-**Estado: implementado y comprobado localmente; código aún sin publicar en la rama del juego.**
+**Estado: integrado en la rama del juego; tres cuadernos y sus aprendizajes conservan el guardado V5.**
 
 # Cuadernos encontrados y aprendizajes
 

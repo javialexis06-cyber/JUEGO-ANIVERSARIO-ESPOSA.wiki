@@ -1,6 +1,6 @@
 # Plan Lavarse la Cara 2
 
-**Estado:** Propuesta por fases: fase 1 y fase 2a documentadas como completas; fase 2b y posteriores pendientes.
+**Estado:** Propuesta por fases: fases 1 y 2 completas; La Ducha (3a) integrada; otros escenarios y fases posteriores pendientes.
 
 # Lavarse la cara · propuesta para la versión 2 (lo que le falta para ser un Vampire Survivors completo)
 
@@ -9,7 +9,7 @@ Pedido de Él: terminar de completar Lavarse la cara con las armas, mejoras, mod
 y las clases serias). Nada de esto se ha programado todavía: primero se pule aquí con él.
 
 Fuente: la transcripción de la wiki de Vampire Survivors que hizo Él (vampire.survivors.wiki, ~1 870 páginas,
-octubre de 2026; en [`docs/referencias/vampire-survivors/`](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/f4fee67209c4ca8e0277e9fa360c737c5b89de04/docs/referencias/vampire-survivors)), sobre todo las páginas
+octubre de 2026; en [`docs/referencias/vampire-survivors/`](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/d345275a45a5b6b2ed027943bd80ddd25cb9ed2f/docs/referencias/vampire-survivors)), sobre todo las páginas
 «Weapons», «Evolution», «Passive items», «Arcanas», «PowerUps», «Pickups», «Relics», «Stages», «Merchant», «Coffin»,
 «Limit Break», «Random Events» y «Adventures». Se toma el **juego base**; de las expansiones solo ideas sueltas que
 caen bien en el baño.
@@ -230,7 +230,14 @@ Ducha» → una carta…). Todo se ve en la colección y en la Sala de Trofeos.
      recetas, Calentador y Espejo al revés) y los seis modos. Mientras no existan los escenarios de la ducha, los
      tesoros están en La Cara, El Lavamanos y La Bañera; el Espejito de mano y los tres frasquitos ya se abrían con
      logros (fase 1). Quedan para después la Radio (cuando haya música por escenario) y la Mascarilla de noche (fase 4).
+   - **2b hecha** (11 de octubre): el vendedor ambulante es **Don Jabón** (pastilla de jabón de peluche con sombrero
+     vueltiao) con su carrito; vende con las gotas de la partida. Las **cajitas sorpresa** se pasan a la fase 4: cada
+     una trae un disfraz nuevo, así que se hacen junto con esos disfraces.
 3. **Fase 3**: los escenarios (E) con sus bichos y jefes (I) en Blender, empezando por La Ducha; los minijuegos (H).
+   - **3a hecha** (11 de octubre): La Ducha, con baldosas mojadas, 8 bichos (gota de agua dura, mosquita del desagüe,
+     tapita de champú, hongo del pie, espuma sucia, ciempiés, estropajo, costra de cal), 4 jefes (Rey Hongo, Regadera
+     Loca, Cortina Mohosa, Ciempiés Gigante) y los chorros que caen del techo. Como Él pidió «partes de la
+     ducha», los siguientes son La Jabonera (pasillos de repisas, como la torre del original) y El Desagüe (el final).
 4. **Fase 4**: los disfraces nuevos con transformación (J), las cartas de la noche (B) y, si Él cuenta las
    historias, las aventuras (K).
 
@@ -262,4 +269,4 @@ versión neutra para los amigos, y los ids nuevos no reemplazan ninguno viejo (n
    - les cancelaron los vuelos a Cartagena y a ella le tocó dormir en el aeropuerto mientras él dormía en un hotel.
 
 
-Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/f4fee67209c4ca8e0277e9fa360c737c5b89de04/docs/en-obra/lavado-propuesta.md). Esta página no certifica la versión de la APK instalada.
+Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/d345275a45a5b6b2ed027943bd80ddd25cb9ed2f/docs/en-obra/lavado-propuesta.md). Esta página no certifica la versión de la APK instalada.

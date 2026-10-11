@@ -42,4 +42,4 @@ Evidencia: `work/qa-motor/dormitorios-regresion.json`, `dormitorios-navegador.js
 Quedan distribución y objetos propios de cada biografía, animaciones de apertura de puertas, sentarse/dormir de los NPC, ventanas con paisaje, eventos domésticos completos, cartas ramificadas y festivales. No implementa romance nuevo ni cambia la casa del jugador o las recompensas que Claude definirá. No se certifica paridad completa con Stardew Valley, Expanded o Automate.
 
 
-Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/f4fee67209c4ca8e0277e9fa360c737c5b89de04/juego/web/src/granja-v3/DORMITORIOS-INTEGRACION.md). Esta página no certifica la versión de la APK instalada.
+Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/d345275a45a5b6b2ed027943bd80ddd25cb9ed2f/juego/web/src/granja-v3/DORMITORIOS-INTEGRACION.md). Esta página no certifica la versión de la APK instalada.

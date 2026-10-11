@@ -67,7 +67,8 @@ funcionales existentes: se pueden colocar y usar con las reglas normales de prod
 
 I09 tiene una primera serie funcional: piezas concretas, categorías explícitas, calidad, avance persistido,
 premio único y una nueva oferta útil en el archivo. Quedan pendientes lotes regionales, exhibiciones físicas,
-artefactos, libros encontrados y colecciones semánticas completas. K06 continúa parcial: donado/reservado
+artefactos y colecciones semánticas completas. Tres libros encontrados con lectura y efectos ya se integraron
+en `LIBROS-INTEGRACION.md`. K06 continúa parcial: donado/reservado
 se distinguen del atlas, pero faltan registros independientes completos de descubrimiento, captura,
 crianza, fabricación y venta. Este bloque no certifica campaña completa ni rendimiento físico móvil.
 
@@ -82,4 +83,4 @@ Ambas compilaciones pasan; amigos revisa 503 archivos contra 45 palabras y 132 f
 usa viewport horizontal 844 × 390 sin errores JavaScript, recursos fallidos ni desbordamiento.
 
 
-Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/f4fee67209c4ca8e0277e9fa360c737c5b89de04/juego/web/src/granja-v3/COLECCIONES-INTEGRACION.md). Esta página no certifica la versión de la APK instalada.
+Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/d345275a45a5b6b2ed027943bd80ddd25cb9ed2f/juego/web/src/granja-v3/COLECCIONES-INTEGRACION.md). Esta página no certifica la versión de la APK instalada.

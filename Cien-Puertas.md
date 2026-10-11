@@ -396,4 +396,4 @@ lado (semitransparente). Todo con dos nubes de partículas reutilizadas.
   cuadros por segundo.
 
 
-Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/f4fee67209c4ca8e0277e9fa360c737c5b89de04/docs/sistemas/cien-puertas.md). Esta página no certifica la versión de la APK instalada.
+Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/d345275a45a5b6b2ed027943bd80ddd25cb9ed2f/docs/sistemas/cien-puertas.md). Esta página no certifica la versión de la APK instalada.

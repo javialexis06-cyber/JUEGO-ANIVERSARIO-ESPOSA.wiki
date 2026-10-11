@@ -108,4 +108,4 @@ Referencias consultadas para contrastar mecanismos: [Animals](https://stardewval
 La fase de compañía conserva el ganado productivo y sus 33 pruebas de rutinas. Gatos, perros, tortugas y caballos tienen estado, adquisición, alimento, cuidados y movimiento propios, con 16 apariencias iniciales. El establo comparte la regla de pasto finito de ocho horas reales; caminar o la animación de pastoreo no generan productos ni crecimiento.
 
 
-Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/f4fee67209c4ca8e0277e9fa360c737c5b89de04/juego/web/src/granja-v3/GANADERIA-INTEGRACION.md). Esta página no certifica la versión de la APK instalada.
+Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/d345275a45a5b6b2ed027943bd80ddd25cb9ed2f/juego/web/src/granja-v3/GANADERIA-INTEGRACION.md). Esta página no certifica la versión de la APK instalada.

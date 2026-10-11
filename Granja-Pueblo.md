@@ -119,4 +119,4 @@ El conjunto del pueblo con 24 avatares pasa de 344.714 a 136.418 triángulos con
 Pendientes: personalización de viviendas/dormitorios, trayectos entre regiones, oferta/stock/reposición de tiendas, cartas ramificadas, festivales, más escenas de amistad, vínculos familiares, romances aprobados, encargos por habitante, museo físico y diálogos extensos de historia. La base social está integrada; no se declara terminado el pueblo completo, la campaña o la equivalencia con Stardew/Expanded/Automate.
 
 
-Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/f4fee67209c4ca8e0277e9fa360c737c5b89de04/juego/web/src/granja-v3/PUEBLO-INTEGRACION.md). Esta página no certifica la versión de la APK instalada.
+Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/d345275a45a5b6b2ed027943bd80ddd25cb9ed2f/juego/web/src/granja-v3/PUEBLO-INTEGRACION.md). Esta página no certifica la versión de la APK instalada.

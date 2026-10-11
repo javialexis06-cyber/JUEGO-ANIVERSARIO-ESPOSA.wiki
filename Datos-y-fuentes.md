@@ -2,10 +2,10 @@
 
 La wiki se exporta desde documentos y catálogos estructurados; no carga estos datos automáticamente en el juego.
 
-- Documentación remota de juegos: [f4fee67](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/tree/f4fee67209c4ca8e0277e9fa360c737c5b89de04), rama `claude/supermarket-mania-minigame-xn2it8`.
+- Documentación remota de juegos: [d345275](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/tree/d345275a45a5b6b2ed027943bd80ddd25cb9ed2f), rama `claude/supermarket-mania-minigame-xn2it8`.
 - Show: [ab7d01a](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/tree/ab7d01a9ff836b529526b33a54c06e7b50bf14ab), rama `trabajo/show`, pendiente de integración.
-- Biblia Astra: catálogo local `docs/narrativa`, base `ff9723a` y ampliación de Fuatia, publicado como texto en esta wiki; el commit del juego sigue sin subir.
-- Cuadernos K07: trabajo local `2ec0334`, sin push.
+- Biblia Astra: [`docs/narrativa`](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/tree/d345275a45a5b6b2ed027943bd80ddd25cb9ed2f/docs/narrativa), incorporada a la revisión del juego; expansión narrativa documentada, pendiente de adaptación al motor.
+- Cuadernos K07 y primeras armas: código integrado en la revisión `d345275`; Confluencia y sus misiones siguen pendientes.
 
 Para actualizar se usa `docs/wiki/generar.py` desde el repositorio del juego, con una revisión remota explícita y un checkout separado de la wiki. El exportador no hace commits ni pushes. Los NPC usan IDs estables y cada misión enlaza la recompensa de su catálogo.
 

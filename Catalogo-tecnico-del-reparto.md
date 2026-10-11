@@ -4,18 +4,23 @@
 
 # Reparto completo propuesto: 147 personajes únicos
 
+**Autoría del 11 de octubre:** [biblia de historias y misiones](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Astra)
+desarrolla los 142 interlocutores y cinco figuras de este registro, adopta sus nombres para guiones y
+conserva IDs y viviendas. Estas historias no están integradas al motor. Los encargos de las tablas de
+este documento siguen siendo antecedentes de diseño; los arcos dialogados están en la biblia.
+
 Actualizado: 10 de octubre de 2026. **142 habitantes y aliados + cinco figuras del lore**, distribuidos en **19 pueblos, refugios, estaciones y campamentos**. Los 24 vecinos del primer pueblo tienen base social en el motor; **118 interlocutores adicionales están planificados**. Las cinco figuras tienen papel narrativo documentado, sin declarar implementadas sus escenas o enfrentamientos.
 
 Este listado cierra el reparto propuesto de la campaña de granja, reinos y Astra. Los nombres nuevos son revisables; ampliar el reparto en el futuro requiere actualizar este registro y sus totales. Los minijuegos independientes de Claude quedan fuera de este cómputo.
 
-[Plan de todos los pueblos y rutas](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Plan-de-pueblos-y-mundos) · [Registro para integración](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/f4fee67209c4ca8e0277e9fa360c737c5b89de04/juego/web/src/granja-v3/REPARTO-MUNDOS.json) · [Estado del pueblo jugable](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Pueblo)
+[Plan de todos los pueblos y rutas](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Plan-de-pueblos-y-mundos) · [Registro para integración](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/d345275a45a5b6b2ed027943bd80ddd25cb9ed2f/juego/web/src/granja-v3/REPARTO-MUNDOS.json) · [Estado del pueblo jugable](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Pueblo)
 
 ## Distribución
 
 | Mundo o región | Habitantes / aliados |
 |---|---|
 | Celia · Santuario Protegido | 64 |
-| Ceniza y Sangre · Fronteras de Astra | 6 |
+| Sangre y Ceniza · Fronteras de Astra | 6 |
 | Verdia | 18 |
 | Senda | 12 |
 | Nox | 6 |
@@ -353,4 +358,4 @@ Los alojamientos compartidos son una propuesta de organización. No afirman matr
 Los logros de crianza necesitan nacimiento y registro de genes, hábitat y cuidado; comprar un adulto no completa esas cadenas. Los objetos especiales de la casa los decide Claude: se emite un evento único por capítulo, sin escoger aquí muebles o poderes concretos.
 
 
-Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/f4fee67209c4ca8e0277e9fa360c737c5b89de04/juego/web/src/granja-v3/REPARTO-COMPLETO.md). Esta página no certifica la versión de la APK instalada.
+Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/d345275a45a5b6b2ed027943bd80ddd25cb9ed2f/juego/web/src/granja-v3/REPARTO-COMPLETO.md). Esta página no certifica la versión de la APK instalada.
