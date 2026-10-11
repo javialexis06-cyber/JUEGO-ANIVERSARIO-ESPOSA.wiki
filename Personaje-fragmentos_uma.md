@@ -26,6 +26,50 @@ Forma red de puestos, comparte capacidad y no promete seguridad imposible. La es
 
 Conversación cercana; la ocupación aporta vocabulario, no un acento caricaturesco.
 
+## Primeros años y lo que aprendió a querer
+
+Uma quiso rescatar porque había visto cuánto podía cambiar una jornada cuando alguien llegaba con preparación. Entrenó para actuar en incertidumbre y también para decir cuándo no era posible salir. La imagen de rescatista valiente recibió más atención que aquellos límites. Con experiencia comenzó a temer que una negativa sonara como abandono aunque preservara otra posibilidad segura.
+
+## Aprendizaje, decisiones y vínculos
+
+Dexo dijo que no había alternativa y ella aceptó fuera de capacidad. Regresaron con oxígeno de otro puesto. La gratitud pública hacía sencillo contar heroísmo y difícil explicar que habían trasladado riesgo. Uma no dejó de querer a las personas rescatadas; empezó a reconocer que su deseo de salvar también podía imponer costos a quienes no lo habían elegido.
+
+## Lo que cambia y lo que todavía pesa
+
+La misión prepara capacidad, alternativas y retorno verificable. Una petición urgente no le entrega oxígeno infinito ni obligación de resolver toda maniobra ajena. Puede ayudar de otro modo cuando salir es inadmisible. El apoyo de Fuatia puede tener lugar sin convertir rescate en recurso renovable garantizado.
+
+## Vida cotidiana fuera de la misión
+
+Disfruta caminar en gravedad familiar durante descanso y leer historias donde nadie tenga una emergencia. Tras el arco avisa límites antes de un contrato. Puede querer ser reconocida sin convertir cada negativa en culpa que deba compensar arriesgándose la próxima vez.
+
+## Qué piensa de Fuatia
+
+Le pediría a Fuatia que explique el balance de un rescate enorme y no utilice desesperación para pedir lealtad. La diosa puede ayudar por interés común; aceptar esa ayuda no autoriza prometerla en cada salida posterior. Uma defiende reserva también cuando el público desea un milagro.
+
+## Antes del cambio
+
+`VID_fragmentos_uma_1` · condición `visita_autorizada`; escena repetible sin premio adicional.
+
+> **[Uma](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-fragmentos_uma):** Sabía que no tenía capacidad completa. Quise creer que decir sí ya creaba una alternativa.
+>
+> **[Dexo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-orbita_dexo):** La creó otro puesto dejando parte de su reserva.
+>
+> **[Uma](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-fragmentos_uma):** Te ayudé de verdad y también hice una decisión que podía dañar a más personas.
+>
+> **[Dexo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-orbita_dexo):** Voy a incluir esa parte cuando vuelva a contar la salida.
+
+## Después del arco personal
+
+`VID_fragmentos_uma_2` · condición `mision_personal_completada`; escena repetible sin premio adicional.
+
+> **[Uma](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-fragmentos_uma):** Hoy dije no a una maniobra y sí a coordinar una ruta diferente.
+>
+> **[Boris](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-orbita_boris):** ¿Pudiste descansar después?
+>
+> **[Uma](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-fragmentos_uma):** Me costó al principio. Luego leí una historia sin rescate y me gustó mucho.
+>
+> **[Boris](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-orbita_boris):** Ese final puede quedarse así. No necesita otra emergencia para justificarse.
+
 ## Misión personal
 
 [V_fragmentos_uma · La reserva de quien rescata](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_fragmentos_uma)

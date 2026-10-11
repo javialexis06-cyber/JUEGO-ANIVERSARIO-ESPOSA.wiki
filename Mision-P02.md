@@ -4,7 +4,7 @@
 
 ## Cómo iniciar
 
-Completar [P01 · La semilla que no despierta](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-P01).
+Completar [F01 · Lo que bebe un surco](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-F01).
 
 Participan: [Paloma](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-viajera), [Telmo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-vigilia_telmo), [Serena](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-canalizadora_lara).
 

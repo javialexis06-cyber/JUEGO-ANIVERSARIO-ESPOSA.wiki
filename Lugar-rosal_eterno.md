@@ -47,3 +47,7 @@
 ## Encuentro comunitario
 
 [E08 · La receta de estar juntos](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E08)
+
+## Recursos y motivos para regresar
+
+- [Rosal Eterno](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Recursos-rosal_eterno)

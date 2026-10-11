@@ -26,6 +26,50 @@ Diseña prendas reparables y acuerda cómo compartir una relación sin convertir
 
 Conversación cercana; la ocupación aporta vocabulario, no un acento caricaturesco.
 
+## Primeros años y lo que aprendió a querer
+
+Renata viajaba con una compañía que podía recordar una función entera y olvidar quién había cosido sus trajes. Al principio le gustaban los cambios de pueblo: cada habitación permitía imaginar que pronto sería tomada en serio. Aprendió a reparar bajo luz insuficiente y a reconocer qué persona podía esperar mientras ella terminaba una costura. Algunas noches cantaban juntos y era feliz. Esa felicidad hizo más difícil nombrar la explotación: no todos los compañeros la trataban mal, pero ninguno recibía la factura que ella necesitaba cobrar.
+
+## Aprendizaje, decisiones y vínculos
+
+El jefe prometía exposición como si pudiera pagarse pan con gente mirando. Renata empezó a trabajar más para demostrar valor, llegando tarde al espectáculo que supuestamente la presentaría. Olivia encargó una reparación, pidió precio y pagó sin convertirlo en un premio. Renata ofreció otra tarea gratis por costumbre y Olivia dijo que no. Esa negativa le resultó extrañamente amable. Quedarse no nació de rechazar todos los viajes, sino de descubrir una relación donde alguien deseaba su trabajo y admitía que costaba.
+
+## Lo que cambia y lo que todavía pesa
+
+Al diseñar para un festival aceptó tareas que excedían la jornada y luego se enfadó porque nadie notaba el sacrificio. Lía se ofreció a ayudar creyendo que una relación permitiría evitar hablar de dinero. Renata distinguió compañía, oficio y factura con torpeza inicial; la conversación les permitió una intimidad menos dependiente. Todavía siente miedo cuando entrega un precio nuevo. Su arco no acaba con una valentía que elimina esa sensación: aprende a sostener el importe aunque le tiemble la mano.
+
+## Vida cotidiana fuera de la misión
+
+Guarda retales por textura y puede tardar más escogiendo un color para sí misma que haciendo una prenda entera. Le encanta burlarse de nombres solemnes de comida con Simón. Tras su misión reparte trabajo y reconoce límites sin declarar que jamás hará un regalo. Puede regalar una hora por decisión propia; el cambio consiste en que nadie la presuponga ni se la cobre mediante gratitud.
+
+## Qué piensa de Fuatia
+
+Le interesa Fuatia por su presencia elegante y rechaza copiarla en un traje que deba demostrar devoción. Una prenda blanca sigue requiriendo tela, lavado y reparación. Si la diosa protege a una artesana que usa materiales responsables, Renata querrá seguir pudiendo criticar una sentencia. No entrega su desacuerdo a cambio de un taller bendecido.
+
+## Antes del cambio
+
+`VID_artesana_1` · condición `visita_autorizada`; escena repetible sin premio adicional.
+
+> **[Renata](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-artesana):** Casi escribo otro precio. No porque la tela costara menos; porque me imaginé a alguien frunciendo la cara.
+>
+> **[Olivia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-carpintera):** Puedes dejar que frunza la cara. La puerta no se repara con mi expresión tampoco.
+>
+> **[Renata](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-artesana):** Cuando me pagaste la primera vez pensé que acabarías pidiendo un favor enorme.
+>
+> **[Olivia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-carpintera):** Todavía puedo pedir uno. Tú todavía puedes calcularlo y decirme que no.
+
+## Después del arco personal
+
+`VID_artesana_2` · condición `mision_personal_completada`; escena repetible sin premio adicional.
+
+> **[Lía](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-musica):** ¿Esta hora me la regalas porque quieres o porque crees que debo sentirme menos incómoda?
+>
+> **[Renata](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-artesana):** Porque quiero. La de mañana se cobra y no te voy a querer menos al cobrarla.
+>
+> **[Lía](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-musica):** Bien. Hoy ayudo a ordenar retales sin intentar convertirlo en pago.
+>
+> **[Renata](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-artesana):** Si mezclas los azules, te cobraré la paciencia aparte. Eso sí es una amenaza bastante seria.
+
 ## Misión personal
 
 [V_artesana · La costura que se puede abrir](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_artesana)

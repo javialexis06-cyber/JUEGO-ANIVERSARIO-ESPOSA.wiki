@@ -26,6 +26,50 @@ Distingue forma y finalidad. Su vasija abierta inspira desmontar prisiones, pero
 
 Conversación cercana; la ocupación aporta vocabulario, no un acento caricaturesco.
 
+## Primeros años y lo que aprendió a querer
+
+Sol modelaba barro porque no necesitaba defender el resultado al comenzar. Una taza podía volverse animal y un cuenco, casa diminuta. Aprender horno le dio una emoción distinta: una transformación que no podía deshacer a voluntad. Su primera pieza útil quedó algo torcida y la familia la usó igual. Antes de buscar perfección tuvo una experiencia de belleza que servía sin pedir disculpas por cada marca.
+
+## Aprendizaje, decisiones y vínculos
+
+La pieza ceremonial se rompió y Sol reparó con junta visible. El cliente dijo que quería olvidar el accidente, no recordarlo cada vez. Ella comprendió ese deseo, pero lo convirtió en una regla para todo trabajo futuro. Fabricó copias tan iguales que sabía distinguirlas solo por fecha. Recibía más elogios y disfrutaba menos. Empezó a llamar profesionalismo a no sentir interés mientras trabajaba.
+
+## Lo que cambia y lo que todavía pesa
+
+El fragmento de Vael mostró un acabado imposible y Sol lo admiró. La culpa posterior intenta hacerla afirmar que nunca habría querido su método, pero no es verdad: le sedujo la promesa de no fallar. Al descubrir esencias encerradas puede separar belleza y finalidad sin fingir que una marca visible vuelve moral cualquier objeto. Su vasija abierta ofrece un contraejemplo práctico; no hereda sangre divina, no fabrica magia ilimitada y no necesita dominar toda geometría para cuestionar la finalidad que vio.
+
+## Vida cotidiana fuera de la misión
+
+Yago dibuja junto al taller lejos de hornos y herramientas calientes. Sol valora su juego y le permite no elegir todavía un oficio. Después del arco conserva alguna pieza perfectamente simétrica porque le gusta, además de reparaciones visibles. La imperfección deja de ser vergüenza sin convertirse en nueva obligación estética. Puede encargar a otro un cuenco y descansar sin modelar su propia lección.
+
+## Qué piensa de Fuatia
+
+Fuatia reúne fuego y tierra del proceso que Sol conoce. Le preocupa que la diosa llame equilibrio a una forma cerrada que nunca deba revisarse. Defenderá que una sentencia tenga apertura aun cuando el daño original esté comprobado. Puede escuchar ira real y oponerse al sufrimiento prolongado, sin dar a Vael la razón sobre su orden perfecto.
+
+## Antes del cambio
+
+`VID_brasa_sol_1` · condición `visita_autorizada`; escena repetible sin premio adicional.
+
+> **[Sol](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-brasa_sol):** Me gustó el fragmento. Lo digo porque contar que supe enseguida lo malo que era me haría parecer mejor.
+>
+> **[Ramiro](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-brasa_ramiro):** Yo también me tranquilizaba con una pieza bonita. Luego podía evitar preguntar para qué la compraban.
+>
+> **[Sol](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-brasa_sol):** No quiero dejar de admirar una forma. Quiero acordarme de mirar si alguien puede salir de ella.
+>
+> **[Ramiro](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-brasa_ramiro):** Esa pregunta habría cabido en mis facturas antes de que sirvieran para una prisión.
+
+## Después del arco personal
+
+`VID_brasa_sol_2` · condición `mision_personal_completada`; escena repetible sin premio adicional.
+
+> **[Sol](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-brasa_sol):** Hice una taza simétrica porque hoy me apetecía. No demuestra que volví a obedecer a Vael.
+>
+> **[Yago](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-brasa_yago):** ¿Y si a mí me salen las dos asas distintas?
+>
+> **[Sol](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-brasa_sol):** Miramos si pueden usarse y si te gustan. No necesitamos convertir cada cuenco en un juicio.
+>
+> **[Yago](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-brasa_yago):** Entonces después quiero dibujar una taza que corre. Esa no vamos a meterla al horno.
+
 ## Misión personal
 
 [V_brasa_sol · La vasija que admite salir](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_brasa_sol)
@@ -33,7 +77,10 @@ Conversación cercana; la ocupación aporta vocabulario, no un acento caricature
 ## Otras historias en las que participa
 
 - [P22 · La vasija abierta](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-P22)
+- [F07 · El horno que sabe detenerse](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-F07)
+- [F12 · Confluencia puede cambiar](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-F12)
 - [E05 · El mapa de las tazas](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E05)
+- [T05 · La cuenta de los días castigados](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-T05)
 
 ## Relaciones y secretos
 

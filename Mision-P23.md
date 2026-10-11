@@ -18,21 +18,23 @@ Sostener tres relevos de la red con reservas pactadas; rescatar operarios y cerr
 
 ### Inicio
 
-> **nathgora:** Ellos también prometieron ayudar. Cuando su estrella tenga hambre, descubrirán cuánto vale su pacto.
+> **[Nath’Gora](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-figura_nathgora):** Ellos también prometieron ayudar. Cuando su estrella tenga hambre, descubrirán cuánto vale su pacto.
 >
 > **[Ella](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-Ella):** Por eso el pacto tiene reservas y límites. No solo palabras.
 
 ### Giro
 
-> **aura:** No puedo devolver tu estrella. Puedo negarte otra víctima.
+> **[Aura](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-figura_aura):** No puedo devolver tu estrella. Puedo negarte otra víctima.
 >
-> **lara:** Tu pérdida merece ser nombrada. Tu venganza no merece nuestro consentimiento.
+> **[Lara](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-figura_lara):** Tu pérdida merece ser nombrada. Tu venganza no merece nuestro consentimiento.
 >
 > **[Él](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-El):** Este mundo puede cambiar. No te lo vamos a entregar para evitarlo.
+>
+> **[Fuatia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-figura_fuatia):** Ahora sí. El fuego devuelve calor, el agua conserva curso, la tierra sostiene y el aire no paga una deuda inventada. No necesito arrasar este mundo para quitarte el intercambio.
 
 ### Cierre
 
-> **nathgora:** Volverán a necesitar una certeza.
+> **[Nath’Gora](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-figura_nathgora):** Volverán a necesitar una certeza.
 >
 > **[Ella](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-Ella):** Y volveremos a pedir ayuda. No es lo mismo que pedir un dueño.
 

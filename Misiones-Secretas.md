@@ -2,7 +2,7 @@
 
 **Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
 
-12 misiones. Cada enlace contiene condiciones, recorrido, guion y recompensa.
+13 misiones. Cada enlace contiene condiciones, recorrido, guion y recompensa.
 
 - [S01 · Dos iniciales no son un anuncio](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-S01)
 - [S02 · La sopa del otro lado](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-S02)
@@ -16,3 +16,4 @@
 - [S10 · Las cartas de dos negativas](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-S10)
 - [S11 · La parcela que nadie compró](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-S11)
 - [S12 · El margen de la última página](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-S12)
+- [T08 · Quien guardó una piedra sin altar](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-T08)

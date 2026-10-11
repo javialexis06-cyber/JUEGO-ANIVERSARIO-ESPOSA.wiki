@@ -26,6 +26,50 @@ Distingue imaginar una aventura de anunciar una ruta real. Acepta corrección y 
 
 Infantil curiosa, sin caricatura.
 
+## Primeros años y lo que aprendió a querer
+
+Leo se acostumbró a observar horarios porque su madre trabaja por turnos en transporte regional. Las tardes de visita tenían comidas favoritas y ratos en que ella quería descansar antes de jugar. Vivir con Tomás durante la escuela le dio continuidad sin quitar ese vínculo. El abuelo enseñaba herramientas y exageraba aventuras antiguas; Leo repetía los cuentos con entusiasmo. Cuando aprendió a dibujar rutas quiso que también otros niños lo buscaran a él. Era una forma de pertenecer al grupo, no una vocación de explorar fronteras peligrosas.
+
+## Aprendizaje, decisiones y vínculos
+
+Inventó un atajo para impresionar a Tina durante una actividad del pueblo con supervisión. Ella llegó a una puerta cerrada y Leo dijo que debía haber cambiado. Prefería culpar al lugar antes de admitir que había adornado el plano. Tina no tuvo un accidente y no lo convirtió en una tragedia; se enfadó por haber esperado una cosa que él no sabía. El hecho pudo ser pequeño y seguir siendo importante. Leo aprendió que una amistad puede reclamar una verdad sin romperse por una vergüenza.
+
+## Lo que cambia y lo que todavía pesa
+
+Alma pidió fechar una revisión y Leo quiso copiar un mapa adulto para que se viera profesional. Vera le mostró símbolos fáciles de leer y explicó que usar otro plano no haría desaparecer lo que faltaba comprobar. La misión mantiene rutas dentro de lugares seguros y distingue imaginación de dato. Tomás también modifica una explicación del canal; Leo descubre que revisar no es algo que adultos ya perfectos exigen a niños. No tiene que resolver el pasado del abuelo para seguir dibujando con él.
+
+## Vida cotidiana fuera de la misión
+
+Guarda cartas de su madre junto a figuras que quiere mostrarle, compite por encontrar formas en nubes y puede dejar un proyecto sin convertirlo en promesa. Tras el arco pregunta antes de recomendar un paso y todavía escribe cuentos de expediciones inventadas. En la Casa del Huerto convive con Nina sin que ambos tengan que compartir todo. Su abuelo y Flora coordinan cuidado, no una pareja deducida por dirección.
+
+## Qué piensa de Fuatia
+
+Le atraen ojos que cambian de color y pregunta si Fuatia puede hacer un viento solo para jugar. Aprende que el poder no convierte un capricho en necesidad y que no tiene que demostrar heroísmo para que un adulto lo quiera. Puede admirar la aparición sin ser mensajero secreto de una secta ni guía enviado a la Noche.
+
+## Antes del cambio
+
+`VID_nino_1` · condición `visita_autorizada`; escena repetible sin premio adicional.
+
+> **[Leo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nino):** Tina dijo que esperó delante de la puerta. Yo dije que seguro antes se abría.
+>
+> **[Vera](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-exploradora):** ¿Lo habías visto alguna vez o querías que el mapa tuviera una sorpresa?
+>
+> **[Leo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nino):** Quería que me pidiera dibujar el siguiente. Me dio vergüenza no saber tanto.
+>
+> **[Vera](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-exploradora):** Puedes hacer un mapa pequeño que sí conozcas. Una sorpresa no tiene que ser un dato falso.
+
+## Después del arco personal
+
+`VID_nino_2` · condición `mision_personal_completada`; escena repetible sin premio adicional.
+
+> **[Leo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nino):** Aquí dice no comprobado. Antes me parecía que eso estropeaba el dibujo.
+>
+> **[Tomás](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-agricultor):** Yo también dejaba cosas sin explicar para que parecieran mejor hechas.
+>
+> **[Leo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nino):** Entonces podemos revisar los dos. Después quiero un cuento con un túnel que sí inventamos.
+>
+> **[Tomás](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-agricultor):** Escribimos cuento en la portada. Y tú escoges adónde llega esta vez.
+
 ## Misión personal
 
 [V_nino · El mapa que dice todavía no](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_nino)

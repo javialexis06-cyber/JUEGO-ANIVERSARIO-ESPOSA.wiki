@@ -26,6 +26,50 @@ Publica canciones con créditos y permiso, enseña tejido sin imponer su estilo.
 
 Conversación cercana; la ocupación aporta vocabulario, no un acento caricaturesco.
 
+## Primeros años y lo que aprendió a querer
+
+Anselmo tejía para caravanas y compuso canciones con una compañera que hacía letras más rápidas de lo que él encontraba melodía. Discutían por finales, precios y a qué hora dejar el trabajo. A veces nadie pagaba por la música y seguían cantando para sí. Él conserva ese placer anterior a la difusión: dos personas creando algo que no estaba obligado a representar una vida entera.
+
+## Aprendizaje, decisiones y vínculos
+
+Cedió derechos pensando que una empresa llevaría las canciones más lejos. Las escuchó después sin los nombres completos y con palabras ajustadas a un acto que ambos habrían discutido. Quería denunciarlo, pero también temía que dejaran de sonar. La muerte de su compañera lo hizo guardar la versión como si cualquier revisión propia fuera una traición.
+
+## Lo que cambia y lo que todavía pesa
+
+Sora conserva en Verdia una interpretación anterior. Recuperarla exige permiso y no resucita a la compañera ni declara auténtica una sola grabación. La misión identifica créditos y deja versiones distintas con procedencia. Anselmo puede crear otra canción sin hablar por una persona que ya no está. Con Eira aprende a rechazar un pedido sin usar recuerdos como autoridad indiscutible.
+
+## Vida cotidiana fuera de la misión
+
+Teje mientras escucha relatos y a veces canta la versión nueva porque le gusta una frase, sin que eso absuelva al empresario. Tras el arco visita conciertos de Lía sin corregirle todos los finales. Puede tener un día alegre que no funcione como homenaje.
+
+## Qué piensa de Fuatia
+
+Querría cantar a Fuatia sin prometer una pureza que sus castigos no tienen. Le parece posible agradecer calor y lamentar una sentencia en la misma obra. Si la diosa exige una versión única de su nacimiento, Anselmo defenderá los testimonios distintos sin negar los hechos del origen.
+
+## Antes del cambio
+
+`VID_nieve_anselmo_1` · condición `visita_autorizada`; escena repetible sin premio adicional.
+
+> **[Anselmo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nieve_anselmo):** La canción tenía otro final. Algunas tardes lo cambiábamos solo porque estábamos cansados del anterior.
+>
+> **[Lía](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-musica):** ¿Y ahora cuál prefieres?
+>
+> **[Anselmo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nieve_anselmo):** Me cuesta responder sin imaginar que debo elegir por los dos.
+>
+> **[Lía](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-musica):** Puedes contar cuál te gusta hoy. La versión antigua seguirá teniendo su nombre.
+
+## Después del arco personal
+
+`VID_nieve_anselmo_2` · condición `mision_personal_completada`; escena repetible sin premio adicional.
+
+> **[Anselmo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nieve_anselmo):** Escribí una melodía nueva y no intenté convencerme de que ella también la habría elegido.
+>
+> **[Eira](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nieve_eira):** ¿Puedo oírla cuando termine de poner la mesa?
+>
+> **[Anselmo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nieve_anselmo):** Sí. No es una despedida ni un mensaje encontrado. Es bastante alegre.
+>
+> **[Eira](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nieve_eira):** Entonces necesito una mesa que no parezca preparada únicamente para recordar.
+
 ## Misión personal
 
 [V_nieve_anselmo · El hilo de otra voz](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_nieve_anselmo)

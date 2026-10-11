@@ -26,6 +26,50 @@ Estudia condiciones específicas y publica resultados negativos. Su técnica no 
 
 Conversación cercana; la ocupación aporta vocabulario, no un acento caricaturesco.
 
+## Primeros años y lo que aprendió a querer
+
+Aitana estudiaba cultivo porque una misma planta cambiaba según el cuidado recibido. Le encantaban pruebas lentas donde debía observar antes de sacar una conclusión. Una muestra bajo luz intensa produjo un lote extraordinario y recibió un nombre asociado al suyo. Al repetirse el elogio empezó a pensar que todos los siguientes ensayos debían superar aquel primero.
+
+## Aprendizaje, decisiones y vínculos
+
+Aplicó intensidad como estándar y otras plantas sufrieron daño. Flora reprodujo con distinta especie; Aitana respondió que el método requería preparación suficiente. No había calculado que el objeto de estudio también cambiaba condiciones. El éxito se volvió una excepción usada como regla para no perder autoridad.
+
+## Lo que cambia y lo que todavía pesa
+
+La misión compara especies y descanso, publica límite y mantiene costos de instalación. Aurelia no ofrece crecimiento gratuito ni altera el calendario agrícola al leer una ficha lunar. Aitana conserva una técnica útil donde corresponde y reconoce que no es mejor para todo. Puede disfrutar que un cultivo crezca de forma corriente sin ponerlo a competir con su nombre.
+
+## Vida cotidiana fuera de la misión
+
+Hace dibujos de sombras, comparte ensayos con personas que no quieren trabajar en ellos y disfruta comida de tierra sin llamarla menos avanzada. Tras el arco anuncia condiciones antes del rendimiento. Puede seguir queriendo un descubrimiento grande sin exigirlo a cada planta.
+
+## Qué piensa de Fuatia
+
+Fuatia podría cambiar luz y calor a escala enorme, pero Aitana le pide balance de agua antes de celebrar producción. No trata una bendición como técnica reproducida por laboratorio. Cada ayuda conserva fuente y no convierte el suelo de otro territorio en costo invisible.
+
+## Antes del cambio
+
+`VID_aurelia_aitana_1` · condición `visita_autorizada`; escena repetible sin premio adicional.
+
+> **[Aitana](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-aurelia_aitana):** La muestra extraordinaria tenía nombre. La que sufrió quedó como observación secundaria.
+>
+> **[Flora](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-botanica):** Las dos estaban diciendo algo del método.
+>
+> **[Aitana](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-aurelia_aitana):** Me costaba darles el mismo espacio porque una defendía mi carrera.
+>
+> **[Flora](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-botanica):** Tu carrera puede incluir aprender dónde termina una técnica.
+
+## Después del arco personal
+
+`VID_aurelia_aitana_2` · condición `mision_personal_completada`; escena repetible sin premio adicional.
+
+> **[Aitana](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-aurelia_aitana):** El lote de hoy es corriente y quedó completo en el registro.
+>
+> **[Kiara](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-aurelia_kiara):** ¿Podemos comer una parte sin compararla otra vez?
+>
+> **[Aitana](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-aurelia_aitana):** Sí. Quiero disfrutar que salió, no solo medir cuánto le faltó al extraordinario.
+>
+> **[Kiara](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-aurelia_kiara):** Esa también parece una buena jornada lunar.
+
 ## Misión personal
 
 [V_aurelia_aitana · El sol que no sirve para todo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_aurelia_aitana)

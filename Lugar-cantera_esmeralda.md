@@ -35,3 +35,7 @@
 ## Encuentro comunitario
 
 [E16 · Un dibujo de lo pequeño](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E16)
+
+## Recursos y motivos para regresar
+
+- [Cantera de Esmeralda](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Recursos-cantera_esmeralda)

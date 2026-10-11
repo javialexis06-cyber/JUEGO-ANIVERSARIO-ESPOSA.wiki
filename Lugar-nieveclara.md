@@ -41,3 +41,7 @@
 ## Encuentro comunitario
 
 [E06 · Una merienda bajo techo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E06)
+
+## Recursos y motivos para regresar
+
+- [Nieveclara](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Recursos-nieveclara)

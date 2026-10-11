@@ -50,7 +50,7 @@ Guardar el último recibo confirmado; reintentar desde puesto seguro sin duplica
 
 ## Misiones que abre
 
-- [P17 · Una órbita con reservas](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-P17)
+- [F05 · Cuánto dura una sentencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-F05)
 - [S04 · Los recibos de una cama](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-S04)
 - [E13 · La comida que no flota](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E13)
 - [V_orbita_helena · El vuelo que también puede volver](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_orbita_helena)

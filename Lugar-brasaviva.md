@@ -41,3 +41,7 @@
 ## Encuentro comunitario
 
 [E05 · El mapa de las tazas](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E05)
+
+## Recursos y motivos para regresar
+
+- [Brasaviva](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Recursos-brasaviva)

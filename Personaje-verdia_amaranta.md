@@ -26,6 +26,50 @@ Permite espacios sin nombre y memoria privada. Permanecer en Verdia no exige pro
 
 Conversación cercana; la ocupación aporta vocabulario, no un acento caricaturesco.
 
+## Primeros años y lo que aprendió a querer
+
+Amaranta aprendió cultivo en una casa que marcaba celebraciones con flores sencillas. Antes de recibir encargos oficiales cultivaba por aroma y por gusto de ver otra temporada. Una vecina quería una rosa sin nombre conmemorativo y ella no entendía qué podía faltar a una flor tan apreciada. La carrera posterior le enseñó a prestar atención a programas y visitantes, mientras alejaba aquel gusto pequeño que no necesitaba discurso.
+
+## Aprendizaje, decisiones y vínculos
+
+Los homenajes daban trabajo a varias familias y Amaranta no deseaba despreciarlos. Sin embargo, cuando una persona pedía menos ceremonia, le ofrecía una composición más modesta en vez de permitirle no asistir. Había confundido cariño con hacerse cargo de expresar lo que otros sentirían. Aprendió a escuchar algunas negativas todavía en vida, sin convertir su muerte en la primera ocasión de cambiar.
+
+## Lo que cambia y lo que todavía pesa
+
+Murió en AV 274 con sesenta y tres años y eligió permanecer. El jardín sin monumentos parecía una solución clara hasta que un visitante pidió un pequeño símbolo propio. Amaranta intentó prohibirlo en nombre de libertad. La misión distingue evitar imposición de dictar silencio. Conserva un espacio tranquilo y permite usos consentidos; no se vuelve funcionaria de duelo por quedarse en Verdia.
+
+## Vida cotidiana fuera de la misión
+
+Deja una sección sin diseño y cambia macetas por placer. Tras el arco pregunta si un visitante quiere conversar o mirar. Una flor puede ser bella sin convertirse en examen de cuánto recuerda alguien a una persona ausente.
+
+## Qué piensa de Fuatia
+
+Conoce el nacimiento de Fuatia por testimonios llegados después de su muerte. No lo presenció. Le interesa que sus altares permitan gratitud, miedo y ninguna ofrenda. Puede cuidar un jardín dedicado a ella sin decidir qué deben sentir todos sus visitantes.
+
+## Antes del cambio
+
+`VID_verdia_amaranta_1` · condición `visita_autorizada`; escena repetible sin premio adicional.
+
+> **[Amaranta](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-verdia_amaranta):** Pensé que un jardín sin monumentos dejaría libre a todo el mundo. Luego una persona quiso un símbolo y casi se lo prohibí.
+>
+> **[Aina](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-verdia_aina):** Una norma puede imponer silencio tan fácilmente como una ceremonia.
+>
+> **[Amaranta](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-verdia_amaranta):** Me sigue importando este espacio tranquilo.
+>
+> **[Aina](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-verdia_aina):** Puedes conservarlo preguntando qué espacio necesita quien llega.
+
+## Después del arco personal
+
+`VID_verdia_amaranta_2` · condición `mision_personal_completada`; escena repetible sin premio adicional.
+
+> **[Amaranta](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-verdia_amaranta):** Hoy dejaron una piedra y preguntaron antes. No le inventé un nombre público.
+>
+> **[Sarai](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-verdia_sarai):** ¿Vas a dibujar alrededor?
+>
+> **[Amaranta](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-verdia_amaranta):** Otro día, si lo quieren. Hoy me gustó verla sin convertirla en proyecto.
+>
+> **[Sarai](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-verdia_sarai):** Me quedaré mirando contigo. No traje un pincel por obligación.
+
 ## Misión personal
 
 [V_verdia_amaranta · El rosal sin inscripción](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_verdia_amaranta)

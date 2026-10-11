@@ -68,6 +68,6 @@ Guardar el último recibo confirmado; reintentar desde puesto seguro sin duplica
 
 ## Misiones que abre
 
-- [P11 · Lo que la ceniza todavía quiere](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-P11)
+- [F03 · El hambre detrás del altar](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-F03)
 
 [Índice de misiones](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Misiones)

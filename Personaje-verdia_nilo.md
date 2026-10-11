@@ -26,6 +26,50 @@ Explica opciones sin dirigir decisiones. Su trabajo termina cuando alguien pide 
 
 Conversación cercana; la ocupación aporta vocabulario, no un acento caricaturesco.
 
+## Primeros años y lo que aprendió a querer
+
+Nilo acompañaba viajes llevando comida y conversación cuando una familia no podía contratar guía. Le gustaba escuchar por qué alguien quería salir, no únicamente adónde iba. En una ruta recibió una pregunta sobre peligro y respondió con certeza para que la persona durmiera. Al principio pensó que calmar era una herramienta tan necesaria como una manta.
+
+## Aprendizaje, decisiones y vínculos
+
+Prometió un destino tranquilo y hubo una dificultad que podía haber explicado. La persona llegó, pero dijo que habría escogido otra preparación de haberlo sabido. Nilo confundía gratitud por acompañar con aprobación de todo lo dicho. Empezó a ofrecer advertencias tan numerosas que parecían otra manera de conducir la elección, hasta comprender que informar también requiere proporción.
+
+## Lo que cambia y lo que todavía pesa
+
+Murió con cuarenta y siete años en AV 291 y eligió rutas de Verdia sin ser juez de almas. Aquí volvió a prometer serenidad a quien aún sentía miedo. La misión aprende a describir opciones y aceptar pausa. Nadie tiene que atravesar una puerta para demostrar que agradece su servicio y él no transforma cuidado en autoridad sobre reincarnación.
+
+## Vida cotidiana fuera de la misión
+
+Disfruta caminar sin destino encargado y volver por un camino diferente. Tras el arco puede decir que no conoce una sensación que el viajero aún no ha vivido. Conserva hospitalidad sin fingir que todas las transiciones serán cómodas.
+
+## Qué piensa de Fuatia
+
+Fuatia también quiere proteger y puede ofrecer seguridad mediante castigo. Nilo le pregunta cuánto sabe de lo que un protegido preferiría elegir. No exige que deje de intervenir: quiere que una ayuda deje espacio para una negativa y una ruta diferente.
+
+## Antes del cambio
+
+`VID_verdia_nilo_1` · condición `visita_autorizada`; escena repetible sin premio adicional.
+
+> **[Nilo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-verdia_nilo):** Dije que estaría tranquilo para que pudiera dormir. Llegó con miedo y creyó haber fallado a mi promesa.
+>
+> **[Eneas](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-verdia_eneas):** Un miedo no debería tener que pedirte disculpas.
+>
+> **[Nilo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-verdia_nilo):** Quise regalar alivio y entregué una obligación bastante rara.
+>
+> **[Eneas](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-verdia_eneas):** Hoy podemos ofrecer compañía sin describir de antemano cómo se sentirá.
+
+## Después del arco personal
+
+`VID_verdia_nilo_2` · condición `mision_personal_completada`; escena repetible sin premio adicional.
+
+> **[Nilo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-verdia_nilo):** La persona decidió quedarse en la banca. El camino sigue abierto sin llevarla hoy.
+>
+> **[Amaranta](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-verdia_amaranta):** ¿También podrás quedarte?
+>
+> **[Nilo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-verdia_nilo):** Sí. No tengo que llamar retraso a toda conversación que se detiene.
+>
+> **[Amaranta](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-verdia_amaranta):** Entonces escogeremos sombra y hablaremos de tus paseos sin encargo.
+
 ## Misión personal
 
 [V_verdia_nilo · El guía que no decide](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_verdia_nilo)

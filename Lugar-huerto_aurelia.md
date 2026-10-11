@@ -35,3 +35,7 @@
 ## Encuentro comunitario
 
 [E14 · El picnic con sombra](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E14)
+
+## Recursos y motivos para regresar
+
+- [Huerto de Aurelia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Recursos-huerto_aurelia)

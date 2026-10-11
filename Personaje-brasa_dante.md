@@ -26,6 +26,50 @@ Cobra preparación transparente y devuelve cuando cancela. Publica ruta alternat
 
 Conversación cercana; la ocupación aporta vocabulario, no un acento caricaturesco.
 
+## Primeros años y lo que aprendió a querer
+
+Dante entró a guiar visitantes porque disfrutaba volver interesante un lugar que conocía desde niño. Le gustaba que una calle habitual pudiera asombrar a alguien nuevo. Ahorraba para mejorar equipo y cada cancelación parecía retrasar una vida propia fuera de turnos. Esa presión no explicaba todo: también disfrutaba ser el guía que conseguía lo que otros consideraban imposible.
+
+## Aprendizaje, decisiones y vínculos
+
+Aceptó un recorrido con mala visibilidad por no devolver el pago. Dijo que conocer terreno compensaría condiciones y el grupo regresó tarde. Rufina alojó visitantes y otros dejaron turnos para ayudar. Nadie murió, pero el riesgo y el costo se trasladaron a personas que no habían contratado la aventura. Dante quiso agradecer antes de hablar de restitución.
+
+## Lo que cambia y lo que todavía pesa
+
+Las quejas le hicieron prometer nunca cancelar de nuevo, como si un servicio más heroico reparara el problema. La misión cambia cobro, preparación y devolución, además de una ruta alternativa con valor propio. Un visitante puede escoger no salir y recibir lo correspondiente. Dante conserva deseo de guiar, pero deja de medir talento por la capacidad de negar un límite.
+
+## Vida cotidiana fuera de la misión
+
+Le gusta merendar en miradores accesibles y escuchar qué vio un visitante en un paseo corto. Tras el arco puede tener un día de ingreso menor sin convertirlo en humillación profesional. Rufina no queda como alojamiento gratuito por si su plan se vuelve a desordenar.
+
+## Qué piensa de Fuatia
+
+Pediría a Fuatia un viento favorable y no usará esa petición como garantía comercial. Si la diosa no interviene, el contrato sigue necesitando devolución. Si interviene, el grupo conserva derecho a retirarse; una aparición divina no vuelve obligatoria una excursión.
+
+## Antes del cambio
+
+`VID_brasa_dante_1` · condición `visita_autorizada`; escena repetible sin premio adicional.
+
+> **[Dante](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-brasa_dante):** Tuve el dinero para devolverlo en la mano. Lo volví a guardar y dije que conocía el camino.
+>
+> **[Rufina](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-brasa_rufina):** Después el precio lo pagaron también quienes abrieron los baños fuera de turno.
+>
+> **[Dante](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-brasa_dante):** Estoy preparando el reintegro de esas horas, no otra visita de agradecimiento.
+>
+> **[Rufina](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-brasa_rufina):** Gracias. La conversación será más fácil cuando no tenga que transformarse en otro servicio.
+
+## Después del arco personal
+
+`VID_brasa_dante_2` · condición `mision_personal_completada`; escena repetible sin premio adicional.
+
+> **[Dante](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-brasa_dante):** Cancelé y devolví. La persona escogió paseo corto sin que yo lo llamara consuelo.
+>
+> **[Idalia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-brasa_idalia):** ¿Te pareció bastante aventura?
+>
+> **[Dante](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-brasa_dante):** A ella sí. Yo tuve que dejar de evaluar su tarde por la distancia que había logrado guiarla.
+>
+> **[Idalia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-brasa_idalia):** Hoy cenaremos en un lugar donde ninguno tenga que demostrar nada.
+
 ## Misión personal
 
 [V_brasa_dante · La excursión que no sale](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_brasa_dante)

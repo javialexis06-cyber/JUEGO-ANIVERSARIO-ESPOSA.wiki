@@ -26,6 +26,50 @@ Ofrece apoyo y descanso sin resolver responsabilidad ajena. Descubre que pedir d
 
 Conversación cercana; la ocupación aporta vocabulario, no un acento caricaturesco.
 
+## Primeros años y lo que aprendió a querer
+
+Leire cuidó familiares leyendo gestos que otras personas no advertían. Anticipar agua, abrigo o compañía le permitía aliviar una jornada y daba afecto concreto a su oficio. También aprendió a evitar preguntar porque parecía más atento saber ya. Se sentía poco útil ante alguien cuyas preferencias no reconocía enseguida.
+
+## Aprendizaje, decisiones y vínculos
+
+En Senda preparó respuestas para almas agotadas. Escogía un lugar, una duración y palabras suaves antes de escuchar. Una persona siguió el plan y luego pidió estar sola; Leire presentó otras opciones en vez de permitirlo. Su amabilidad había ocupado espacio hasta que la única respuesta fácil era aceptar.
+
+## Lo que cambia y lo que todavía pesa
+
+La misión diferencia ayuda material, escucha y decisión. Puede ofrecer un vaso antes de una conversación sin seleccionar después toda reparación. Leire sigue viva y mantiene descanso fuera del plano. No se exige que una alma narre dolor para justificar el cuidado recibido ni que ella produzca alivio visible para acreditar una buena jornada.
+
+## Vida cotidiana fuera de la misión
+
+Disfruta tareas con música, prepara una comida favorita sin repartirla siempre y después del arco pregunta por lo que alguien quiere hoy aunque creyera conocerlo. Puede admitir que no sabe ayudar y ofrecer compañía mientras busca una opción autorizada.
+
+## Qué piensa de Fuatia
+
+Fuatia conoce necesidades materiales con una presencia que Leire no tiene, pero también puede decidir demasiado pronto cómo debería recibirse un favor. Leire defenderá preguntar si se desea aparición, conversación o una ayuda discreta. No toda persona protegida quiere ser visitada por una diosa.
+
+## Antes del cambio
+
+`VID_senda_leire_1` · condición `visita_autorizada`; escena repetible sin premio adicional.
+
+> **[Leire](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-senda_leire):** Ya había escogido la banca, el horario y lo que diría si lloraba. No había preguntado si quería sentarse.
+>
+> **[Iria](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-senda_iria):** ¿Qué pidió?
+>
+> **[Leire](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-senda_leire):** Estar sola. Yo respondí que conocía otra banca más tranquila.
+>
+> **[Iria](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-senda_iria):** Podemos ofrecer una salida donde no haya otra invitación escondida.
+
+## Después del arco personal
+
+`VID_senda_leire_2` · condición `mision_personal_completada`; escena repetible sin premio adicional.
+
+> **[Leire](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-senda_leire):** Hoy pregunté y eligió nada de lo que tenía preparado.
+>
+> **[Nora](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-senda_nora):** ¿Pudiste dejarlo ahí?
+>
+> **[Leire](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-senda_leire):** Sí. Después hice una comida para mí que no tuve que llamar reserva de acompañamiento.
+>
+> **[Nora](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-senda_nora):** Me gusta oírte hablar de una preferencia tuya.
+
 ## Misión personal
 
 [V_senda_leire · La silla antes de la prueba](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_senda_leire)

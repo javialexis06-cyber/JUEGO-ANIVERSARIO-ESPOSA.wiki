@@ -26,6 +26,50 @@ Registra temperatura y reserva, acepta descansos y no usa animales como máquina
 
 Conversación cercana; la ocupación aporta vocabulario, no un acento caricaturesco.
 
+## Primeros años y lo que aprendió a querer
+
+Tarek heredó ganado y sabía reconocer preferencias antes de poder llevar un registro completo. Su familia se enorgullecía de no necesitar ayuda externa. Cuando ofreció una mejora, quiso demostrar que conservar tradición no era repetir sin pensar. Una cría se acercaba a una sombra que él había preparado y ese pequeño resultado le dio más alegría que cualquier contrato grande.
+
+## Aprendizaje, decisiones y vínculos
+
+La técnica de enfriamiento funcionó en el establo y consumió agua prevista para otros usos. Tarek había calculado bienestar animal sin preguntar quién sostenía la reserva. Cuando Nadia mostró costo, él habló de cariño para no discutir cantidad. Esa defensa hacía parecer que limitar producción era querer menos a sus animales. Mara le ayudó a separar afecto de una promesa comercial excesiva.
+
+## Lo que cambia y lo que todavía pesa
+
+Cancelar una entrega costó prestigio y dinero. La misión registra temperatura, suministro y descanso sin usar vacas como máquinas térmicas. Tarek conserva autoridad ganadera, pero acepta relevo y consumo acordado. La protección de Fuatia no convertirá un animal volcánico en combustible ni permitirá que una bendición reemplace alimentación y espacio.
+
+## Vida cotidiana fuera de la misión
+
+Le gustan los baños cuando ya no tiene una labor pendiente que aparenta urgencia. Tras el arco visita a Rufina sin discutir primero la reserva. Sigue hablando con orgullo del rebaño y puede explicar qué parte no está disponible para un pedido.
+
+## Qué piensa de Fuatia
+
+Fuatia ama a los animales y Tarek espera entenderse con ella; por eso le cuesta más cuando lo critica. No puede usar su afecto como permiso para exigir recursos ajenos. Quiere acuerdos donde el agua de un establo y el descanso de personas no tengan que convertirse en enemigos.
+
+## Antes del cambio
+
+`VID_brasa_tarek_1` · condición `visita_autorizada`; escena repetible sin premio adicional.
+
+> **[Tarek](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-brasa_tarek):** La cría estaba bien. Yo repetía esa frase para no hablar del agua de los baños.
+>
+> **[Rufina](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-brasa_rufina):** Me alegra que esté bien. La frase no llena mi depósito.
+>
+> **[Tarek](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-brasa_tarek):** No quiero que parezca que cuidarla fue una excusa.
+>
+> **[Rufina](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-brasa_rufina):** No lo fue. Fue un cuidado cuyo costo teníamos que acordar.
+
+## Después del arco personal
+
+`VID_brasa_tarek_2` · condición `mision_personal_completada`; escena repetible sin premio adicional.
+
+> **[Tarek](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-brasa_tarek):** Cancelé el pedido. El comprador llamó falta de ambición a dejar descansar al rebaño.
+>
+> **[Mara](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-cuidadora):** ¿Y tú qué pensaste?
+>
+> **[Tarek](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-brasa_tarek):** Que yo mismo habría usado esa frase hace una estación. Hoy la entrega puede esperar.
+>
+> **[Mara](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-cuidadora):** Entonces vamos a comer sin convertir la espera en una tragedia.
+
 ## Misión personal
 
 [V_brasa_tarek · Un refugio antes del producto](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_brasa_tarek)

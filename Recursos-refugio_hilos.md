@@ -1,0 +1,49 @@
+# Refugio de los Hilos · recursos
+
+**Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
+
+Mundo: Senda. Acceso: P14; entrevista de Elián con permiso.
+
+Tecla debe permitir que un testigo contradiga el modelo que hizo para ayudarlo.
+
+## Mica de hilo · mineral
+
+Depósito señalado y autorizado; cupo de seis unidades por ciclo.
+
+- Aislante de circuito y separador de resonancias para invocaciones que no confunden voces con órdenes.
+- Catalizador de un lote de mantenimiento local: dura ocho expediciones, no se gasta por golpe.
+
+## Semilla de algodón de niebla · semilla
+
+Intercambio con banco local o cosecha autorizada; cultivar devuelve una semilla por planta adulta, no una multiplicación infinita.
+
+- Venda y bobina de arco; algodón cultivado, no hilo de alma.
+- Reponer el banco de semillas en encargos renovables de cupo finito.
+
+## Madera de bastidor retirada · madera
+
+Poda acordada, caída natural o recuperación de estructuras descartadas; cupo de ocho unidades por ciclo.
+
+- Carcasa reparable del utensilio de esta región; conserva su función en el tramo final.
+- Armazón de cuatro unidades de munición o un sello elemental, junto con un mineral común de Celia.
+
+## Polillas de telar · fauna
+
+Reducir lámparas dañinas y mantener plantas hospederas; seda solo de prácticas aceptadas, no extracción de criaturas.
+
+- Observación y tareas de rescate que revelan rutas y cambios del ecosistema.
+- Producto de cuidado consentido si la especie lo admite; ninguna criatura ni alma se consume para fabricar armas.
+
+## Combate
+
+Corredores técnicos exteriores, refugio sin combates.
+
+## Renovación y regreso
+
+Ciclo: 3 jornadas dormidas.
+
+Contador de jornadas dormidas y último ciclo reclamado por depósito en la partida. Reentrar, morir, cargar o ver una escena no renueva recursos. No exige fecha real.
+
+Una primera visita resuelve una pregunta; las siguientes abastecen ajustes, lotes de consumibles y encargos locales. El diario indica cupo y próximo ciclo; no es obligatorio visitar todos los destinos. Los materiales básicos de Celia siguen participando en las recetas tardías.
+
+[Reglas, economía y catálogo completo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Confluencia-y-recursos) · [Armas y combate](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Armas-y-combate)

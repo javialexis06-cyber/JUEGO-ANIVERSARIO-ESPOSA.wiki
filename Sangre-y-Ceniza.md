@@ -1,6 +1,6 @@
 # Sangre y Ceniza
 
-**Estado:** Juego existente. La campaña Astra de 24 misiones es una expansión diseñada y aún no integrada.
+**Estado:** Juego existente. La campaña Astra ampliada de 36 misiones es una expansión diseñada y aún no integrada.
 
 # Sangre y Ceniza (survivors oscuro en 3D, hasta 4 jugadores)
 

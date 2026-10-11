@@ -50,7 +50,7 @@ Guardar el último recibo confirmado; reintentar desde puesto seguro sin duplica
 
 ## Misiones que abre
 
-- [P02 · La carta sin campana](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-P02)
+- [F01 · Lo que bebe un surco](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-F01)
 - [E01 · La olla y el baile](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E01)
 - [E02 · Una regata sin carrera](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E02)
 - [E03 · El club de los sombreros feos](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E03)

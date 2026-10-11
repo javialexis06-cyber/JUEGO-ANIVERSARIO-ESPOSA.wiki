@@ -26,6 +26,50 @@ Diseña anclas reparables, comparte instrucciones y reconoce que seguridad inclu
 
 Conversación cercana; la ocupación aporta vocabulario, no un acento caricaturesco.
 
+## Primeros años y lo que aprendió a querer
+
+Héctor disfrutaba fabricar objetos que parecían simples hasta que alguien los abría. Un primer ancla permitió regresar a un equipo y le dio orgullo de una precisión que pocos entendían. Compró herramientas mejores y siguió añadiendo mecanismos que resolvían problemas reales. La acumulación también lo convirtió en la única persona capaz de explicar cómo funcionaba el conjunto.
+
+## Aprendizaje, decisiones y vínculos
+
+Un equipo quedó esperando su vuelta con el objeto intacto. Héctor defendió que nadie había seguido el mantenimiento completo, pero no existía una explicación que pudieran usar sin él. Confundía complejidad con valor y la dependencia con garantía de empleo. Le costó admitir que parte de su seguridad económica descansaba en que otros no aprendieran demasiado bien a reparar.
+
+## Lo que cambia y lo que todavía pesa
+
+La misión ofrece módulos, prueba y manual legible con insumos equivalentes. Héctor no regala todo trabajo ni fabrica retornos ilimitados: comparte conocimiento necesario y puede cobrar mantenimiento real. Sigue vivo y sus anclas requieren permisos, reservas y equipo; una copia de plano no abre todo Senda por sí misma.
+
+## Vida cotidiana fuera de la misión
+
+Hace cajas con compartimientos absurdos por gusto, separados del equipo crítico. Tras el arco puede volver de descanso y encontrar una reparación bien hecha por otro. Disfruta la mezcla de alivio y pequeño orgullo herido sin convertirla en nueva restricción.
+
+## Qué piensa de Fuatia
+
+Fuatia puede sostener balance y Héctor teme que un sistema dependa de invocarla siempre. Propone mecanismos que pueden inspeccionarse y detenerse con recursos humanos. El poder de una diosa complementa un retorno; no debería convertirse en propietario invisible del acceso.
+
+## Antes del cambio
+
+`VID_hilos_hector_1` · condición `visita_autorizada`; escena repetible sin premio adicional.
+
+> **[Héctor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-hilos_hector):** El ancla estaba intacta. Yo lo usaba para decir que el problema era de quien no entendía el manual.
+>
+> **[Mateo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-senda_mateo):** ¿Había un manual que alguien distinto pudiera terminar de leer?
+>
+> **[Héctor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-hilos_hector):** No. Me gustaba que necesitaran llamar al que la había construido.
+>
+> **[Mateo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-senda_mateo):** Puedes seguir siendo artesano sin que el regreso dependa de encontrarte despierto.
+
+## Después del arco personal
+
+`VID_hilos_hector_2` · condición `mision_personal_completada`; escena repetible sin premio adicional.
+
+> **[Héctor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-hilos_hector):** Repararon un módulo mientras descansaba. La primera cosa que sentí no fue alivio.
+>
+> **[Tecla](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-hilos_tecla):** ¿Te molestó no hacer falta?
+>
+> **[Héctor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-hilos_hector):** Sí. Luego vi que seguían teniendo trabajo para mí y nadie estaba atrapado esperándolo.
+>
+> **[Tecla](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-hilos_tecla):** Podemos celebrar las dos cosas sin ocultar tu primera reacción.
+
 ## Misión personal
 
 [V_hilos_hector · El ancla que otra mano entiende](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_hilos_hector)

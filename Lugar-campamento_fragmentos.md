@@ -35,3 +35,8 @@
 ## Encuentro comunitario
 
 [E17 · El museo de cosas inútiles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E17)
+
+## Recursos y motivos para regresar
+
+- [Fragmento Cobrizo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Recursos-fragmentos_cobre)
+- [Fragmento Prismático](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Recursos-fragmentos_cristal)

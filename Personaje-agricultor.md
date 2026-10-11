@@ -26,13 +26,58 @@ Reconoce beneficio recibido y participa en un reparto medible. Reparar exige tra
 
 Conversación cercana; la ocupación aporta vocabulario, no un acento caricaturesco.
 
+## Primeros años y lo que aprendió a querer
+
+Tomás creció aprendiendo que una parcela propia protegía de depender de una familia ajena. Su padre calculaba reservas con preocupación y celebraba cosechas sin mostrar cuánto miedo había pasado antes. Tomás recibió esa combinación como sensatez. Cuando consiguió la tierra, llevaba cuentas que no enseñaba porque la incertidumbre le parecía una vergüenza personal. Hubo temporadas generosas en que ayudó a vecinos de verdad. Esos recuerdos hicieron más fácil defender después una decisión injusta: podía enumerar ayuda anterior cuando alguien reclamaba por lo que estaba haciendo ahora.
+
+## Aprendizaje, decisiones y vínculos
+
+Durante AV 294 reservó agua con una norma que lo favorecía. Sabía que la parcela vecina también esperaba riego y evitó pasar junto al canal después de cerrar su turno. Le había prometido a su familia no perder lo construido y llamó responsabilidad a conservarlo a cualquier precio. Mara propuso revisar el reparto; él pidió que trajeran una modificación escrita antes de discutir. No necesitaba demostrar que la regla era justa, solo conservarla hasta terminar su cosecha. La misma energía que antes usaba para trabajar se volvió habilidad para posponer una conversación.
+
+## Lo que cambia y lo que todavía pesa
+
+El nacimiento de Leo y luego la organización de su residencia escolar le dieron alegrías que no quería mezclar con aquel conflicto. Le enseñaba rutas y hablaba del huerto como fruto de esfuerzo exclusivamente propio. Una pregunta de Alma sobre el canal encontró a Leo repitiendo su versión. Tomás se vio transmitiendo comodidad como si fuera una historia inocente. En su misión reconoce el beneficio recibido y aporta recursos reales; no exige que una familia que perdió cosecha le admire por corregirlo. Puede conservar orgullo por su trabajo sin negar la parte sostenida por otros.
+
+## Vida cotidiana fuera de la misión
+
+Disfruta inventar cuentos sobre herramientas viejas y exagerar cuánto cargaba de joven. Espera cartas de la madre de Leo y las lee sin fingir que no le importan sus visitas. Tras su arco continúa discutiendo costos y no regalará su parcela para parecer cambiado. En la Casa del Huerto respeta espacios propios de Flora y Nina; compartir dirección no los convierte en una pareja ni en una sola familia sin diferencias.
+
+## Qué piensa de Fuatia
+
+Teme que Fuatia lo vea como vio a quienes se aprovecharon de la naturaleza en su nacimiento. Quisiera una señal de perdón rápido y sabe que buscarla puede eludir su deuda con personas reales. Puede disentir de un castigo sin negar el abuso de agua. La historia permite que su reparación avance aunque siga rezando con miedo y todavía no entienda qué piensa la diosa.
+
+## Antes del cambio
+
+`VID_agricultor_1` · condición `visita_autorizada`; escena repetible sin premio adicional.
+
+> **[Tomás](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-agricultor):** A Leo le cuento lo que trabajé para comprar la parcela. Nunca cuánto ayudaron cuando la mantuve.
+>
+> **[Alma](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-maestra):** Los dos relatos pueden caber en la misma mesa. No va a dejar de quererte por oír el segundo.
+>
+> **[Tomás](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-agricultor):** Me preocupa otra cosa: que aprenda a discutir conmigo y descubra que prefiero no contestar.
+>
+> **[Alma](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-maestra):** Ya está aprendiendo. Tú todavía puedes aprender a quedarte en la conversación.
+
+## Después del arco personal
+
+`VID_agricultor_2` · condición `mision_personal_completada`; escena repetible sin premio adicional.
+
+> **[Leo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nino):** ¿Hoy cerraste el canal más temprano porque sobraba agua?
+>
+> **[Tomás](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-agricultor):** Porque no todo el turno era justo. Sobrara o no, había que cambiarlo.
+>
+> **[Leo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nino):** ¿Entonces podemos dibujar una norma distinta al lado del mapa?
+>
+> **[Tomás](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-agricultor):** Podemos. Y pon mi nombre en la anterior; no quiero que parezca que apareció sola.
+
 ## Misión personal
 
 [V_agricultor · La acequia de todos](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_agricultor)
 
 ## Otras historias en las que participa
 
-Su arco personal sostiene por ahora su participación escrita.
+- [F01 · Lo que bebe un surco](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-F01)
+- [F05 · Cuánto dura una sentencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-F05)
 
 ## Relaciones y secretos
 

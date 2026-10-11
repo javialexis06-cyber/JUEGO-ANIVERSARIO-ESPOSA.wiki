@@ -26,6 +26,50 @@ Restaura riberas con Silvana, admite responsabilidad compartida y acuerda compen
 
 Conversación cercana; la ocupación aporta vocabulario, no un acento caricaturesco.
 
+## Primeros años y lo que aprendió a querer
+
+Dalia aprendió juncos por necesidad y terminó disfrutando una planta que podía sostener techo y tejido. Una parcela junto al río le dio ingreso propio y la sensación de que quedarse había sido una decisión, no una falta de alternativas. Cuando Bastián viajaba por encargos, ella le guardaba una comida sin registrarlo como favor. Más tarde ambos tuvieron que aprender que el cariño tampoco volvía ilimitada su disponibilidad.
+
+## Aprendizaje, decisiones y vínculos
+
+Apoyó una rectificación del cauce porque prometía proteger su terreno. El dique redujo erosión en un lado y la aumentó en otro. Dalia acusó al bosque repitiendo una explicación heredada; vecinos de Brumaverde la ayudaron aun después de oírla. Quiso agradecer sin retirar la acusación, como si recibir cuidado no obligara a revisar una historia conveniente.
+
+## Lo que cambia y lo que todavía pesa
+
+Alojar a Tina durante la semana escolar exige horarios, visitas de Bastián y acuerdos que no siempre salen fluidos. Dalia quiere a su sobrina y a veces quiere una tarde sola. Le molesta que pedir relevo parezca rechazarla. Su misión restaura riberas con Silvana y corrige una acusación escrita; en casa aprende a nombrar necesidades sin convertir a la niña en prueba de sacrificio adulto.
+
+## Vida cotidiana fuera de la misión
+
+Teje para vender y también una pieza lenta que no promete terminar a nadie. Después del arco conversa con Tina de plantas sin convertir cada paseo en lección. Mantiene coordinación familiar explícita; no se vuelve madre sustituta por compartir vivienda.
+
+## Qué piensa de Fuatia
+
+Desea protección de Fuatia para el cultivo, pero admite que ella respaldó una obra dañina. La ayuda recibida no le da inocencia retrospectiva ni la excluye de reparar. Si la diosa exige que renuncie a toda ribera, Dalia defiende un cultivo con límites y vigilancia pública.
+
+## Antes del cambio
+
+`VID_lirios_dalia_1` · condición `visita_autorizada`; escena repetible sin premio adicional.
+
+> **[Dalia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-lirios_dalia):** La vecina del bosque me ayudó después de leer mi acusación. Yo no sabía cómo agradecer sin sentirme en deuda.
+>
+> **[Silvana](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-bruma_silvana):** Podías revisar lo escrito. No necesitaba que me quisieras para devolver agua a una orilla.
+>
+> **[Dalia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-lirios_dalia):** Me costó más borrar la frase que mover piedra.
+>
+> **[Silvana](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-bruma_silvana):** A mí también me cuesta revisar frases que ya celebraron los vecinos.
+
+## Después del arco personal
+
+`VID_lirios_dalia_2` · condición `mision_personal_completada`; escena repetible sin premio adicional.
+
+> **[Dalia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-lirios_dalia):** Tina, mañana llega tu papá antes de la merienda. Yo voy a tener una tarde para mí.
+>
+> **[Tina](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-lirios_tina):** ¿Vas a hacer otra cosa que no sea ayudar a alguien?
+>
+> **[Dalia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-lirios_dalia):** Voy a terminar un tejido bastante lento y quizá tampoco lo termine.
+>
+> **[Tina](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-lirios_tina):** Después me lo muestras así. No hay que tenerlo listo para que yo lo vea.
+
 ## Misión personal
 
 [V_lirios_dalia · El río que no firma fronteras](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_lirios_dalia)

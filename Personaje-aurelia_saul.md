@@ -26,6 +26,50 @@ Etiqueta origen y ofrece recetas equivalentes. Una palabra mítica no mejora ene
 
 Conversación cercana; la ocupación aporta vocabulario, no un acento caricaturesco.
 
+## Primeros años y lo que aprendió a querer
+
+Saúl empezó cocina vendiendo alimentos que viajeros podían reconocer lejos de casa. Le gustaba adaptar una receta sin fingir que había nacido allí. En Aurelia una cosecha diferente le dio una oportunidad comercial y clientes interesados en procedencia. La palabra lunar aparecía más en encargos que el sabor que había trabajado durante años.
+
+## Aprendizaje, decisiones y vínculos
+
+Mezcló cosechas terrestres y vendió néctar como enteramente lunar. No era peligroso, pero el relato falso aumentaba precio y ocultaba transporte. Defendía calidad al recibir preguntas de origen. Su carrera había empezado valorando adaptaciones y terminó escondiendo justamente la mezcla que daba al producto su gusto.
+
+## Lo que cambia y lo que todavía pesa
+
+La misión corrige etiqueta, precio y recibo sin tirar alimento seguro. Puede conservar la receta y celebrar una combinación auténtica. Saúl tiene que explicar a compradores qué pagaron, no únicamente presentar un envase nuevo. El comercio entre mundos necesita información que permita decidir, no una distancia convertida en prestigio vacío.
+
+## Vida cotidiana fuera de la misión
+
+Cocina porciones pequeñas para probar con amigos y tiene una receta terrestre que no quiere adaptar. Tras el arco etiqueta aportes de cada cultivo sin avergonzarse de depender de otros lugares. Puede ganar dinero por un plato bueno sin inventarle exclusividad.
+
+## Qué piensa de Fuatia
+
+No venderá bendición de Fuatia como ingrediente. La diosa puede proteger una cosecha y no convertir todos sus derivados en producto elemental superior. Saúl pediría permiso de usar el relato y conservaría trazabilidad aunque la aparición pareciera buena publicidad.
+
+## Antes del cambio
+
+`VID_aurelia_saul_1` · condición `visita_autorizada`; escena repetible sin premio adicional.
+
+> **[Saúl](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-aurelia_saul):** La mezcla sabía bien. Yo contestaba eso cuando preguntaban de dónde venía.
+>
+> **[Valentina](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-orbita_valentina):** En mi balance también usé comida segura para esconder una procedencia distinta.
+>
+> **[Saúl](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-aurelia_saul):** Antes me enorgullecía adaptar. Después empecé a llamarlo lunar como si tierra fuera una vergüenza.
+>
+> **[Valentina](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-orbita_valentina):** Podemos servir la mezcla con todos sus lugares presentes.
+
+## Después del arco personal
+
+`VID_aurelia_saul_2` · condición `mision_personal_completada`; escena repetible sin premio adicional.
+
+> **[Saúl](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-aurelia_saul):** Esta etiqueta dice lo que mezclamos. Vendió menos al principio y alguien volvió por el sabor.
+>
+> **[Óscar](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-aurelia_oscar):** ¿Te parece una noticia bastante buena?
+>
+> **[Saúl](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-aurelia_saul):** Sí. Hoy no necesito que el cliente compre también una aventura que no vivió.
+>
+> **[Óscar](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-aurelia_oscar):** Entonces podemos disfrutar un vaso que no pretenda ser un tratado.
+
 ## Misión personal
 
 [V_aurelia_saul · La etiqueta que sabe igual](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_aurelia_saul)

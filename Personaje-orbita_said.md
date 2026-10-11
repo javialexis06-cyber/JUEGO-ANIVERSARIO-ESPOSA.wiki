@@ -26,6 +26,50 @@ Introduce doble control y relevo, registra su error sin exponer pacientes. El de
 
 Conversación cercana; la ocupación aporta vocabulario, no un acento caricaturesco.
 
+## Primeros años y lo que aprendió a querer
+
+Said eligió medicina para trabajar con preguntas concretas y aprendió que una explicación buena necesitaba tiempo. En puestos anteriores compartía turnos con más personas. La estación ofreció oficio importante y menos relevo; le gustaba conocer a pacientes también como colegas. Esa cercanía empezó a hacer cada descanso parecer una retirada de alguien querido.
+
+## Aprendizaje, decisiones y vínculos
+
+Detectó fatiga propia y continuó. Un error de transcripción de dosis fue corregido a tiempo por otra médica; no hubo una muerte inventada que hiciera dramático el cambio. Said sintió alivio y vergüenza, y quiso compensar trabajando más. La respuesta habría reproducido el riesgo que acababa de observar.
+
+## Lo que cambia y lo que todavía pesa
+
+La misión organiza turnos, segunda revisión y pausa con reserva clínica. No abandona a una estación desprovista de atención ni convierte su cuerpo en fuente infinita. Said puede reconocer talento de quien lo corrigió sin tratarla como asistente de una autoridad intacta. Se atiende a sí mismo con las mismas condiciones que recomendaría a un compañero.
+
+## Vida cotidiana fuera de la misión
+
+Le gusta preparar café para conversación que no debe terminar en ficha. Tras el arco firma cuando está apto y pide relevo antes de que un error lo obligue. Puede vivir una tarde tranquila sin que ocurra nada que pruebe que merecía descansar.
+
+## Qué piensa de Fuatia
+
+No confunde la presencia elemental de Fuatia con atención clínica garantizada. Si la diosa quiere castigar a alguien en la estación, Said reclama aire y tratamiento para quien lo necesite. El cuidado se sostiene por necesidades, no por afinidad del paciente con una alianza divina.
+
+## Antes del cambio
+
+`VID_orbita_said_1` · condición `visita_autorizada`; escena repetible sin premio adicional.
+
+> **[Said](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-orbita_said):** Reconocí fatiga y seguí. Cuando corrigieron la dosis quise quedarme más horas para demostrar atención.
+>
+> **[Tessa](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-orbita_tessa):** ¿Era la misma respuesta que habrías recomendado a otra persona?
+>
+> **[Said](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-orbita_said):** No. Me trataba como si descansar tuviera otro significado cuando yo lo hacía.
+>
+> **[Tessa](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-orbita_tessa):** Podemos preparar un turno que no espere a tu siguiente error.
+
+## Después del arco personal
+
+`VID_orbita_said_2` · condición `mision_personal_completada`; escena repetible sin premio adicional.
+
+> **[Said](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-orbita_said):** Pedí relevo antes de la última consulta. Quedó otra profesional y una reserva clara.
+>
+> **[Helena](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-orbita_helena):** ¿Y cómo estuvo tu tarde?
+>
+> **[Said](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-orbita_said):** Bastante común. Cociné, hablé y no tuve que merecerlo con una crisis evitada.
+>
+> **[Helena](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-orbita_helena):** Quiero aprender esa forma de contar un éxito.
+
 ## Misión personal
 
 [V_orbita_said · El turno de quien cuida](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_orbita_said)

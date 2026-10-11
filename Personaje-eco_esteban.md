@@ -26,6 +26,50 @@ Ayuda a Damián a corregir sin humillarlo y mantiene consentimiento de Isadora. 
 
 Conversación cercana; la ocupación aporta vocabulario, no un acento caricaturesco.
 
+## Primeros años y lo que aprendió a querer
+
+Esteban trabajó como cronista en un plano destruido antes de AV 0. Había empezado con mercados, cambios de oficio y relatos de celebraciones, no con la obligación de explicar una catástrofe. Le gustaba una frase elegante capaz de unir dos voces. Esa preferencia se volvió peligrosa cuando la unión ocultaba decisiones distintas que una comunidad necesitaba conocer.
+
+## Aprendizaje, decisiones y vínculos
+
+Sobrevivió a una primera evacuación y quiso dar un informe que permitiera actuar pronto. Resumió testimonios eliminando discrepancias y una narradora mostró cómo la omisión cambiaba lo que parecía seguro. Él podía citarla correctamente en una línea y haber transformado el sentido del conjunto. La crítica le dolió porque había trabajado de verdad para ayudar.
+
+## Lo que cambia y lo que todavía pesa
+
+Murió con setenta y un años antes del Velo y eligió versiones completas en Verdia. Sigue siglos después, sin ser mortal testigo de eventos posteriores. La misión con Isadora conserva diferencias de puente y ruta sin obligar a que una memoria se borre. Su archivo admite fuente y duda; el jugador no gana derecho a recuerdos privados por necesitar una respuesta para campaña.
+
+## Vida cotidiana fuera de la misión
+
+Escribe cuentos inventados aparte del archivo para no cobrar a los testimonios toda su ambición literaria. Tras el arco pregunta antes de resumir y ofrece acceso a la versión autorizada completa. Puede conversar de una comida del plano perdido sin introducir siempre a Nath en la primera frase.
+
+## Qué piensa de Fuatia
+
+El nacimiento de Fuatia llega por registros posteriores, no por experiencia propia. Esteban distingue hechos y recepción: blancos precisos, protegidos vivos y opiniones diversas. Le incomoda que una deidad reclame como única historia el reconocimiento que desea obtener de quienes la vieron.
+
+## Antes del cambio
+
+`VID_eco_esteban_1` · condición `visita_autorizada`; escena repetible sin premio adicional.
+
+> **[Esteban](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-eco_esteban):** Uní dos voces y la frase quedó mejor. El camino que parecía seguro ya no era el mismo.
+>
+> **[Isadora](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-verdia_isadora):** Yo necesitaba que la duda sobreviviera a tu buena escritura.
+>
+> **[Esteban](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-eco_esteban):** No quiero dejar de escribir bien.
+>
+> **[Isadora](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-verdia_isadora):** Entonces escribe también dónde se separan las voces, sin llamar defecto a esa parte.
+
+## Después del arco personal
+
+`VID_eco_esteban_2` · condición `mision_personal_completada`; escena repetible sin premio adicional.
+
+> **[Esteban](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-eco_esteban):** Hoy guardé un relato entero y preparé el resumen con permiso.
+>
+> **[Berenice](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-verdia_berenice):** ¿Te gustó cómo quedó?
+>
+> **[Esteban](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-eco_esteban):** Sí. También dejé una diferencia que me incomoda porque no sé resolverla.
+>
+> **[Berenice](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-verdia_berenice):** Puede quedarse ahí. No todo archivo necesita terminar como un cuento.
+
 ## Misión personal
 
 [V_eco_esteban · El margen donde cabía otra voz](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_eco_esteban)

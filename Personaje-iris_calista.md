@@ -26,6 +26,50 @@ Presenta alternativas, acepta perder y separa amistad del mandato político. Des
 
 Conversación cercana; la ocupación aporta vocabulario, no un acento caricaturesco.
 
+## Primeros años y lo que aprendió a querer
+
+Calista fue elegida por escuchar sectores que discutían incluso qué debía ofrecer el planeta a visitantes. No heredó una corona ni administra propiedad personal. Le gustaba una asamblea donde nadie debía abandonar su oficio para tener voz. El primer tratado abría comercio que muchos esperaban y ella creyó que anunciarlo pronto protegería una oportunidad frágil.
+
+## Aprendizaje, decisiones y vínculos
+
+Lo anunció antes de votar. Parte del comercio funcionó y eso facilitaba defender el procedimiento como una decisión eficaz. Quienes no participaron podían apreciar un producto y seguir reclamando haber sido excluidos. Calista empezó a oír crítica como amenaza al acuerdo, no como una parte necesaria de representar.
+
+## Lo que cambia y lo que todavía pesa
+
+La misión conserva propuesta, disenso y votación, con la posibilidad de perder. En campaña los protagonistas llegan como invitados; no obtienen títulos sobre Iridalia por ayudar. Calista puede seguir como portavoz si la asamblea lo permite y dejar el cargo sin que el mundo se convierta en enemigo. La legitimidad requiere decisiones repetidas, no un gesto dramático único.
+
+## Vida cotidiana fuera de la misión
+
+Le gusta tocar una pieza musical muy sencilla y después del arco tiene una tarde donde nadie la necesita como resumen del planeta. Puede decir qué prefiere a título propio, distinto de lo votado. No tiene que presentar todo desacuerdo como armonía cultural perfecta.
+
+## Qué piensa de Fuatia
+
+Fuatia puede proteger elementos de Iridalia y Calista no la declara portavoz automática de todos sus seres. Un acuerdo elemental tendrá condiciones que la comunidad comprenda. Respetar el poder y cuestionar un castigo pueden convivir en una alianza limitada.
+
+## Antes del cambio
+
+`VID_iris_calista_1` · condición `visita_autorizada`; escena repetible sin premio adicional.
+
+> **[Calista](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-iris_calista):** Lo dije como si ya hubiéramos escogido. Después el comercio funcionó y yo repetía ese resultado.
+>
+> **[Kenzo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-ambar_kenzo):** Quien quedó fuera seguía teniendo una pregunta de permiso.
+>
+> **[Calista](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-iris_calista):** Quiero defender la propuesta sin apropiarme de la voz que todavía no recibí.
+>
+> **[Kenzo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-ambar_kenzo):** Presentémosla con la posibilidad de que la respuesta no sea la que esperamos.
+
+## Después del arco personal
+
+`VID_iris_calista_2` · condición `mision_personal_completada`; escena repetible sin premio adicional.
+
+> **[Calista](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-iris_calista):** La votación rechazó una parte que yo quería. El acuerdo sigue y el disenso quedó público.
+>
+> **[Orin](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-iris_orin):** ¿Podemos tocar música sin pedirle que lo celebre?
+>
+> **[Calista](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-iris_calista):** Sí. Hoy quiero una canción que me guste a mí, no un himno del resultado.
+>
+> **[Orin](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-iris_orin):** Tengo una bastante breve, incluso si le añades otra discusión.
+
 ## Misión personal
 
 [V_iris_calista · La propuesta que puede perder](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_iris_calista)
@@ -33,6 +77,8 @@ Conversación cercana; la ocupación aporta vocabulario, no un acento caricature
 ## Otras historias en las que participa
 
 - [P20 · Una voz no representa a todos](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-P20)
+- [F06 · Una alianza sin adoración](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-F06)
+- [F12 · Confluencia puede cambiar](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-F12)
 - [S10 · Las cartas de dos negativas](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-S10)
 - [E19 · El cristal que desafina a propósito](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E19)
 

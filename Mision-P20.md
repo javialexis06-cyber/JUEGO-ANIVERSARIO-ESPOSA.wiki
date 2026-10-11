@@ -50,7 +50,7 @@ Guardar el último recibo confirmado; reintentar desde puesto seguro sin duplica
 
 ## Misiones que abre
 
-- [P21 · El pacto que se puede revisar](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-P21)
+- [F06 · Una alianza sin adoración](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-F06)
 - [S10 · Las cartas de dos negativas](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-S10)
 
 [Índice de misiones](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Misiones)

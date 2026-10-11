@@ -4,7 +4,7 @@
 
 ## Cómo iniciar
 
-Completar [P10 · La mañana de los nombres](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-P10).
+Completar [F03 · El hambre detrás del altar](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-F03).
 
 Participan: [Nerea](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-astronoma), [Paloma](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-viajera).
 

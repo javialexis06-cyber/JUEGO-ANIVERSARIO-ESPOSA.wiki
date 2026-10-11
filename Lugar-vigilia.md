@@ -38,3 +38,7 @@
 ## Encuentro comunitario
 
 [E07 · La postal que no da noticias](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E07)
+
+## Recursos y motivos para regresar
+
+- [Vigilia de Ceniza](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Recursos-vigilia)

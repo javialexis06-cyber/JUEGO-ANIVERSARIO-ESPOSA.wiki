@@ -26,6 +26,50 @@ Comparte criterios con cultivadores, publica condiciones y conserva opciones de 
 
 Conversación cercana; la ocupación aporta vocabulario, no un acento caricaturesco.
 
+## Primeros años y lo que aprendió a querer
+
+Yuna guardaba semillas que no tenían mucha demanda y aprendía usos preguntando a hogares que no salían en informes comerciales. Le gustaba una diversidad que no necesitaba parecer exótica. El primer reconocimiento hizo visible años de trabajo poco celebrado. Quiso proteger esa oportunidad y empezó a hablar como si conservar la colección le concediera autoridad sobre todas las futuras selecciones.
+
+## Aprendizaje, decisiones y vínculos
+
+Decidió sola qué debía preservarse. Cuando otro sector pidió reservar una variedad diferente respondió con datos de rentabilidad insuficiente, el mismo lenguaje que antes había rechazado para la suya. Tener una causa valiosa no evitaba que excluyera a quienes sostenían otra memoria o necesidad. Liora podía señalarlo sin borrar su propia sustitución dañina.
+
+## Lo que cambia y lo que todavía pesa
+
+La misión abre prioridades, participación y suministro finito. No se conserva todo mediante espacio ilimitado ni se obliga a cultivar una especie para acreditar virtud. Yuna sigue aportando conocimiento y acepta que una votación no elija su propuesta completa. El tratado de Iridalia protege acceso comunitario y no entrega control al protagonista visitante.
+
+## Vida cotidiana fuera de la misión
+
+Le gustan recetas de familia que puede adaptar por gusto y paseos donde no lleva muestras. Tras el arco ofrece una explicación y deja que otra persona escoja. Puede estar decepcionada por perder una decisión sin llamar destructores a todos los que priorizaron distinto.
+
+## Qué piensa de Fuatia
+
+Quiere que Fuatia premie cuidado sin escoger únicamente al interlocutor que conoce mejor. La diosa podría proteger un lote y aún necesitar revisar qué grupo recibió voz. Yuna defiende diversidad frente a poder enorme mientras recuerda que ella también debe dejar decidir.
+
+## Antes del cambio
+
+`VID_iris_yuna_1` · condición `visita_autorizada`; escena repetible sin premio adicional.
+
+> **[Yuna](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-iris_yuna):** Defendí una semilla ignorada y después usé mi reconocimiento para ignorar otra propuesta.
+>
+> **[Liora](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-iris_liora):** No necesito que desaparezca tu colección para que podamos revisar esa decisión.
+>
+> **[Yuna](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-iris_yuna):** Me cuesta perder una prioridad que ya siento como parte de mí.
+>
+> **[Liora](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-iris_liora):** Podemos decirlo sin convertir la votación en un juicio sobre cuánto quieres el mundo.
+
+## Después del arco personal
+
+`VID_iris_yuna_2` · condición `mision_personal_completada`; escena repetible sin premio adicional.
+
+> **[Yuna](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-iris_yuna):** Hoy eligieron otra variedad para una parte del espacio. Yo expliqué la mía y acepté el resultado.
+>
+> **[Calista](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-iris_calista):** ¿Vas a volver a la siguiente asamblea?
+>
+> **[Yuna](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-iris_yuna):** Sí. Seguir discrepando no significa que la institución ya no me pertenezca.
+>
+> **[Calista](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-iris_calista):** Después podemos comer algo cuya receta nadie tenga que votar.
+
 ## Misión personal
 
 [V_iris_yuna · La lista que dejó una semilla fuera](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_iris_yuna)

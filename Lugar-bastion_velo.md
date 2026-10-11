@@ -38,3 +38,7 @@
 ## Encuentro comunitario
 
 [E12 · El relevo y la comedia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E12)
+
+## Recursos y motivos para regresar
+
+- [Bastión del Velo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Recursos-bastion_velo)

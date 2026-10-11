@@ -4,7 +4,7 @@
 
 ## Cómo iniciar
 
-Completar [P06 · El fuego bajo la piedra](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-P06).
+Completar [F02 · El intercambio falseado](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-F02).
 
 Participan: [Elio](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-bruma_elio), [Idalia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-brasa_idalia), [Azucena](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-vigilia_azucena).
 

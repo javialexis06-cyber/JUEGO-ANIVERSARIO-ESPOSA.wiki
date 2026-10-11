@@ -26,6 +26,50 @@ Estudia sustratos propios, retira especies incompatibles y comunica resultados. 
 
 Conversación cercana; la ocupación aporta vocabulario, no un acento caricaturesco.
 
+## Primeros años y lo que aprendió a querer
+
+Duna quería restaurar paisajes porque le dolía que una intervención dejara lugares sin posibilidad de volver. Aprendió técnicas terrestres que producían verde visible y reconocimiento rápido. Al viajar a Esmeralda vio suelo distinto y supuso que comenzar con una planta resistente daría tiempo para estudiar después. Su deseo de reparar iba por delante de escuchar qué había allí.
+
+## Aprendizaje, decisiones y vínculos
+
+El musgo era incompatible y lo mantuvo en un recinto al detectarlo. Esa parada fue útil y la escondió para conservar financiación que esperaba restauración exterior. Presentó fotografías desde un ángulo que no mostraba el límite. Había detenido un daño y fabricado una historia que podía inducir a otros a repetirlo fuera de protección.
+
+## Lo que cambia y lo que todavía pesa
+
+La misión publica recinto, prueba y condiciones, busca recuperación local sin reemplazar todo por verde terrestre. Duna no tiene que liberar la muestra para demostrar confianza ni eliminarla por vergüenza. Puede mantener investigación consentida con resultados negativos. Restaurar no es convertir cada mundo en un jardín familiar al visitante.
+
+## Vida cotidiana fuera de la misión
+
+Disfruta texturas de piedra que no tienen plantas y compara colores con Pía sin llamarlo experimento. Tras el arco explica lo que no se introducirá antes de mostrar lo que sí funciona. Puede sentir amor por un paisaje que no se parece al suyo.
+
+## Qué piensa de Fuatia
+
+Fuatia controla tierra sin decidir que toda tierra desea el mismo ecosistema. Duna negocia recuperación y escucha formas locales de cuidado. Pedir una intervención para que la luna parezca terrestre repetiría su primera prisa; admirar poder no obliga a usarlo como decorado.
+
+## Antes del cambio
+
+`VID_esmeralda_duna_1` · condición `visita_autorizada`; escena repetible sin premio adicional.
+
+> **[Duna](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-esmeralda_duna):** El recinto protegía afuera. Yo dejé el borde fuera de la fotografía para conservar el apoyo.
+>
+> **[Indira](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-esmeralda_indira):** Otros podían creer que la prueba ya funcionaba fuera.
+>
+> **[Duna](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-esmeralda_duna):** Lo sé. Hacer una buena parada no me autorizaba a esconderla.
+>
+> **[Indira](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-esmeralda_indira):** Presentemos el límite como parte del resultado, no como una nota avergonzada.
+
+## Después del arco personal
+
+`VID_esmeralda_duna_2` · condición `mision_personal_completada`; escena repetible sin premio adicional.
+
+> **[Duna](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-esmeralda_duna):** Hoy me gustó una roca sin intentar imaginar qué plantar encima.
+>
+> **[Pía](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-fragmentos_pia):** ¿Puedo dibujarla o quieres medir textura?
+>
+> **[Duna](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-esmeralda_duna):** Dibujemos. Después habrá una ficha distinta si necesitamos trabajar.
+>
+> **[Pía](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-fragmentos_pia):** Me alegra que el paisaje pueda seguir siendo una visita.
+
 ## Misión personal
 
 [V_esmeralda_duna · El verde que no pertenece aquí](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_esmeralda_duna)

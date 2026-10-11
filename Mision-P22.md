@@ -18,7 +18,7 @@ Desactivar tres nodos de prisión con prueba de contradicción, retiro de autori
 
 ### Inicio
 
-> **vaelthor:** Han construido una alianza que puede romperse. La mía no falla.
+> **[Vael’Thor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-figura_vaelthor):** Han construido una alianza que puede romperse. La mía no falla.
 >
 > **[Sol](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-brasa_sol):** Una taza sin abertura tampoco derrama. Sigue sin servir para beber.
 
@@ -27,10 +27,12 @@ Desactivar tres nodos de prisión con prueba de contradicción, retiro de autori
 > **[Tecla](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-hilos_tecla):** Primer nodo: dos recuerdos. Segundo: permiso retirado. Tercero: una salida utilizada.
 >
 > **[Ella](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-Ella):** No son defectos. Son personas.
+>
+> **[Fuatia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-figura_fuatia):** Esa perfección me estaba cobrando aire de un lugar que su plano no mostraba. La matriz ya sabe detener el cobro.
 
 ### Cierre
 
-> **vaelthor:** Lo perdido no vuelve porque lo nombren.
+> **[Vael’Thor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-figura_vaelthor):** Lo perdido no vuelve porque lo nombren.
 >
 > **[Él](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-El):** Lo sabemos. Por eso dejaremos de perder a quienes todavía pueden salir.
 

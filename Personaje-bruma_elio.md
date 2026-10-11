@@ -26,6 +26,50 @@ Cuida hábitat y acepta que una criatura no revele un manuscrito cuando él quie
 
 Conversación cercana; la ocupación aporta vocabulario, no un acento caricaturesco.
 
+## Primeros años y lo que aprendió a querer
+
+Los conejos de Elio le enseñaron a preparar espacio antes de ofrecer comida. Una pareja de animales tardó semanas en acercarse y él disfrutó un primer contacto que no pudo programar. Ese respeto coexistía con su ambición: quería descubrir algo que otros criadores contarían durante años. Cuando oyó hablar de criaturas míticas, comenzó a ver cuidados ordinarios como antesala de una experiencia más importante.
+
+## Aprendizaje, decisiones y vínculos
+
+El unicornio recuperó parte de una pradera dañada sin dejarla idéntica a la anterior. Elio copió detalles del encuentro y quiso repetirlos como receta. Seleccionó horarios y observadores buscando una nueva manifestación. El animal podía estar sano y no conceder el fenómeno; él empezó a sentirlo como fracaso propio. Mara preguntó cuándo había dejado de alegrarse simplemente de verlo descansar.
+
+## Lo que cambia y lo que todavía pesa
+
+Decidir facilitar una copia autorizada del manuscrito le quitó protagonismo: otros estudiarían la historia sin depender de su presencia. Sintió miedo de volverse prescindible y primero pidió demasiadas condiciones. La misión devuelve el valor al hábitat y permite que el cuidador siga teniendo oficio sin ser dueño de la revelación. No necesita renunciar al asombro, solo dejar de cobrarlo a una criatura.
+
+## Vida cotidiana fuera de la misión
+
+Da nombres provisionales a madrigueras y se ríe cuando cambia el ocupante. Tras el arco puede visitar sin esperar una señal divina. Le gustan excursiones en que nadie saque cuaderno y conserva un boceto malo del unicornio porque recuerda cómo temblaba su mano.
+
+## Qué piensa de Fuatia
+
+Fuatia podría hablar con el animal mejor que él y esa idea despierta celos que no le gusta admitir. Le pediría no reunir público alrededor de una conversación de descanso. La amistad de una diosa tampoco convierte al unicornio en propiedad, y Elio debe aplicarse a sí mismo esa misma regla.
+
+## Antes del cambio
+
+`VID_bruma_elio_1` · condición `visita_autorizada`; escena repetible sin premio adicional.
+
+> **[Elio](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-bruma_elio):** Anoté el momento exacto pensando que podría repetirlo. Me enfadé cuando no pasó nada.
+>
+> **[Mara](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-cuidadora):** ¿El animal estaba bien?
+>
+> **[Elio](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-bruma_elio):** Sí. Esa respuesta dejó de bastarme y ahí empezó el problema.
+>
+> **[Mara](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-cuidadora):** Podemos volver a visitarlo sin preparar un descubrimiento.
+
+## Después del arco personal
+
+`VID_bruma_elio_2` · condición `mision_personal_completada`; escena repetible sin premio adicional.
+
+> **[Elio](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-bruma_elio):** Presté la copia. No preguntaron si tenía que estar yo para entenderla.
+>
+> **[Mara](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-cuidadora):** ¿Te dolió o te dio descanso?
+>
+> **[Elio](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-bruma_elio):** Las dos. Hoy quiero observar una madriguera bastante común.
+>
+> **[Mara](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-cuidadora):** Esa todavía tendrá suficientes cosas para sorprenderte.
+
 ## Misión personal
 
 [V_bruma_elio · La pradera que no es un laboratorio](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_bruma_elio)

@@ -50,6 +50,6 @@ Guardar el último recibo confirmado; reintentar desde puesto seguro sin duplica
 
 ## Misiones que abre
 
-- [P07 · Los tres manuscritos](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-P07)
+- [F02 · El intercambio falseado](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-F02)
 
 [Índice de misiones](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Misiones)

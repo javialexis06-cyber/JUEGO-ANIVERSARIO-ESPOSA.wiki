@@ -26,6 +26,50 @@ Acepta modelos revisables y participación de afectados. Su prueba final usa con
 
 Conversación cercana; la ocupación aporta vocabulario, no un acento caricaturesco.
 
+## Primeros años y lo que aprendió a querer
+
+Tecla aprendió análisis comparando recorridos de personas que atravesaban el mismo lugar y conservaban descripciones distintas. Al inicio disfrutaba esa diversidad porque parecía prometer un modelo más rico. Una evaluación premió una ruta elegante donde cada dato encajaba y ella aprendió a sentir que las excepciones disminuían su capacidad. El modelo fue herramienta antes de convertirse en refugio para una identidad profesional.
+
+## Aprendizaje, decisiones y vínculos
+
+Rechazó un testimonio que no encajaba. Elián seguía atrapado y Tecla medía variaciones en vez de abrir una prueba de salida que parecía demasiado imperfecta. No quería conservarlo allí; estaba esperando la certeza con que podría prometerle rescate. Los dos recuerdos contradictorios no eran mentiras y ella tuvo que admitir que el rigor también exige revisar el supuesto de una sola ruta verdadera.
+
+## Lo que cambia y lo que todavía pesa
+
+Su misión reconoce al testigo como fuente, prueba regreso independiente y deja incertidumbre legible. La crítica a Vael no funciona como excusa para esconder cuánto se parecían sus métodos en una decisión concreta. Tecla es analista viva y no el alma que debe reparar la falta de Elián. Puede acompañar salida sin conceder perdón ni diseñar cómo tendría que sentirse al conseguirla. Su trabajo resulta más difícil y más abierto, no sencillamente menos preciso.
+
+## Vida cotidiana fuera de la misión
+
+Arma juegos de rutas con reglas que pueden cambiar porque son juegos, y disfruta relatos que nadie requiere validar. Tras el arco escribe preguntas en un color distinto de conclusiones. Conserva un modelo bello y lo usa donde sus supuestos sí están demostrados, sin predicar que todo orden es malvado.
+
+## Qué piensa de Fuatia
+
+Ayuda a Fuatia a leer las compensaciones falsas de Vael y no le propone medir almas como materia. La diosa puede sentir intercambios físicos y necesitar escuchar rutas de testigos. Tecla pide conservar diferencias honestas en vez de forzar el equilibrio a un diagrama que agrade.
+
+## Antes del cambio
+
+`VID_hilos_tecla_1` · condición `visita_autorizada`; escena repetible sin premio adicional.
+
+> **[Tecla](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-hilos_tecla):** Su recuerdo no cabía y yo seguí buscando un modelo que sí lo aceptara, sin dejarle probar la salida.
+>
+> **[Héctor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-hilos_hector):** Estabas esperando una certeza que el sistema no tenía.
+>
+> **[Tecla](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-hilos_tecla):** También esperaba seguir siendo la persona que siempre explica bien una ruta.
+>
+> **[Héctor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-hilos_hector):** Hoy puedes explicarnos qué falta. Eso sirve más que otra espera perfecta.
+
+## Después del arco personal
+
+`VID_hilos_tecla_2` · condición `mision_personal_completada`; escena repetible sin premio adicional.
+
+> **[Tecla](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-hilos_tecla):** Hay dos testimonios distintos y dejamos ambas pruebas disponibles.
+>
+> **[Nora](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-senda_nora):** ¿No te molesta la contradicción?
+>
+> **[Tecla](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-hilos_tecla):** Sí. Pero no necesito resolver mi incomodidad antes de respetar las fuentes.
+>
+> **[Nora](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-senda_nora):** Entonces guardemos el informe y leamos algo que no vaya a evaluarnos.
+
 ## Misión personal
 
 [V_hilos_tecla · El patrón que no nos contiene](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_hilos_tecla)

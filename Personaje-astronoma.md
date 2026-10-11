@@ -26,6 +26,50 @@ Comparte intervalos y errores. Repara relación con Ivo sin renunciar a exigir p
 
 Conversación cercana; la ocupación aporta vocabulario, no un acento caricaturesco.
 
+## Primeros años y lo que aprendió a querer
+
+Nerea observaba lunas con su madre y su hermano Ivo usando un instrumento que había que sostener a turnos. Si uno se quedaba más tiempo, otro perdía el momento que esperaba. Las primeras discusiones fueron por esa mirada compartida, no por planetas peligrosos. Le gustaba acertar dónde aparecería una sombra y disfrutar de que alguien confiara en su cálculo. Una noche la predicción falló y llegaron vecinos que habían dejado labores para verla. Nerea quiso esconder el cuaderno; su madre le pidió anotar también esa noche.
+
+## Aprendizaje, decisiones y vínculos
+
+Al estudiar observaciones ajenas descubrió errores mucho mayores que el suyo, pero esa información no le devolvió tranquilidad. Empezó a anunciar únicamente resultados seguros y otros la consideraron una profesional más seria. Cada elogio reforzaba la dificultad de mostrar una hipótesis. Ivo quería expediciones y Nerea organizaba razones para posponerlas. Podían hablar durante horas de técnica sin decir que a ella le daba miedo quedarse sin alguien con quien turnarse el instrumento.
+
+## Lo que cambia y lo que todavía pesa
+
+Hace dos años Ivo viajó a la estación. Una carta hablaba de lo bien que se veía el planeta y Nerea la leyó como reproche a quien no se atrevía a ir. Él recibió una lista de protocolos y la interpretó como falta de alegría por su trabajo. Ambos seguían escribiendo, empeorando una discusión que creían evitar. En la campaña la señal de Nath exige formular una hipótesis pública. Su misión con Ivo no le pide abandonar protocolos ni viajar para probar afecto: puede decir que tiene miedo, estar orgullosa y conservar razones para exigir reserva.
+
+## Vida cotidiana fuera de la misión
+
+Revisa instrumentos con música baja, le encanta un cielo que no está trabajando y tiene pésima letra cuando se entusiasma. Después de su arco publica intervalos y puede admitir que una hipótesis le gusta sin presentarla como prueba. Las cartas a Ivo incluyen una pregunta cotidiana antes del protocolo. Todavía puede tardar en contestar: hay días en que una reparación ocupa una mesa y sus sentimientos no se resuelven con una buena fórmula.
+
+## Qué piensa de Fuatia
+
+Distingue la presencia de Fuatia en el aire de una profecía sobre cada fenómeno del cielo. Le inquieta el alcance de una sequía global por una sentencia local y pedirá registros de compensación. Puede admirar el poder que apaga volcanes y negarse a usar esa admiración como argumento para cerrar una discusión. Ivo le ayudará a mostrar lo que las estaciones también dependen del balance.
+
+## Antes del cambio
+
+`VID_astronoma_1` · condición `visita_autorizada`; escena repetible sin premio adicional.
+
+> **[Nerea](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-astronoma):** A veces miro sin tomar una medida. Mi madre decía que también habíamos subido para eso.
+>
+> **[Alma](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-maestra):** ¿Tu hermano lo sabe o solo recibe páginas de instrucciones?
+>
+> **[Nerea](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-astronoma):** Recibe demasiadas instrucciones. Yo pensaba que decir cuidado ya decía te extraño.
+>
+> **[Alma](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-maestra):** Puede decirlo, pero no siempre con suficiente claridad para quien está lejos.
+
+## Después del arco personal
+
+`VID_astronoma_2` · condición `mision_personal_completada`; escena repetible sin premio adicional.
+
+> **[Nerea](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-astronoma):** Escribí que estoy orgullosa antes de pedirle revisar reservas. Tuve miedo de que una frase anulara la otra.
+>
+> **[Paloma](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-viajera):** Las dos llegaron. No tuve que escoger cuál transportar.
+>
+> **[Nerea](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-astronoma):** Gracias. ¿Y había una respuesta que no sonara a informe de misión?
+>
+> **[Paloma](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-viajera):** Preguntó si sigues perdiendo el lápiz detrás de la oreja. No parecía un reproche.
+
 ## Misión personal
 
 [V_astronoma · El cielo con margen de error](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_astronoma)

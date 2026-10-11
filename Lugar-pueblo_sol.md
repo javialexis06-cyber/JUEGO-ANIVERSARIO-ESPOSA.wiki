@@ -70,3 +70,7 @@
 ## Encuentro comunitario
 
 [E01 · La olla y el baile](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E01)
+
+## Recursos y motivos para regresar
+
+- [Pueblo del Sol](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Recursos-pueblo_sol)

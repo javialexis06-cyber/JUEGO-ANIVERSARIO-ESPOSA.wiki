@@ -26,6 +26,50 @@ Publica condiciones y variación, diseña uso adecuado y evita prometer precisi�
 
 Conversación cercana; la ocupación aporta vocabulario, no un acento caricaturesco.
 
+## Primeros años y lo que aprendió a querer
+
+Pía empezó cristales por colores que cambiaban al girar y estudió después propiedades que no se veían igual de fácil. Su primer prisma estable recibió atención profesional y le gustó que un objeto hermoso tuviera una función precisa. Presentar resultados requería plazos que la práctica completa no siempre cumplía. Empezó a considerar una prueba buena como garantía de las siguientes.
+
+## Aprendizaje, decisiones y vínculos
+
+Gaspar instaló una pieza que cambiaba con temperatura. Pía había comprobado una sola condición y no había escrito el intervalo faltante. Defendió que la lectura original era verdadera antes de admitir que estable significaba algo más amplio al vender. El error exigía contactar un uso real, no añadir otra frase al artículo.
+
+## Lo que cambia y lo que todavía pesa
+
+La misión calibra, deja rango y distingue pieza de colección de componente funcional. Un prisma sirve a instrumentos o armas según condiciones probadas, no por rareza estética sola. Pía conserva gusto por estudiar y puede publicar un resultado limitado sin sentir que vuelve a ser una aprendiz sin valor.
+
+## Vida cotidiana fuera de la misión
+
+Dibuja colores que el cristal nunca produce y mantiene esas hojas fuera de fichas técnicas. Tras el arco pregunta dónde funcionará una pieza antes de garantizarla. Puede mostrar una que le gusta sin buscarle utilidad obligatoria para campaña.
+
+## Qué piensa de Fuatia
+
+Los ojos elementales de Fuatia podrían parecer una escala perfecta y Pía no los convierte en sensor sin acuerdo. Una manifestación de fuego no certifica temperatura de cada entorno. Necesita leer balance y uso, no únicamente copiar colores para un prisma bendecido.
+
+## Antes del cambio
+
+`VID_fragmentos_pia_1` · condición `visita_autorizada`; escena repetible sin premio adicional.
+
+> **[Pía](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-fragmentos_pia):** Lo llamé estable porque aquella prueba no cambió. La palabra viajó más lejos que la condición.
+>
+> **[Gaspar](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nocturna_gaspar):** Yo lo instalé suponiendo que ambas estaban en la ficha.
+>
+> **[Pía](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-fragmentos_pia):** Podemos corregir las dos promesas sin decir que el prisma no tenía ninguna propiedad útil.
+>
+> **[Gaspar](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nocturna_gaspar):** Sí. Después me gustaría mirarlo sin ponerle una tarea.
+
+## Después del arco personal
+
+`VID_fragmentos_pia_2` · condición `mision_personal_completada`; escena repetible sin premio adicional.
+
+> **[Pía](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-fragmentos_pia):** Esta pieza queda para colección. No tiene que sostener retorno ni una lectura de campaña.
+>
+> **[Duna](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-esmeralda_duna):** ¿Entonces podemos dibujarla aunque nos salgan colores inventados?
+>
+> **[Pía](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-fragmentos_pia):** Claro. Guardamos otra hoja para lo que sí medimos.
+>
+> **[Duna](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-esmeralda_duna):** Me gusta un cristal que hoy no necesita aprobar nada.
+
 ## Misión personal
 
 [V_fragmentos_pia · El prisma bajo otra luz](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_fragmentos_pia)

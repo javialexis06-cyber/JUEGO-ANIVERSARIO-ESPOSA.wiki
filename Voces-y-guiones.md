@@ -2,7 +2,7 @@
 
 **Guiones completos; audio nuevo pendiente.**
 
-1318 líneas para 151 voces; 1317 tomas únicas por hablante/texto, 80 642 caracteres únicos. Duración estimada: 93,6 minutos a 145 palabras/minuto; no es una medición de audio ni un presupuesto.
+2750 líneas para 152 voces; 2749 tomas únicas por hablante/texto, 181192 caracteres únicos. Duración estimada: 211.1 minutos a 145 palabras/minuto; no es una medición de audio ni un presupuesto.
 
 No se ha ejecutado generación ni gasto en ElevenLabs. La promoción y los modelos deben comprobarse al producir; los diálogos de pareja necesitan su adaptación antes de ir a la edición de amigos.
 
@@ -20,7 +20,7 @@ No se ha ejecutado generación ni gasto en ElevenLabs. La promoción y los model
 - [Damián](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-archivero)
 - [Renata](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-artesana)
 - [Nerea](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-astronoma)
-- [aura](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-aura)
+- [Aura](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-aura)
 - [Aitana](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-aurelia_aitana)
 - [Kiara](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-aurelia_kiara)
 - [Óscar](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-aurelia_oscar)
@@ -45,7 +45,7 @@ No se ha ejecutado generación ni gasto en ElevenLabs. La promoción y los model
 - [Eliana](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-canalizadora_aura)
 - [Serena](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-canalizadora_lara)
 - [Olivia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-carpintera)
-- [celia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-celia)
+- [Celia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-celia)
 - [Simón](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-cocinero)
 - [Conde Sangrevil](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-conde)
 - [Mara](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-cuidadora)
@@ -66,6 +66,7 @@ No se ha ejecutado generación ni gasto en ElevenLabs. La promoción y los model
 - [Lázaro](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-fragmentos_lazaro)
 - [Pía](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-fragmentos_pia)
 - [Uma](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-fragmentos_uma)
+- [Fuatia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-fuatia)
 - [Gael](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-guardabosques)
 - [Bruno](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-herrero)
 - [Asha](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-hilos_asha)
@@ -78,7 +79,7 @@ No se ha ejecutado generación ni gasto en ElevenLabs. La promoción y los model
 - [Mauro](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-iris_mauro)
 - [Orin](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-iris_orin)
 - [Yuna](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-iris_yuna)
-- [lara](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-lara)
+- [Lara](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-lara)
 - [Bastián](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-lirios_bastian)
 - [Belén](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-lirios_belen)
 - [Dalia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-lirios_dalia)
@@ -92,7 +93,7 @@ No se ha ejecutado generación ni gasto en ElevenLabs. La promoción y los model
 - [Darío](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-minero)
 - [Lía](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-musica)
 - [Narrador](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-narrador)
-- [nathgora](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-nathgora)
+- [Nath’Gora](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-nathgora)
 - [Anselmo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-nieve_anselmo)
 - [Celeste](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-nieve_celeste)
 - [Eira](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-nieve_eira)
@@ -139,7 +140,7 @@ No se ha ejecutado generación ni gasto en ElevenLabs. La promoción y los model
 - [Nora](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-senda_nora)
 - [Ofelia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-senda_ofelia)
 - [Pablo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-senda_pablo)
-- [vaelthor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-vaelthor)
+- [Vael’Thor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-vaelthor)
 - [Aina](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-verdia_aina)
 - [Amaranta](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-verdia_amaranta)
 - [Berenice](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-verdia_berenice)

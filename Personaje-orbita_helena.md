@@ -26,6 +26,50 @@ Publica costos de éxito y permite abortar misión sin castigo laboral. Los trat
 
 Conversación cercana; la ocupación aporta vocabulario, no un acento caricaturesco.
 
+## Primeros años y lo que aprendió a querer
+
+Helena empezó coordinación de viajes organizando carga que otras personas consideraban rutinaria. Le gustaba que una salida pudiera ocurrir porque alguien había pensado detalles sin espectáculo. Cuando se propuso una estación estable vio la posibilidad de un trabajo compartido duradero y también una obra que conservaría su nombre. Ambos deseos participaron en las decisiones; ninguno explica por sí solo todo lo que hizo.
+
+## Aprendizaje, decisiones y vínculos
+
+En AV 308 aceptó una carga extra para no perder apoyo. Boris había reservado margen y ella lo utilizó sabiendo que reducía alternativas de retorno. El viaje llegó, pero una contingencia requirió la previsión que el informe final llamó excesiva. Helena presentó éxito completo porque temía que financiar el siguiente vuelo dependiera de una primera historia sin grietas.
+
+## Lo que cambia y lo que todavía pesa
+
+La misión publica maniobra, consumo y reserva real. No vuelve inútil el proyecto ni declara que nadie debiera viajar; obliga a sostenerlo con condiciones que una comunidad pueda discutir. Helena tolera que Boris conserve un criterio diferente y también que se cuestionen márgenes suyos. La estación tiene aire, agua y transporte finitos; los protagonistas son visitantes, no nuevos propietarios del puesto.
+
+## Vida cotidiana fuera de la misión
+
+Le gustan comidas con ingredientes terrestres familiares y juegos donde no debe coordinar turnos. Tras el arco abre reuniones a informes incompletos y no exige una presentación triunfal para mantener empleo. Puede decir que está orgullosa del vuelo sin añadir que todo salió impecable.
+
+## Qué piensa de Fuatia
+
+Fuatia puede ser el aire de la estación y Helena no lo convierte en depósito infinito. Quiere acuerdos de compensación antes de pedir una intervención enorme. Su ambición de viajar conserva lugar dentro del balance, pero no exige que otro territorio pague silenciosamente toda la reserva.
+
+## Antes del cambio
+
+`VID_orbita_helena_1` · condición `visita_autorizada`; escena repetible sin premio adicional.
+
+> **[Helena](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-orbita_helena):** El informe dice que llegamos. No dice de dónde salió la alternativa que Boris dejó preparada.
+>
+> **[Boris](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-orbita_boris):** La alternativa no demuestra que nunca debimos salir. Demuestra que el margen tenía una tarea.
+>
+> **[Helena](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-orbita_helena):** Yo quería una primera historia que no hiciera dudar a quienes pagaban.
+>
+> **[Boris](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-orbita_boris):** Hoy podemos financiar un proyecto que sabe describir sus dudas.
+
+## Después del arco personal
+
+`VID_orbita_helena_2` · condición `mision_personal_completada`; escena repetible sin premio adicional.
+
+> **[Helena](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-orbita_helena):** Dejé el consumo completo en la reunión. Todavía hubo personas que quisieron apoyar el próximo vuelo.
+>
+> **[Rita](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-orbita_rita):** No necesitaban que toda cifra pareciera celebración.
+>
+> **[Helena](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-orbita_helena):** Me alegra. Esta noche quiero cenar sin presidir una aprobación.
+>
+> **[Rita](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-orbita_rita):** Tenemos una mesa donde pueden escogerse platos por gusto.
+
 ## Misión personal
 
 [V_orbita_helena · El vuelo que también puede volver](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_orbita_helena)
@@ -33,6 +77,7 @@ Conversación cercana; la ocupación aporta vocabulario, no un acento caricature
 ## Otras historias en las que participa
 
 - [P17 · Una órbita con reservas](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-P17)
+- [F06 · Una alianza sin adoración](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-F06)
 - [S10 · Las cartas de dos negativas](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-S10)
 
 ## Relaciones y secretos

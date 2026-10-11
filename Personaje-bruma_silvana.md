@@ -26,13 +26,57 @@ Comparte datos y permisos, reconoce daño y distingue conservación de prestigio
 
 Conversación cercana; la ocupación aporta vocabulario, no un acento caricaturesco.
 
+## Primeros años y lo que aprendió a querer
+
+Silvana nació mucho después de la gran crecida, pero creció oyéndola como si continuara cada mañana. Su madre culpaba al puerto y guardaba un objeto rescatado para mostrar cuánto había perdido la familia. Silvana heredó afecto, memoria y una explicación que no había contrastado. Cuidar el bosque le dio una manera de honrar a esa madre sin preguntarse qué otras riberas también habían sido heridas.
+
+## Aprendizaje, decisiones y vínculos
+
+Protegió árboles visibles y permitió retirar otros junto al agua porque parecían jóvenes y abundantes. La erosión llegó despacio. Mientras tanto recibió reconocimiento por el tronco antiguo que podía mostrarse a visitantes. No inventó el valor del árbol protegido, pero disfrutó un logro que hacía menos visible su otro permiso. Gael aprendió esa forma de autoridad antes de discutirla.
+
+## Lo que cambia y lo que todavía pesa
+
+Dalia le reclamó daño y Silvana respondió con la historia de AV 221, aunque ninguna había vivido aquel año. Ada encontró registros actuales; Roque pidió un permiso medido para una rampa. La misión exige firmarlo y reconocer una tala propia mal evaluada. No deja de cuidar árboles por compartir decisiones. Su dificultad más íntima es que revisar el relato de su madre se sienta como deslealtad a una persona amada.
+
+## Vida cotidiana fuera de la misión
+
+Camina rutas que no enseña a turistas porque quiere conservar un gusto privado. Después del arco puede escuchar una crítica sin señalar inmediatamente el árbol que salvó. Sigue necesitando pruebas para un permiso y tiene tardes en que prefiere aprender otro canto de ave.
+
+## Qué piensa de Fuatia
+
+Venera a Fuatia, pero no usará esa relación para anular a Roque. Le atrae que la diosa recuerde cada herida y empieza a sospechar lo que cuesta conservarlas como identidad entera. Defender una tala limitada ante ella es una prueba de cuidado mucho más difícil que nombrar a un enemigo del bosque.
+
+## Antes del cambio
+
+`VID_bruma_silvana_1` · condición `visita_autorizada`; escena repetible sin premio adicional.
+
+> **[Silvana](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-bruma_silvana):** Mi madre contaba la crecida como si yo hubiera visto el agua. A veces yo también digo recordarla.
+>
+> **[Benicio](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-bruma_benicio):** Recordamos escuchar. No es lo mismo, y puede doler casi igual.
+>
+> **[Silvana](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-bruma_silvana):** Si retiro una acusación, parece que dejo de acompañarla.
+>
+> **[Benicio](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-bruma_benicio):** Puedes conservar su dolor sin heredar cada explicación.
+
+## Después del arco personal
+
+`VID_bruma_silvana_2` · condición `mision_personal_completada`; escena repetible sin premio adicional.
+
+> **[Roque](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-bruma_roque):** Firmaste. Pensé que todavía ibas a encontrar otro documento que faltara.
+>
+> **[Silvana](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-bruma_silvana):** Encontré miedo de perder autoridad. No sirve como criterio de suelo.
+>
+> **[Roque](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-bruma_roque):** Yo sigo respondiendo por el corte escondido. No estamos limpiándonos la historia mutuamente.
+>
+> **[Silvana](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-bruma_silvana):** Lo sé. Podemos compartir la revisión sin inventarnos una amistad inmediata.
+
 ## Misión personal
 
 [V_bruma_silvana · Las raíces de la discusión](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_bruma_silvana)
 
 ## Otras historias en las que participa
 
-Su arco personal sostiene por ahora su participación escrita.
+- [F09 · Lo que sostiene una raíz](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-F09)
 
 ## Relaciones y secretos
 

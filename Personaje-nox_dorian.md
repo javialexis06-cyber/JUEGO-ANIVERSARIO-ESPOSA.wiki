@@ -26,6 +26,50 @@ Establece criterio verificable, apelación y relevo. No puede negociar libertade
 
 Conversación cercana; la ocupación aporta vocabulario, no un acento caricaturesco.
 
+## Primeros años y lo que aprendió a querer
+
+Dorian aprendió mando en trabajos donde compartir un turno podía ser más importante que una gran decisión. Le gustaba que cada operario supiera cuándo saldría y a quién dejaría la tarea. Al asumir el perímetro tras una filtración encontró incertidumbre y presión por demostrar control. La regla más simple parecía capaz de dar tranquilidad a una institución que no sabía explicar todavía todo el riesgo.
+
+## Aprendizaje, decisiones y vínculos
+
+Clasificó permisos por origen territorial. La revisión era rápida y dejaba fuera ayuda valiosa sin medir la exposición real. Salma mostró un caso y Dorian pidió no debilitar al puesto mientras se investigaba. La frase trasladaba la investigación al futuro y conservaba un rechazo presente. El sistema tenía responsables vivos; no era una ley natural de Nox que él solo ejecutaba.
+
+## Lo que cambia y lo que todavía pesa
+
+La misión hace visibles condiciones y apelación con controles materiales. Los seis trabajadores del Bastión son vivos autorizados en perímetro, no almas inocentes encerradas. Dorian puede mantener límites fuertes y retirar una discriminación. No permite al jugador visitar una celda por amistad ni clasifica como entidad corrupta a un humano incómodo.
+
+## Vida cotidiana fuera de la misión
+
+Tiene plantas en un lugar del Santuario durante relevos y pregunta cómo crecieron sin su turno. Tras el arco deja que otro coordine mientras descansa. Puede equivocarse en un juego sin recibir burla sobre su capacidad de mando.
+
+## Qué piensa de Fuatia
+
+Fuatia castiga humanos y Dorian no equipara automáticamente esa sentencia con una condición de Nox. Quiere pruebas y dominio de cada institución. La diosa puede ayudar a contener una filtración sin decidir que un empleado sancionado deba quedar dentro de una celda.
+
+## Antes del cambio
+
+`VID_nox_dorian_1` · condición `visita_autorizada`; escena repetible sin premio adicional.
+
+> **[Dorian](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nox_dorian):** El origen cabía en una casilla. La exposición requería preguntas que no quería oír después de la filtración.
+>
+> **[Salma](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nox_salma):** La rapidez de la regla no redujo el riesgo de quien sí entró.
+>
+> **[Dorian](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nox_dorian):** Quería que vieran un puesto estable.
+>
+> **[Salma](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nox_salma):** Podemos estabilizarlo sin fingir que una clasificación cómoda es una prueba.
+
+## Después del arco personal
+
+`VID_nox_dorian_2` · condición `mision_personal_completada`; escena repetible sin premio adicional.
+
+> **[Dorian](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nox_dorian):** El relevo revisó un permiso sin pedirme aprobación de cada línea.
+>
+> **[Mirta](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nox_mirta):** Quedó procedencia y umbral. Podrás consultarlo al volver.
+>
+> **[Dorian](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nox_dorian):** Entonces hoy voy a mirar mis plantas, no el puesto desde lejos.
+>
+> **[Mirta](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nox_mirta):** Buena idea. Siguen siendo tuyas sin estar de guardia también ellas.
+
 ## Misión personal
 
 [V_nox_dorian · El límite escrito con precisión](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_nox_dorian)

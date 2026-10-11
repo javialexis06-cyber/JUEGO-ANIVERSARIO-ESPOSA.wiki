@@ -26,14 +26,60 @@ Introduce alertas visuales y sonoras para todos, solicita ajustes sin abandonar 
 
 Conversación cercana; la ocupación aporta vocabulario, no un acento caricaturesco.
 
+## Primeros años y lo que aprendió a querer
+
+Hugo disfrutaba desmontar lámparas en vez de mirar solamente la luz final. Su primer empleo incluía ruido que nadie medía porque trabajar allí siempre había sonado así. Una tarde reparó un aviso y lo oyó mejor que toda la cuadrilla; aquel logro lo convirtió en la persona encargada de detectar cada falla. La exposición continuó mientras su oído ya no respondía del mismo modo.
+
+## Aprendizaje, decisiones y vínculos
+
+La pérdida auditiva parcial fue gradual y no una maldición ni resultado de un único descuido. Hugo aprendió a mirar labios y a predecir rutinas. Ocultó dificultad por miedo a perder empleo; a veces contestaba una pregunta distinta y culpaba cansancio. Le dolía más imaginar desconfianza en su experiencia que pedir repetir una frase.
+
+## Lo que cambia y lo que todavía pesa
+
+Julián solicitó señales redundantes para el puerto y Hugo encontró una tarea donde su ajuste servía a todos. La misión incorpora alertas visuales y sonoras, no una cura. Explicar lo que necesita puede despertar alivio y rabia por haber tenido que esconderlo. No se convierte en portavoz de toda discapacidad ni debe narrar intimidad para justificar una señal accesible.
+
+## Vida cotidiana fuera de la misión
+
+Le gustan mecanismos con movimiento visible y bromas que el interlocutor repite sin hacer un espectáculo de ayuda. Tras el arco pide condiciones de comunicación sin retirarse del oficio. Puede pasar una tarde en silencio porque lo disfruta, no porque esté aislado.
+
+## Qué piensa de Fuatia
+
+Fuatia puede hablar mediante aire y Hugo le pedirá una aparición que no dependa solo de voz. La divinidad no ofrece restaurar su oído como premio. Él quiere participar en los acuerdos elementales y diseñar señales legibles para quien ve, oye o necesita ambas cosas.
+
+## Antes del cambio
+
+`VID_piedra_hugo_1` · condición `visita_autorizada`; escena repetible sin premio adicional.
+
+> **[Hugo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-piedra_hugo):** Vi el movimiento del aviso antes de oírlo. Durante un tiempo pensé que debía fingir lo contrario.
+>
+> **[Mireya](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-piedra_mireya):** ¿Quién necesitaba que fuera oído para ser un dato válido?
+>
+> **[Hugo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-piedra_hugo):** Yo temía que dejaran de preguntar lo que sabía de lámparas.
+>
+> **[Mireya](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-piedra_mireya):** Seguiremos preguntándolo. También puedes pedir que te miremos al responder.
+
+## Después del arco personal
+
+`VID_piedra_hugo_2` · condición `mision_personal_completada`; escena repetible sin premio adicional.
+
+> **[Hugo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-piedra_hugo):** La señal nueva se entiende sin sonido. La antigua sigue para quien prefiera escucharla.
+>
+> **[Julián](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-lirios_julian):** Pensé que ibas a retirarla como recuerdo de algo mal hecho.
+>
+> **[Hugo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-piedra_hugo):** Funcionaba para algunos. El problema era creer que eso significaba todos.
+>
+> **[Julián](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-lirios_julian):** Hoy lo entendí sin tener que vigilar desde la escalera.
+
 ## Misión personal
 
 [V_piedra_hugo · Una alarma de más de una forma](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_piedra_hugo)
 
 ## Otras historias en las que participa
 
+- [F10 · El aire no firma obediencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-F10)
 - [S09 · La alarma en la canción](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-S09)
 - [E04 · La sinfonía de herramientas quietas](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E04)
+- [T04 · Una marca no es una orden](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-T04)
 
 ## Relaciones y secretos
 

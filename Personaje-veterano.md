@@ -26,6 +26,50 @@ Entrega actas, acepta investigación y forma un relevo sin controlar su versión
 
 Conversación cercana; la ocupación aporta vocabulario, no un acento caricaturesco.
 
+## Primeros años y lo que aprendió a querer
+
+Aurelio empezó transportando provisiones y ganó autoridad porque recordaba quién necesitaba qué antes de que se lo pidieran. Durante sus primeras jornadas resolvía disputas pequeñas llevando dos cantidades distintas en el mismo carro. Le gustaba llegar cuando alguien lo esperaba y sentir que su presencia simplificaba las cosas. Esa utilidad fue real. Con el tiempo empezó a creer que también le correspondía escoger qué información complicaría demasiado a quienes protegía. No heredó una voluntad de ocultar: fue convirtiendo experiencia en derecho a decidir por otros.
+
+## Aprendizaje, decisiones y vínculos
+
+Tenía treinta y tres años en AV 281. Firmó una orden ambigua de cierre para que dos responsables pudieran actuar según su evaluación y evitó escribir quién tendría la última decisión. La frase le pareció flexible antes del accidente y razonable incluso al defenderla después. Gonzalo perdió a su brigada. Aurelio sostuvo convoyes y rescates, trabajo necesario que no corrigió la firma anterior. Años más tarde seguía contando primero lo que hizo bien aquella semana, no por falsedad del recuerdo sino por miedo a que un error borrara una vida útil.
+
+## Lo que cambia y lo que todavía pesa
+
+Al comenzar la Noche volvió a elegir información restringida para evitar pánico. En AV 305 pidió a Damián reservar un reverso mientras organizaban evacuaciones y dejó sin fecha el final de la reserva. Cuando el peligro inmediato cambió, podía revisar la decisión; eligió conservar capacidad de controlar el relato. Reconocerlo amenaza la reputación con la que aún obtiene obediencia. Su misión culmina entregando documentos y aceptando investigación, no celebrando un arrepentimiento privado. Gonzalo tiene derecho a no perdonarlo y el concejo puede relevarlo aunque muchas personas aún lo quieran.
+
+## Vida cotidiana fuera de la misión
+
+Baila sentado, recuerda chistes que nadie le pidió y sabe preparar sopa para mucha gente. Tras el arco puede ofrecer consejo sin presidir toda reunión. Se le escapa un tono de mando y tiene que corregirlo ante quien acaba de interrumpir. No queda excluido de la vida del pueblo como única forma de justicia: sigue teniendo amigos, obligaciones y una autoridad que ahora debe aceptar límites visibles.
+
+## Qué piensa de Fuatia
+
+Admira a Fuatia por actuar con decisión donde instituciones tardan y teme que quiera condenarlo sin escuchar sus convoyes. La pregunta le devuelve un problema propio: él también pedía que lo útil bastara para confiarle secretos. Puede defender revisión de sentencias divinas incluso mientras responde por la suya. No usará una amenaza de la diosa para cerrar otra investigación humana.
+
+## Antes del cambio
+
+`VID_veterano_1` · condición `visita_autorizada`; escena repetible sin premio adicional.
+
+> **[Aurelio](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-veterano):** Este carro llevaba dos cantidades distintas. Me gustaba que nadie tuviera que discutir delante de mí.
+>
+> **[Damián](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-archivero):** ¿Pensabas que la paz era que no se oyera discusión?
+>
+> **[Aurelio](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-veterano):** A veces. Otras entendía bastante bien que solo la estaba aplazando. Las cómodas son las que olvidé explicar.
+>
+> **[Damián](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-archivero):** Podemos registrar ambas. Tu recuerdo tampoco tiene que cerrar como un acta limpia.
+
+## Después del arco personal
+
+`VID_veterano_2` · condición `mision_personal_completada`; escena repetible sin premio adicional.
+
+> **[Aurelio](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-veterano):** La reunión terminó sin pedirme consejo. Vine caminando como si hubiera olvidado un trabajo.
+>
+> **[Rosa](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-posadera):** Puedes ayudar a cortar verduras. Aquí nadie necesita una orden de convoy.
+>
+> **[Aurelio](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-veterano):** No sé cuánto servir. Antes esa era justamente la cosa que todos me preguntaban.
+>
+> **[Rosa](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-posadera):** Pregúntame tú hoy. La mesa seguirá siendo la misma.
+
 ## Misión personal
 
 [V_veterano · La firma debajo de la orden](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_veterano)

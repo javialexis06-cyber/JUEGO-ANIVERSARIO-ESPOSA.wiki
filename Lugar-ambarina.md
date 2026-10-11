@@ -38,3 +38,7 @@
 ## Encuentro comunitario
 
 [E18 · La sombra de una conversación](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E18)
+
+## Recursos y motivos para regresar
+
+- [Ambarina](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Recursos-ambarina)

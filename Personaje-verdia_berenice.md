@@ -26,6 +26,50 @@ Establece permisos y entrega literal. No manda mensajes automáticos que obligue
 
 Conversación cercana; la ocupación aporta vocabulario, no un acento caricaturesco.
 
+## Primeros años y lo que aprendió a querer
+
+Berenice se hizo escribana porque podía prestar palabras a quienes tenían algo claro que decir y poca práctica para escribirlo. Disfrutaba ser útil sin ocupar el lugar del remitente. Al empezar le preguntaba a cada persona si quería leer en voz alta. Con experiencia fue suponiendo intenciones y limpiando frases que le parecían demasiado duras.
+
+## Aprendizaje, decisiones y vínculos
+
+Guardó una carta para evitar un conflicto entre personas que conocía. Planeaba entregarla cuando pudiera acompañar la lectura, pero siempre había un motivo para esperar. El destinatario murió antes. Berenice no puede saber si la carta habría cambiado la relación y se niega a inventar un perdón final para tranquilizarse. Corrigió el acto y habló con afectados todavía en vida.
+
+## Lo que cambia y lo que todavía pesa
+
+Murió con sesenta y ocho años en AV 302 y permanecer en Verdia no le otorgó absolución por defecto ni una nueva oportunidad de entregar a un muerto lo que jamás leyó. La misión trabaja consentimiento, copias y devolución. Puede ofrecer acompañamiento sin retener un texto por miedo al resultado. Su historia distingue un arrepentimiento honesto de una fantasía donde el mundo debe conceder una escena de cierre.
+
+## Vida cotidiana fuera de la misión
+
+Escribe cartas propias con tachones y las deja visibles a quien corresponda. Tras el arco conserva caligrafía bella sin convertirla en filtro de emoción ajena. Le gusta recibir mensajes muy cortos y descubrir que también pueden ser suficientes.
+
+## Qué piensa de Fuatia
+
+A Fuatia le pediría avisos legibles de una sentencia, no documentos que solo embellezcan su voluntad. Una diosa puede temer conflicto y llamarlo protección. Berenice sabe que evitar una conversación también decide el destino de otra persona.
+
+## Antes del cambio
+
+`VID_verdia_berenice_1` · condición `visita_autorizada`; escena repetible sin premio adicional.
+
+> **[Berenice](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-verdia_berenice):** No sé si habría cambiado nada. Me costó aceptar que el arrepentimiento no viene con una respuesta escondida.
+>
+> **[Aina](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-verdia_aina):** Puedes conservar la pregunta sin fabricar una última conversación.
+>
+> **[Berenice](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-verdia_berenice):** Hoy quiero enseñar a escribir una carta sin corregir lo que la persona siente.
+>
+> **[Aina](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-verdia_aina):** Entonces pregúntale primero qué quiere conservar.
+
+## Después del arco personal
+
+`VID_verdia_berenice_2` · condición `mision_personal_completada`; escena repetible sin premio adicional.
+
+> **[Berenice](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-verdia_berenice):** Me pidieron entregar una frase dura. Pregunté si querían acompañamiento y respeté la respuesta.
+>
+> **[Oriel](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-eco_oriel):** ¿Te quedaste esperando que saliera todo bien?
+>
+> **[Berenice](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-verdia_berenice):** Un rato. Después recordé que la carta no me prometía un final cómodo.
+>
+> **[Oriel](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-eco_oriel):** Podemos tomar té sin convertirnos en jurado de lo que sucederá.
+
 ## Misión personal
 
 [V_verdia_berenice · La carta que no me pertenece](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_verdia_berenice)

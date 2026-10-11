@@ -15,7 +15,7 @@ La documentación distingue el juego existente de los diseños. El estado de una
 | Sala de Juegos | Seis familias de juegos para amigos | Mantener economías y contenido separados |
 | Granja | Motor V5 y módulos integrados parcialmente | Capacidades pendientes del plan del motor |
 | Cuadernos de mina K07 | Implementación y comprobaciones locales, código sin publicar | Integrar después de que finalice el trabajo remoto en paralelo |
-| Astra ampliada | Biblia, 142 NPC, 197 misiones y guiones completos | Implementación de estados, condiciones, escenas y premios; producción de audio posterior |
+| Astra ampliada | Biblia ampliada con Fuatia, 142 NPC, 217 misiones y guiones completos | Implementación de estados, condiciones, escenas y premios; producción de audio posterior |
 | Sótano de terror y teléfono de crímenes | Ideas iniciales | Diseñar; no existen campañas completas jugables ni guiones cerrados |
 
 La publicación de esta wiki no levanta la pausa del push del código del juego. Los textos de Astra se publican aquí como documentación del diseño, sin activar misiones.
@@ -31,3 +31,7 @@ La publicación de esta wiki no levanta la pausa del push del código del juego.
 - [Escenas-Premium](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Escenas-Premium)
 - [Musica-y-efectos-de-los-juegos](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Musica-y-efectos-de-los-juegos)
 - [Astra-Canon-base](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Astra-Canon-base)
+- [Fuatia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Fuatia)
+- [Confluencia-y-recursos](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Confluencia-y-recursos)
+- [Recursos-de-los-mundos](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Recursos-de-los-mundos)
+- [Armas-y-combate](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Armas-y-combate)

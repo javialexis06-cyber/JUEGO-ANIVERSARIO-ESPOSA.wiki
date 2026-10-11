@@ -26,6 +26,50 @@ Corrige autoría, comparte seguimiento y conserva el oficio ganado sin apropiars
 
 Conversación cercana; la ocupación aporta vocabulario, no un acento caricaturesco.
 
+## Primeros años y lo que aprendió a querer
+
+Ada quería recuperar una parcela conocida y consiguió estudiar suelos como quien aprende el idioma de un lugar querido. Le gustaba llegar con preguntas que trabajadores mayores no trataban como competencia. La beca prometía continuidad económica y ella sabía cuánto dependía de una evaluación externa. Por eso una oportunidad profesional podía sentirse como un salvavidas, no como prestigio decorativo.
+
+## Aprendizaje, decisiones y vínculos
+
+Un informe le atribuyó sola un hábitat que una cuadrilla conservaba desde antes. No lo escribió así, pero vio la frase antes de publicarse. Pensó que corregirla podía retrasar la beca y prometió reconocer aportes en un artículo siguiente. El siguiente nunca tenía bastante espacio. La omisión se fue volviendo una decisión sostenida, más incómoda que el error inicial.
+
+## Lo que cambia y lo que todavía pesa
+
+Amira necesitó una medición que contrariaba su plan y Ada supo explicarle por qué un beneficio familiar no borraba el desequilibrio. Oírse decirlo le hizo reconocer lo que aún evitaba en su propia carrera. La misión corrige crédito, comparte seguimiento y permite conservar su empleo ganado. No entrega todo mérito a otros por expiación; aprende a separar trabajo propio de apropiación.
+
+## Vida cotidiana fuera de la misión
+
+Le gustan cuadernos usados, almuerzos con conversación que no termine en otra propuesta de estudio y caminar hasta una parcela sin recoger muestras. Tras el arco consulta nombres antes de publicar, incluso cuando eso retrasa una entrega. Sigue aspirando a una investigación importante.
+
+## Qué piensa de Fuatia
+
+Fuatia le ofrece una mirada material que ninguna muestra alcanza. Ada quiere escucharla sin que el testimonio divino borre el de la cuadrilla. Si la diosa premia a una figura visible, le mostrará quienes sostuvieron el cuidado sin recibir una aparición. Investigar también exige preguntar quién queda fuera del relato.
+
+## Antes del cambio
+
+`VID_bruma_ada_1` · condición `visita_autorizada`; escena repetible sin premio adicional.
+
+> **[Ada](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-bruma_ada):** La frase estaba en el borrador. Yo pude escribir al editor y no lo hice.
+>
+> **[Flora](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-botanica):** Puedes explicar cuánto dependías de la beca. Eso no cambia quién había cuidado el hábitat.
+>
+> **[Ada](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-bruma_ada):** Lo sé. Quiero corregir sin fingir que no hice ningún trabajo propio.
+>
+> **[Flora](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-botanica):** Entonces escribamos una autoría completa, no otra incompleta con tu nombre borrado.
+
+## Después del arco personal
+
+`VID_bruma_ada_2` · condición `mision_personal_completada`; escena repetible sin premio adicional.
+
+> **[Ada](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-bruma_ada):** Esta vez faltaba un nombre y pregunté antes de cerrar. La entrega se retrasó.
+>
+> **[Amira](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-bruma_amira):** ¿Perdiste la beca?
+>
+> **[Ada](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-bruma_ada):** No. Pero habría seguido siendo lo correcto si tocaba defenderla con el informe más lento.
+>
+> **[Amira](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-bruma_amira):** Hoy podemos celebrar una cosa sin prometer que todo saldrá fácil.
+
 ## Misión personal
 
 [V_bruma_ada · El nombre bajo el musgo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_bruma_ada)

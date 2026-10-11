@@ -24,7 +24,7 @@ Completar Corte según la Noche. Escena del Lazo y destino de Sangrevil usa el d
 
 ### Giro
 
-> **nathgora:** Siempre habrá alguien dispuesto a comprar otra noche.
+> **[Nath’Gora](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-figura_nathgora):** Siempre habrá alguien dispuesto a comprar otra noche.
 >
 > **[Él](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-El):** Eso no te concede nuestras mañanas.
 >

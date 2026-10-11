@@ -26,6 +26,50 @@ Exige procedencia, devolución y límite de extracción. Recuperar no convierte 
 
 Conversación cercana; la ocupación aporta vocabulario, no un acento caricaturesco.
 
+## Primeros años y lo que aprendió a querer
+
+Axel comenzó recuperación viendo objetos que una catástrofe convertía en restos sin quitarles historia. Al principio preguntaba a evacuados qué querían conservar. Los contratos espaciales prometieron trabajo estable con facturas de propiedad que parecía suficiente revisar. Se acostumbró a tomar una firma empresarial como respuesta antes de escuchar si había otra comunidad reclamando.
+
+## Aprendizaje, decisiones y vínculos
+
+Aceptó una carga que pertenecía a una comunidad evacuada. El vendedor tenía papeles y omitía cómo habían salido los objetos. Axel vio una señal de uso familiar y decidió que no correspondía investigar todo cada vez. La prisa era económica y también un hábito de proteger su papel de recuperador útil de preguntas que podían detener la expedición.
+
+## Lo que cambia y lo que todavía pesa
+
+La misión contrasta propiedad, custodia y permiso, permite devolución y recuperación autorizada. No abandona todo aprovechamiento de asteroides ni convierte a cada contratista en saqueador automático. Axel puede conservar ingreso por rescatar material que sí fue cedido. Hallar no basta para poseer; trasladar una caja no crea una nueva unidad en inventario.
+
+## Vida cotidiana fuera de la misión
+
+Le gustan herramientas que otra persona reparó y consulta sus marcas sin coleccionarlas como trofeo. Tras el arco deja una carga en espera si no puede acreditar consentimiento. Puede sentir frustración por perder contrato sin llamar obstáculo a quienes estaban reclamando su vida.
+
+## Qué piensa de Fuatia
+
+Fuatia puede recuperar suelo y Axel necesita respetar también comunidad. Un permiso elemental no reemplaza al dueño de un objeto. Pediría colaboración para una retirada segura y no vendería el hecho de haber sido ayudado por una diosa como propiedad superior del cargamento.
+
+## Antes del cambio
+
+`VID_fragmentos_axel_1` · condición `visita_autorizada`; escena repetible sin premio adicional.
+
+> **[Axel](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-fragmentos_axel):** La firma era válida para el vendedor. No me decía cómo había llegado el objeto a su almacén.
+>
+> **[Kenzo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-ambar_kenzo):** Yo tuve una firma administrativa y tampoco pude llamarla consentimiento de todos.
+>
+> **[Axel](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-fragmentos_axel):** Quisiera que el oficio fuera tan limpio como una factura ordenada.
+>
+> **[Kenzo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-ambar_kenzo):** Puede ser más cuidadoso. No tiene que dejar de hacer preguntas para parecer eficiente.
+
+## Después del arco personal
+
+`VID_fragmentos_axel_2` · condición `mision_personal_completada`; escena repetible sin premio adicional.
+
+> **[Axel](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-fragmentos_axel):** La carga vuelve a custodia comunitaria. Otra sí quedó autorizada y cobré recuperarla.
+>
+> **[Lázaro](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-fragmentos_lazaro):** ¿Te molesta que no podamos contar ambas como material propio?
+>
+> **[Axel](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-fragmentos_axel):** Hoy me alivia. Quiero conocer qué harán con la que sí nos cedieron.
+>
+> **[Lázaro](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-fragmentos_lazaro):** Tendremos una cuenta que no necesite adornar el hallazgo.
+
 ## Misión personal
 
 [V_fragmentos_axel · El resto que tenía dueño](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_fragmentos_axel)

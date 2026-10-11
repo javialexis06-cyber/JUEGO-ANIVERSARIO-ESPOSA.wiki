@@ -1,0 +1,69 @@
+# T08 · Quien guardó una piedra sin altar
+
+**Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
+
+## Cómo iniciar
+
+Completar [F04 · Los que no celebraron el nacimiento](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-F04).
+
+Participan: [Damián](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-archivero), [Benicio](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-bruma_benicio), [Fuatia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-figura_fuatia).
+
+Zona prevista: [Pueblo del Sol](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Lugar-pueblo_sol).
+
+## Pistas para encontrarla
+
+- Piedra de cuatro colores registrada como préstamo público, no objeto para llevar
+- Nota de catálogo que distingue gratitud de devoción obligatoria
+- Verso de Benicio que anuncia una variante sin nombres familiares
+
+## Cómo completarla
+
+1. Reunir dos pistas públicas autorizadas de una tradición familiar.
+2. Contrastar nota completa sin invadir una vivienda.
+3. Escuchar una variante del relato con permiso o conservar privacidad con cierre equivalente.
+
+## Guion completo
+
+> **[Damián](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-archivero):** Guardaban la piedra porque les recordaba una protección. Nunca levantaron un altar.
+>
+> **[Benicio](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-bruma_benicio):** La copia resumida los hizo devotos perfectos. El relato completo decía agradecidos y asustados.
+>
+> **[Fuatia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-figura_fuatia):** Pueden sentir ambas cosas.
+>
+> **[Ella](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-Ella):** ¿También alguien que recibió un favor hoy?
+>
+> **[Fuatia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-figura_fuatia):** Mientras el miedo no se convierta en otro daño que pretendan justificarme.
+>
+> **[Él](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-El):** Lo registraremos sin obligar a la familia a representar esa discusión para nosotros.
+
+## Decisión y respuestas
+
+Leer relato autorizado o respetar privacidad y documentar únicamente la práctica pública.
+
+### Opción 1
+
+> **[Benicio](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-bruma_benicio):** La versión conserva a quien cuenta y los límites que eligió.
+>
+> **[Fuatia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-figura_fuatia):** No le pediré borrar el miedo para aceptar su agradecimiento.
+
+### Opción 2
+
+> **[Damián](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-archivero):** La ficha no promete un nombre que no nos autorizaron.
+>
+> **[Fuatia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-figura_fuatia):** La piedra sigue siendo suya sin que la historia se vuelva tu hallazgo.
+
+## Recompensa diseñada
+
+**Quien guardó una piedra sin altar** · familia `trofeo` · insignia `I_T08`.
+
+Recuerdo de interpretación del altar, exhibible por ambas ramas sin identificar a una familia que reserve privacidad; no paga monedas por lectura.
+
+Límite: Sin estadísticas, monedas o inventario comercial; lectura y exhibición no pagan.
+
+Una sola entrega, no vendible; no otorga monedas ni multiplicadores globales. Especificación: `Q_T08`.
+
+## Si se interrumpe
+
+Conservar pruebas y reservas confirmadas; posponer sin reloj real y retomar por ruta autorizada. Las ramas ofrecen utilidad equivalente. No se altera clima, cuidado o producción por escuchar un diálogo.
+
+[Índice de misiones](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Misiones)

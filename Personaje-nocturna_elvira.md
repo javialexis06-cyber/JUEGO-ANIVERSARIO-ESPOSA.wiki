@@ -26,6 +26,50 @@ Diseña exhibiciones sin alterar reposo. Los animales oscuros se crían en Celia
 
 Conversación cercana; la ocupación aporta vocabulario, no un acento caricaturesco.
 
+## Primeros años y lo que aprendió a querer
+
+Elvira estudiaba plantas nocturnas porque le gustaba un cuidado que visitantes debían aprender despacio. Algunas especies no lucían como esperaba una exposición y ella disfrutaba explicar la diferencia. Una invitación importante prometió dar visibilidad a su trabajo. Empezó a pensar cómo hacer que la planta se viera mejor bajo luces diseñadas para otra vida.
+
+## Aprendizaje, decisiones y vínculos
+
+La exposición la dañó. Elvira había insistido en rareza y no preguntó cuánto tiempo soportaría ambiente. Quiso conservar fotografías como prueba de que el proyecto sí había tenido valor. La muestra había sido observada por mucha gente y esa cifra no compensaba lo que necesitaba el ser que llevó allí.
+
+## Lo que cambia y lo que todavía pesa
+
+La misión programa observación compatible con oscuridad y regreso, sin poner una planta al servicio de cada visita. Elvira puede enseñar una especie mediante dibujo o explicación si no conviene mostrarla directamente. Su interés científico no depende de poseer un ejemplar cada vez ni de producir una escena más impresionante.
+
+## Vida cotidiana fuera de la misión
+
+Tiene una maceta corriente por gusto, lee bajo luz tenue suficiente y pasea sin fotografiarlo todo. Tras el arco pregunta qué necesita el ejemplar antes de acordar una exhibición. Puede rechazar un honor profesional y conservar deseo de que el oficio sea conocido.
+
+## Qué piensa de Fuatia
+
+Fuatia siente agua y calor de una planta y Elvira quiere escuchar ese conocimiento sin obligarla a lucirse. Le pediría una visita discreta si la aparición luminosa altera descanso. Una diosa amorosa puede aceptar que su aspecto no deba dominar cada encuentro.
+
+## Antes del cambio
+
+`VID_nocturna_elvira_1` · condición `visita_autorizada`; escena repetible sin premio adicional.
+
+> **[Elvira](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nocturna_elvira):** En la fotografía se veía extraordinaria. La usé para no mirar la ficha de daño.
+>
+> **[Valentina](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-orbita_valentina):** La exposición recibió aplausos y la planta no recibió condiciones.
+>
+> **[Elvira](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nocturna_elvira):** Me gustaría conservar la imagen sin anunciar que fue un ejemplo correcto.
+>
+> **[Valentina](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-orbita_valentina):** Puedes identificar cómo se tomó. También forma parte de lo que aprendiste.
+
+## Después del arco personal
+
+`VID_nocturna_elvira_2` · condición `mision_personal_completada`; escena repetible sin premio adicional.
+
+> **[Elvira](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nocturna_elvira):** Hoy mostré el dibujo. Una visita prefirió no ver la planta si había que alterar su noche.
+>
+> **[Naim](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nocturna_naim):** ¿Sentiste que habías ofrecido menos?
+>
+> **[Elvira](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nocturna_elvira):** Al comienzo. Después tuvimos una conversación más larga de la que permite una fotografía.
+>
+> **[Naim](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nocturna_naim):** Quiero aprender esa manera de observar sin reclamar entrada.
+
 ## Misión personal
 
 [V_nocturna_elvira · La belleza que necesita sombra](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_nocturna_elvira)

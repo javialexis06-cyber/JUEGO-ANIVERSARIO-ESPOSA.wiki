@@ -35,6 +35,8 @@ Volver a la granja; plantar una semilla ordinaria a elección y asistir o leer a
 > **[Él](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-El):** Miramos si brotó.
 >
 > **Narrador:** El mundo no quedó terminado. Quedó abierto.
+>
+> **[Fuatia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-figura_fuatia):** Seguiré sintiendo lo que hagan. También podré escuchar cuando discrepen de mí sin dejar de cuidar.
 
 ## Decisión y respuestas
 

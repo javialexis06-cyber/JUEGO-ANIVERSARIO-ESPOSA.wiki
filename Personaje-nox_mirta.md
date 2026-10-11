@@ -26,6 +26,50 @@ Conserva cadena de custodia completa, corrige acusación y permite auditoría. N
 
 Conversación cercana; la ocupación aporta vocabulario, no un acento caricaturesco.
 
+## Primeros años y lo que aprendió a querer
+
+Mirta empezó inventarios porque conocía cuánto podían perder hogares cuando una transferencia no dejaba rastro. Le gustaba devolver precisión a una disputa sin escoger de antemano una persona favorita. Un sistema muy ordenado le permitió hacer trabajo más rápido y se convirtió en un logro por el que la reconocían. Con los años tendió a confiar más en la ficha que en quien decía haber hecho un movimiento.
+
+## Aprendizaje, decisiones y vínculos
+
+Un inventario omitió traslados internos y parecía señalar a un operario como responsable de un faltante. No había robo. Mirta pidió que explicara por qué el registro decía otra cosa, en vez de revisar qué no podía registrar el sistema. El afectado necesitaba defenderse frente a una máquina que parecía más neutral que cualquier testimonio.
+
+## Lo que cambia y lo que todavía pesa
+
+La misión conserva transferencias, corrige acusación y separa evidencia de resumen. La anotación no desaparece para volver limpio el historial. Mirta sigue en perímetro vivo autorizado; no conoce por archivo cada esencia contenida. En campaña participa después del permiso previsto, sin duplicarse en otro pueblo para entregar una pista antes de tiempo.
+
+## Vida cotidiana fuera de la misión
+
+Disfruta ordenar piezas de un juego y puede aceptar una partida sin registro de resultados. Tras el arco deja una opción para anotar datos que el catálogo aún no interpreta, sin conceder por ello materiales. Su precisión incluye preguntar qué no está capturando.
+
+## Qué piensa de Fuatia
+
+Le pediría a Fuatia que el registro de una sentencia incluya revisión y reparación, no solo la herida original que la diosa siente. Una culpa comprobada no vuelve correcta toda pérdida posterior. Mirta puede exigir pruebas a humanos y divinidad sin tratar ambas autoridades como idénticas.
+
+## Antes del cambio
+
+`VID_nox_mirta_1` · condición `visita_autorizada`; escena repetible sin premio adicional.
+
+> **[Mirta](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nox_mirta):** Le pedí que explicara el faltante. Yo no había dejado una casilla para el traslado que sí hizo.
+>
+> **[Salma](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nox_salma):** La ficha parecía más segura que su recuerdo.
+>
+> **[Mirta](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nox_mirta):** Porque tenía todas las líneas rectas. Me cuesta admitir lo fácil que fue confiar en eso.
+>
+> **[Salma](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nox_salma):** Corrijamos el trato además de dibujar otra línea.
+
+## Después del arco personal
+
+`VID_nox_mirta_2` · condición `mision_personal_completada`; escena repetible sin premio adicional.
+
+> **[Mirta](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nox_mirta):** El historial conserva la omisión y la corrección. No tuvimos que borrar al operario para ordenar el caso.
+>
+> **[Viggo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nox_viggo):** ¿Vas a revisar más cosas hoy?
+>
+> **[Mirta](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nox_mirta):** Mañana. Quiero una partida que no termine en inventario de quién se equivocó.
+>
+> **[Viggo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nox_viggo):** Entonces escogeré un juego donde puedas reírte de mis fichas mal puestas.
+
 ## Misión personal
 
 [V_nox_mirta · La pieza que nunca salió](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_nox_mirta)

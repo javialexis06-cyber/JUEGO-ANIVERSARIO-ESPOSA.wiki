@@ -26,6 +26,50 @@ Construye pasos autorizados y rutas que puedan cerrarse por acuerdo, no por capr
 
 Conversación cercana; la ocupación aporta vocabulario, no un acento caricaturesco.
 
+## Primeros años y lo que aprendió a querer
+
+Celino construyó puentes en una vida donde había que escoger entre rapidez y una conexión que durara. Aprendió a escuchar pasos antes de cambiar tablas y disfrutaba ver un cruce que antes obligaba a rodear. La utilidad le dio una seguridad profesional fuerte: si un puente ayudaba a muchos, parecía evidente que debía completarse pronto. Esa cuenta dejaba fuera a quien seguía sin poder entrar.
+
+## Aprendizaje, decisiones y vínculos
+
+Una reparación apresurada conservó ancho y cierre que aislaban a un barrio. El proyecto figuraba terminado porque el paso principal funcionaba. Celino mostró el buen resultado al recibir la primera queja y tardó en escuchar el acceso que faltaba. Corrigió en vida, con costo y revisión, antes de morir con cincuenta y cinco años en AV 270.
+
+## Lo que cambia y lo que todavía pesa
+
+En Verdia quiso conectar todos los jardines y descubrió que alguna comunidad prefería una visita anunciada. La misión distingue acceso seguro de derecho a entrar sin permiso. Celino puede ofrecer puente y dejar un límite respetuoso sin declararlo fracaso. Tampoco usa privacidad como excusa para conservar un trayecto físicamente excluyente.
+
+## Vida cotidiana fuera de la misión
+
+Diseña juguetes de equilibrio y disfruta caminar por un paso que otro construyó. Tras el arco pide conocer usos y consentimiento antes de dibujar conexión. No tiene que verificar cada puente que cruza para demostrar experiencia.
+
+## Qué piensa de Fuatia
+
+A Fuatia le preocupa extracción y Celino le muestra qué desplazamiento evita una obra. Puede aceptar menos material sin admitir que cualquier conexión humana sea lesión injustificable. La diosa tendrá que distinguir un paso compartido de un acceso construido para apropiarse de un jardín.
+
+## Antes del cambio
+
+`VID_verdia_celino_1` · condición `visita_autorizada`; escena repetible sin premio adicional.
+
+> **[Celino](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-verdia_celino):** En el informe decía conectado. El barrio seguía esperando una entrada que pudiera usar.
+>
+> **[Aina](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-verdia_aina):** La palabra cabía porque nadie de allí la había revisado.
+>
+> **[Celino](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-verdia_celino):** Después en Verdia hice lo contrario: quería abrir puertas que nadie me había pedido.
+>
+> **[Aina](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-verdia_aina):** Acceder y entrar todavía necesitan preguntas diferentes.
+
+## Después del arco personal
+
+`VID_verdia_celino_2` · condición `mision_personal_completada`; escena repetible sin premio adicional.
+
+> **[Celino](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-verdia_celino):** Dejé un aviso para solicitar visita. El puente sigue siendo accesible cuando está acordada.
+>
+> **[Isadora](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-verdia_isadora):** ¿Te molesta no poder cruzar ahora?
+>
+> **[Celino](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-verdia_celino):** Un poco. No voy a llamar injusticia a toda preferencia que no coincida con mi paseo.
+>
+> **[Isadora](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-verdia_isadora):** Tenemos otro camino para esta tarde. Puedes escogerlo sin reformar el anterior.
+
 ## Misión personal
 
 [V_verdia_celino · Un puente con permiso en ambas orillas](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_verdia_celino)

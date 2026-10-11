@@ -41,3 +41,7 @@
 ## Encuentro comunitario
 
 [E13 · La comida que no flota](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E13)
+
+## Recursos y motivos para regresar
+
+- [Estación sobre Celia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Recursos-estacion_celia)

@@ -13,3 +13,7 @@ Mitología que conecta Sangre y Ceniza con Nuestra Granjita. Autoría nueva sobr
 - [Astra-Jugabilidad-y-recompensas](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Astra-Jugabilidad-y-recompensas)
 - [Voces-y-guiones](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voces-y-guiones)
 - [Astra-Canon-base](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Astra-Canon-base)
+- [Fuatia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Fuatia)
+- [Confluencia-y-recursos](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Confluencia-y-recursos)
+- [Recursos-de-los-mundos](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Recursos-de-los-mundos)
+- [Armas-y-combate](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Armas-y-combate)

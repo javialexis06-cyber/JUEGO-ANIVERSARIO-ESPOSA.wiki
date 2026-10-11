@@ -24,7 +24,7 @@ Resolver laberinto con dos testimonios no idénticos y una negativa libre. Pista
 
 ### Giro
 
-> **vaelthor:** He corregido su casa. No existe ya aquello que pueda herirlo.
+> **[Vael’Thor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-figura_vaelthor):** He corregido su casa. No existe ya aquello que pueda herirlo.
 >
 > **[Ella](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-Ella):** Tampoco aquello que todavía podría elegir.
 

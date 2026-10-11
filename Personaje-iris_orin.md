@@ -26,6 +26,50 @@ Distingue ciencia, música y creencia. Puede seguir componiendo sin hacer declar
 
 Conversación cercana; la ocupación aporta vocabulario, no un acento caricaturesco.
 
+## Primeros años y lo que aprendió a querer
+
+Orin aprendió música escuchando resonancias distintas de cristal bajo presión. Le gustaba que una piedra tuviera timbre sin convertirse en una voz humana. Quiso que visitantes reconocieran una cultura que a veces describían como un solo sonido. La fama posterior lo convirtió en intérprete del planeta y él empezó a recibir preguntas morales que ninguna nota podía responder.
+
+## Aprendizaje, decisiones y vínculos
+
+Una interpretación suya justificó extracción dañina como si hubiera aprobación natural. Indira mostró presión física y Orin defendió primero lenguaje simbólico. Había presentado símbolo como evidencia cuando convenía a un contrato. No necesitaba renunciar a metáfora, sino dejar de venderla como decisión que otros debían obedecer.
+
+## Lo que cambia y lo que todavía pesa
+
+La misión separa señal, interpretación y consentimiento de comunidad. Iridalia conserva músicas distintas y no se reduce a un instrumento del protagonista. Orin puede componer una respuesta a Fuatia sin fingir que oye cada intención elemental. Las resonancias útiles a bastones tendrán medición y límites, no autoridad moral inherente.
+
+## Vida cotidiana fuera de la misión
+
+Le gusta una melodía terrestre torpe que aprendió de Rita y disfruta tocar para tres personas. Tras el arco explica cuándo está ofreciendo una obra, no un informe. Puede conservar prestigio musical sin una condición de sabio infalible.
+
+## Qué piensa de Fuatia
+
+El lenguaje de Fuatia le parece poderoso, pero no reclamará traducirlo sin escucharla. Una diosa que usa rojo no aprueba automáticamente una forja. Orin quiere una canción donde la protección y el resentimiento puedan convivir sin esconder el costo de ninguna.
+
+## Antes del cambio
+
+`VID_iris_orin_1` · condición `visita_autorizada`; escena repetible sin premio adicional.
+
+> **[Orin](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-iris_orin):** La llamé voz del planeta. Después usaron mi frase para abrir una extracción.
+>
+> **[Indira](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-esmeralda_indira):** La lectura era presión. El acuerdo era humano y necesitaba permiso por otra vía.
+>
+> **[Orin](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-iris_orin):** Puedo conservar la música sin seguir dándole autoridad que no había medido.
+>
+> **[Indira](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-esmeralda_indira):** Sí. La metáfora no necesita convertirse en una licencia.
+
+## Después del arco personal
+
+`VID_iris_orin_2` · condición `mision_personal_completada`; escena repetible sin premio adicional.
+
+> **[Orin](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-iris_orin):** Hoy dije que era una pieza nueva, no una respuesta infalible de cristal.
+>
+> **[Calista](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-iris_calista):** ¿Le gustó al público?
+>
+> **[Orin](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-iris_orin):** A algunos. Otros querían que les resolviera una disputa.
+>
+> **[Calista](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-iris_calista):** Podemos seguir oyéndola aunque no cierre ninguna votación.
+
 ## Misión personal
 
 [V_iris_orin · La nota no es una sentencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_iris_orin)

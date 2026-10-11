@@ -26,6 +26,50 @@ Calibra sin saturar y escucha a quienes usan la lectura. Una marea de maná no l
 
 Conversación cercana; la ocupación aporta vocabulario, no un acento caricaturesco.
 
+## Primeros años y lo que aprendió a querer
+
+Indira estudiaba resonancia porque podía mostrar procesos que nadie percibía directamente. Una señal pequeña le resultaba fascinante y esperaba que otros también la miraran con cuidado. Presentaciones rápidas pedían gráficas claras. Aprendió a aumentar visibilidad y recibió elogios antes de separar cuánto podía amplificar sin perder diferencias necesarias.
+
+## Aprendizaje, decisiones y vínculos
+
+Una lectura de maná saturó el sensor. La gráfica parecía estable y ocultó variaciones de retorno. Indira quería un resultado convincente para sostener el proyecto, no producir una ruta insegura. Sin embargo, había escogido apariencia después de que el rango indicara límites. La intención no restauró la información retirada.
+
+## Lo que cambia y lo que todavía pesa
+
+La misión conserva señal bruta, calibración y parada segura. Orin había usado una resonancia como aprobación moral y ella conoce lo distinto que significa presión. El maná lunar no es un suministro infinito para bastones; se recupera, procesa y limita. Indira puede lograr una demostración interesante sin convertir una variación en defecto que necesite esconder.
+
+## Vida cotidiana fuera de la misión
+
+Escucha música sin graficarla y guarda dibujos de señales por gusto. Tras el arco presenta una lectura poco vistosa con referencia a su escala. Puede recibir una pregunta de Orin sin convertirlo en ejemplo constante de interpretación mala.
+
+## Qué piensa de Fuatia
+
+Fuatia ofrece balance elemental, no un sello automático de aprobación de cada lectura de maná. Indira pedirá correlación y contexto antes de atribuir una señal a su voluntad. Una alianza divina no habilita convertir amplitud en combustible de combate ilimitado.
+
+## Antes del cambio
+
+`VID_esmeralda_indira_1` · condición `visita_autorizada`; escena repetible sin premio adicional.
+
+> **[Indira](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-esmeralda_indira):** Amplifiqué para que vieran la señal. Después ya no se veían las diferencias que importaban.
+>
+> **[Orin](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-iris_orin):** Yo había llamado aprobación a algo que ni siquiera era una decisión.
+>
+> **[Indira](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-esmeralda_indira):** Podemos mostrar lo que medimos sin pedir que el público se emocione de la misma manera.
+>
+> **[Orin](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-iris_orin):** Y hacer música después, cuando nadie vaya a usarla como permiso de extracción.
+
+## Después del arco personal
+
+`VID_esmeralda_indira_2` · condición `mision_personal_completada`; escena repetible sin premio adicional.
+
+> **[Indira](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-esmeralda_indira):** La señal de hoy parece menos espectacular y tiene rango completo.
+>
+> **[Duna](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-esmeralda_duna):** ¿Podemos dejar que alguien pregunte sin defender otra vez el proyecto entero?
+>
+> **[Indira](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-esmeralda_indira):** Sí. Me gustaría que mirara una parte pequeña con calma.
+>
+> **[Duna](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-esmeralda_duna):** Yo también estoy aprendiendo a presentar una prueba que no promete todo el paisaje.
+
 ## Misión personal
 
 [V_esmeralda_indira · El silencio del sensor lleno](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_esmeralda_indira)
@@ -33,6 +77,7 @@ Conversación cercana; la ocupación aporta vocabulario, no un acento caricature
 ## Otras historias en las que participa
 
 - [P18 · Las tres lunas distintas](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-P18)
+- [F11 · Cuatro cuentas y ninguna deuda oculta](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-F11)
 - [E16 · Un dibujo de lo pequeño](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E16)
 
 ## Relaciones y secretos

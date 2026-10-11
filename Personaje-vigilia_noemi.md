@@ -26,6 +26,50 @@ Distingue cuidado inmediato de diagnóstico confirmado, publica correcciones y e
 
 Conversación cercana; la ocupación aporta vocabulario, no un acento caricaturesco.
 
+## Primeros años y lo que aprendió a querer
+
+Noemí eligió una estancia corta en Vigilia para aprender atención de frontera y luego volver a una consulta con horario. Se quedó al ver cuántas personas esperaban turno y comenzó a presentar quedarse como algo que no había podido elegir. Había afecto y necesidad, pero también deseo de un oficio difícil donde su trabajo importara de forma visible. Admitir esa ambición no reduce el cuidado que dio.
+
+## Aprendizaje, decisiones y vínculos
+
+Encontró ceniza en pacientes que no cruzaron y anunció una causa antes de contrastarla. Quería provocar una revisión que las peticiones anteriores no conseguían. El error permitió a Aldán desoír advertencias posteriores y ella quiso responder con certeza todavía mayor. Su autoridad clínica se volvió parte de una lucha donde cada duda parecía regalar poder al otro.
+
+## Lo que cambia y lo que todavía pesa
+
+La misión vuelve a series de muestras, atención y procedencia. Noemí puede retirar una hipótesis y exigir que un síntoma siga siendo atendido. Aldán no queda habilitado a ignorar todo por un informe malo. Durante la reconstrucción pregunta dónde dormirán supervivientes antes de pedir recuerdos útiles para una investigación. No usa cada persona como prueba de que tenía razón.
+
+## Vida cotidiana fuera de la misión
+
+Le gusta cocinar alimentos que no tienen ficha de emergencia y pasear hasta ver la frontera más pequeña desde lejos. Tras el arco toma un turno libre anunciado; otros profesionales continúan sin que su ausencia invalide la vocación. Puede elegir quedarse de nuevo sin llamarlo prisión.
+
+## Qué piensa de Fuatia
+
+Si Fuatia castiga a un explotador, Noemí sigue atendiendo necesidades concretas. No requiere elegir una alianza divina para ofrecer tratamiento. Desea que los cuatro elementos conserven agua y aire del refugio, pero rechaza clasificar a pacientes según cuánto agradan a la deidad.
+
+## Antes del cambio
+
+`VID_vigilia_noemi_1` · condición `visita_autorizada`; escena repetible sin premio adicional.
+
+> **[Noemí](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-vigilia_noemi):** Dije que no podía irme. La verdad es que también quería quedarme y que mi trabajo se notara.
+>
+> **[Rosa](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-posadera):** Puedes quererlo sin convertir cada descanso en traición a la gente que atendiste.
+>
+> **[Noemí](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-vigilia_noemi):** Lo sé en consulta. Me cuesta cuando la persona soy yo.
+>
+> **[Rosa](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-posadera):** Tengo una silla donde no tienes que responder como médica mientras comes.
+
+## Después del arco personal
+
+`VID_vigilia_noemi_2` · condición `mision_personal_completada`; escena repetible sin premio adicional.
+
+> **[Noemí](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-vigilia_noemi):** Retiré la causa del informe, no la necesidad de atender. Aldán lo leyó por completo.
+>
+> **[Aldán](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-vigilia_aldan):** Sí. Esta vez no usaré una duda para fingir que los síntomas también son discutibles.
+>
+> **[Noemí](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-vigilia_noemi):** Bien. Seguiremos discutiendo otras cosas.
+>
+> **[Aldán](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-vigilia_aldan):** Espero que algunas puedan ser qué sopa escoger después del turno.
+
 ## Misión personal
 
 [V_vigilia_noemi · La ceniza no es una culpa](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_vigilia_noemi)
@@ -33,6 +77,7 @@ Conversación cercana; la ocupación aporta vocabulario, no un acento caricature
 ## Otras historias en las que participa
 
 - [P10 · La mañana de los nombres](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-P10)
+- [F03 · El hambre detrás del altar](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-F03)
 - [E07 · La postal que no da noticias](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E07)
 
 ## Relaciones y secretos

@@ -26,6 +26,50 @@ Acepta responsabilidad y una reparación simbólica verificada con testimonio au
 
 Conversación cercana; la ocupación aporta vocabulario, no un acento caricaturesco.
 
+## Primeros años y lo que aprendió a querer
+
+Ofelia aprendió construcción arreglando una vivienda donde cada habitación conservaba algo hecho por un familiar. Le gustaba ver cómo la obra continuaba una vida, no solo cerraba un contrato. Conseguir trabajos mejores parecía confirmar su capacidad. Al prometer reparar una casa sencilla quiso que el cliente agradeciera disponibilidad, aunque ya sospechaba que preferiría otro proyecto si aparecía.
+
+## Aprendizaje, decisiones y vínculos
+
+Aceptó el contrato más rentable y dejó una parte abierta. En mensajes hablaba de materiales pendientes cuando lo que faltaba era decidir volver. Ayudó de verdad a otras personas, pero usaba esos trabajos para sentirse la constructora generosa que no habría podido abandonar a nadie. La familia afectada siguió cargando con la incomodidad que ella convirtió en demora administrativa.
+
+## Lo que cambia y lo que todavía pesa
+
+Murió con cuarenta y dos años en AV 311. Senda no es tortura ni permite que otro pague para comprarle absolución. En su misión identifica promesa, responde por la parte concreta y puede aplazar conversación. La campaña usa una prueba archivada equivalente si aún no quiere seguir; no la obliga a abrirse para que protagonistas avancen. La reparación no exige que una persona viva perdone ni que la casa se rehaga mágicamente por una escena.
+
+## Vida cotidiana fuera de la misión
+
+Tiene recuerdos buenos de obras que terminó y no necesita negarlos para reconocer ésta. Tras el arco puede explicar una medida sin buscar demostrar inocencia general. Una visita futura permite hablar de una ventana favorita, además de su falta; su vida no cabe en el peor contrato.
+
+## Qué piensa de Fuatia
+
+Fuatia le recuerda una autoridad que podría reducirla a quien se aprovechó de otros. Ofelia admite el acto sin aceptar que todo lo que fue deba desaparecer. La diosa puede exigir responsabilidad y disentir de su ritmo, pero Senda conserva voluntad y no se convierte en lugar de castigo elemental.
+
+## Antes del cambio
+
+`VID_senda_ofelia_1` · condición `visita_autorizada`; escena repetible sin premio adicional.
+
+> **[Ofelia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-senda_ofelia):** Hablo de las casas que sí terminé cuando pienso en la que dejé. Es una forma bastante ordenada de no volver a ella.
+>
+> **[Iria](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-senda_iria):** Podemos mirar esa promesa sin pedirte que renuncies a todos tus recuerdos buenos.
+>
+> **[Ofelia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-senda_ofelia):** Me cuesta no usar lo bueno como defensa.
+>
+> **[Iria](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-senda_iria):** Lo conservamos aparte. Aquí necesitamos saber qué quedó pendiente y qué puedes reconocer hoy.
+
+## Después del arco personal
+
+`VID_senda_ofelia_2` · condición `mision_personal_completada`; escena repetible sin premio adicional.
+
+> **[Ofelia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-senda_ofelia):** Hoy pude nombrar la demora sin decir materiales como si hubiera sido una entrega que nunca llegó.
+>
+> **[Mateo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-senda_mateo):** ¿Quieres revisar el siguiente paso?
+>
+> **[Ofelia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-senda_ofelia):** Después. También quiero hablar de una ventana que me gustó construir.
+>
+> **[Mateo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-senda_mateo):** Podemos hacerlo. No toda conversación tuya tiene que ser un examen de esta falta.
+
 ## Misión personal
 
 [V_senda_ofelia · La casa que dejé esperando](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_senda_ofelia)

@@ -38,3 +38,7 @@
 ## Encuentro comunitario
 
 [E19 · El cristal que desafina a propósito](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E19)
+
+## Recursos y motivos para regresar
+
+- [Iridalia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Recursos-iridalia)

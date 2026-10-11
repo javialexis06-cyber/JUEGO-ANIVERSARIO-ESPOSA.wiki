@@ -41,3 +41,7 @@
 ## Encuentro comunitario
 
 [E10 · La tarde sin pruebas](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E10)
+
+## Recursos y motivos para regresar
+
+- [Umbral de la Travesía](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Recursos-travesia)

@@ -41,3 +41,7 @@
 ## Encuentro comunitario
 
 [E02 · Una regata sin carrera](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E02)
+
+## Recursos y motivos para regresar
+
+- [Puerto de los Lirios](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Recursos-puerto_lirios)

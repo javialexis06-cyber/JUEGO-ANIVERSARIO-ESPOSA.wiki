@@ -26,6 +26,50 @@ Separa entidad contenida, sustancia y paciente. Garantiza tratamiento antes de i
 
 Conversación cercana; la ocupación aporta vocabulario, no un acento caricaturesco.
 
+## Primeros años y lo que aprendió a querer
+
+Salma aprendió medicina trabajando con personas cuyo oficio no permitía mostrarse cansadas. Le interesaba cómo explicar un tratamiento sin apropiarse del paciente. Al llegar al perímetro encontró vocabulario de sellos y contaminación mezclado con palabras morales. Quiso hablar rápido con ingenieros para ser útil y adoptó términos que parecían claros solo dentro de cada especialidad.
+
+## Aprendizaje, decisiones y vínculos
+
+Describió un pulmón como corrupto y un guardia leyó juicio sobre la persona. El afectado recibió más vigilancia y menos conversación. Salma defendió que el informe era técnico; al releerlo entendió que el contexto hacía previsible la interpretación. Corregir un término importaba también fuera de la consulta.
+
+## Lo que cambia y lo que todavía pesa
+
+La misión separa lesión, exposición y entidad. Tratar a un operario vivo no convierte a Nox en refugio de inocentes ni permite abrir sus celdas. Salma mantiene diagnóstico y solicita una revisión del trato concreto. No inventa una recuperación mágica porque la contaminación resulte incómoda para el relato del puesto.
+
+## Vida cotidiana fuera de la misión
+
+Tiene recetas que prepara durante relevos y disfruta hablar sin abreviaturas. Tras el arco pide confirmar qué se entendió de un aviso clínico. Puede atender a alguien con responsabilidad disciplinaria sin asumir que ofrecer cuidado lo declara inocente.
+
+## Qué piensa de Fuatia
+
+Si Fuatia desea que un responsable sufra, Salma no convierte tratamiento en desafío teatral; sencillamente sigue su oficio. Cuestionará una restricción que empeore lesión y no presentará la discusión como elegir bien o mal. El dolor de un cuerpo no certifica qué decisión moral debería tomar.
+
+## Antes del cambio
+
+`VID_nox_salma_1` · condición `visita_autorizada`; escena repetible sin premio adicional.
+
+> **[Salma](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nox_salma):** Escribí una palabra del laboratorio y el guardia la leyó como una sentencia.
+>
+> **[Mirta](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nox_mirta):** El traslado quedó registrado por ese término. Necesitamos corregir también la acción.
+>
+> **[Salma](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nox_salma):** Yo quería arreglar la frase primero.
+>
+> **[Mirta](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nox_mirta):** Hagamos las dos. El empleado no puede esperar a que el informe vuelva a sonar correcto.
+
+## Después del arco personal
+
+`VID_nox_salma_2` · condición `mision_personal_completada`; escena repetible sin premio adicional.
+
+> **[Salma](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nox_salma):** Hoy confirmaron el significado antes de aplicar un permiso distinto.
+>
+> **[Dorian](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nox_dorian):** ¿Tienes algo que revisar al final del turno?
+>
+> **[Salma](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nox_salma):** No hoy. Quiero cocinar una receta cuyo nombre no tenga ninguna advertencia clínica.
+>
+> **[Dorian](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nox_dorian):** Si invitas, puedo aprender a escuchar sin convertirlo en otro parte.
+
 ## Misión personal
 
 [V_nox_salma · La palabra en la ficha](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_nox_salma)

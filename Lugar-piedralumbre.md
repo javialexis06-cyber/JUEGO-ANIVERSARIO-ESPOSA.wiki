@@ -41,3 +41,7 @@
 ## Encuentro comunitario
 
 [E04 · La sinfonía de herramientas quietas](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E04)
+
+## Recursos y motivos para regresar
+
+- [Piedralumbre](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Recursos-piedralumbre)

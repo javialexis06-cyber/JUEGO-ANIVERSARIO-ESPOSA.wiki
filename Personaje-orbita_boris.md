@@ -26,6 +26,50 @@ Publica cálculo y revisión, conserva reserva mínima y acepta evaluación exte
 
 Conversación cercana; la ocupación aporta vocabulario, no un acento caricaturesco.
 
+## Primeros años y lo que aprendió a querer
+
+Boris trabajó reservas de aire mucho antes de una estación estable. Le gustaba diseñar un espacio donde personas pudieran respirar sin acordarse de él a cada momento. El margen era una forma concreta de cuidar libertad: decidir otra ruta, esperar una reparación, no actuar con prisa. Su oficio tenía satisfacción silenciosa y poca presencia en los relatos de vuelo.
+
+## Aprendizaje, decisiones y vínculos
+
+Durante el viaje de Helena lo acusaron de frenar ambición y después su reserva sostuvo una contingencia. La reivindicación le dio alivio y empezó a usarse para cerrar todo desacuerdo futuro. Añadía margen más grande para que nadie pudiera decir que faltaba cuidado. No sumaba cuánto material y espacio quitaba a otra necesidad.
+
+## Lo que cambia y lo que todavía pesa
+
+La misión compara reservas con criterios visibles, en vez de confianza en el prudente por reputación. Boris puede conservar un límite fuerte cuando está justificado y reducir otro sin sentirse traidor al vuelo salvado. La estación no respira por una fuente infinita lunar. La evidencia pasada informa; no aprueba por sí sola cualquier decisión presente.
+
+## Vida cotidiana fuera de la misión
+
+Cultiva una planta pequeña por placer y discute con Valentina sobre dónde ponerla sin convertirlo en informe. Tras el arco puede recibir una revisión de margen y dejar un turno tranquilo. Le gusta ser recordado, pero no exige gratitud constante para sostenerlo.
+
+## Qué piensa de Fuatia
+
+Fuatia es el aire que conserva y Boris no supone que invocarla elimine reservas. Una diosa neutral puede intervenir por interés compartido, no por contrato vitalicio. Su colaboración debe registrar qué compensación necesita y qué hará el puesto si decide no prestarla.
+
+## Antes del cambio
+
+`VID_orbita_boris_1` · condición `visita_autorizada`; escena repetible sin premio adicional.
+
+> **[Boris](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-orbita_boris):** Mi reserva ayudó. Después empecé a usar aquella jornada para no explicar ninguna cifra nueva.
+>
+> **[Helena](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-orbita_helena):** Yo usaba llegar para no explicar cómo la gasté. No somos opuestos tan sencillos.
+>
+> **[Boris](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-orbita_boris):** Podemos revisar esta salida sin celebrar otra vez la anterior.
+>
+> **[Helena](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-orbita_helena):** Sí. Y escuchar qué espacio necesita Valentina para su cultivo.
+
+## Después del arco personal
+
+`VID_orbita_boris_2` · condición `mision_personal_completada`; escena repetible sin premio adicional.
+
+> **[Boris](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-orbita_boris):** Reduje un margen y conservé el otro. No tuve que escoger entre cuidar y dejar viajar.
+>
+> **[Valentina](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-orbita_valentina):** ¿Tu planta también acepta que la movamos un poquito?
+>
+> **[Boris](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-orbita_boris):** Si sigue teniendo luz y no me la conviertes en demostración de autosuficiencia.
+>
+> **[Valentina](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-orbita_valentina):** Trato hecho. Hoy será una planta que nos gusta.
+
 ## Misión personal
 
 [V_orbita_boris · El número que tiene una razón](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_orbita_boris)
@@ -33,6 +77,7 @@ Conversación cercana; la ocupación aporta vocabulario, no un acento caricature
 ## Otras historias en las que participa
 
 - [P17 · Una órbita con reservas](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-P17)
+- [F10 · El aire no firma obediencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-F10)
 
 ## Relaciones y secretos
 

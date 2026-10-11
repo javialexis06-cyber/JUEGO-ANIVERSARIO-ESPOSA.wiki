@@ -26,6 +26,50 @@ Reconoce mapa previo, limita extracción y conserva recibos separados de venta. 
 
 Conversación cercana; la ocupación aporta vocabulario, no un acento caricaturesco.
 
+## Primeros años y lo que aprendió a querer
+
+Olmo aprendió minería con mapas gastados por manos que no firmaban tratados. Le gustaba añadir una marca y saber que otra persona podría continuar. En la luna una compra importante pedía origen exclusivo; encontrar una veta le pareció una oportunidad de reconocimiento. Ya tenía un plano local que la señalaba, pero empezó a describirla como si el conocimiento naciera al llegar él.
+
+## Aprendizaje, decisiones y vínculos
+
+Úrsula pidió procedencia y respondió con comprador porque ese nombre daba prestigio. No demostraba extracción ni descubrimiento. Olmo quería conservar un mérito que sí tenía —haber completado una expedición— y lo mezclaba con uno anterior que correspondía a otros. Corregir podía afectar un contrato, no solo una frase del diario.
+
+## Lo que cambia y lo que todavía pesa
+
+La misión conserva mapa local, extracción real y transferencia. Olmo puede seguir produciendo material sin apropiarse de la historia del territorio. La luna no es un depósito disponible sin permiso y el regreso requiere aire. Una repetición de expedición entrega recursos reales, no un nuevo premio de descubrimiento por cada entrada.
+
+## Vida cotidiana fuera de la misión
+
+Le gustan piedras que no procesa y dibuja señales sencillas para colegas. Tras el arco usa hallado siguiendo un mapa y conserva su firma en la extracción que sí realizó. Puede disfrutar una ruta vieja sin venderla como aventura inédita.
+
+## Qué piensa de Fuatia
+
+Fuatia siente su extracción y Olmo propone límites de recuperación de terreno. No le promete que una concesión humana determine todo balance; tampoco acepta que sentir una veta borre conocimiento local. La negociación requiere uso, volumen, tiempo y quienes ya dependían del sector.
+
+## Antes del cambio
+
+`VID_esmeralda_olmo_1` · condición `visita_autorizada`; escena repetible sin premio adicional.
+
+> **[Olmo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-esmeralda_olmo):** Yo llegué a la veta. El mapa ya sabía dónde estaba y lo dejé fuera del relato.
+>
+> **[Úrsula](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-piedra_ursula):** Puedes conservar la expedición sin quitar a otros el hallazgo anterior.
+>
+> **[Olmo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-esmeralda_olmo):** El contrato decía exclusivo. Me gustó demasiado la palabra.
+>
+> **[Úrsula](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-piedra_ursula):** Revisemos qué parte del contrato dependía de una historia que no era cierta.
+
+## Después del arco personal
+
+`VID_esmeralda_olmo_2` · condición `mision_personal_completada`; escena repetible sin premio adicional.
+
+> **[Olmo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-esmeralda_olmo):** Volví por material, no por otro trofeo de descubrimiento.
+>
+> **[Raimundo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-esmeralda_raimundo):** ¿La ruta conserva el nombre de quienes la señalaron?
+>
+> **[Olmo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-esmeralda_olmo):** Sí. Hoy quiero probar una variante que todavía no conozco.
+>
+> **[Raimundo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-esmeralda_raimundo):** Te daré los movimientos del sector, con las dudas incluidas.
+
 ## Misión personal
 
 [V_esmeralda_olmo · La veta que ya tenía historia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_esmeralda_olmo)

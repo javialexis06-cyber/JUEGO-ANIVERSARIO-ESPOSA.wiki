@@ -26,6 +26,50 @@ Hace pública la verdad del escudo y acepta que acompañar no exige resolver tod
 
 Conversación cercana; la ocupación aporta vocabulario, no un acento caricaturesco.
 
+## Primeros años y lo que aprendió a querer
+
+Serena recuerda a su abuela contando historias mientras pelaba fruta, con pausas demasiado largas para una niña. Pensaba que el silencio era una parte aburrida y lo llenaba con preguntas. Cuando la abuela empezó a cansarse, descubrió que podía esperar una respuesta sin perder su compañía. Su muerte fue tranquila, pero no le dejó una instrucción perfecta ni una última frase preparada. Serena conserva un cuento interrumpido y se resiste a inventar cómo acababa para que parezca que recibió un mensaje.
+
+## Aprendizaje, decisiones y vínculos
+
+Acompañó después a un vecino que no quiso aceptar su muerte. Otros le recomendaron hablarle de descanso y ella repitió palabras que le habían servido con su abuela. El hombre se enfadó; no quería que su miedo pareciera una falta de sabiduría. Serena se quedó sin discurso, le acercó agua y le permitió decir cosas que la familia prefería no oír. Eligió el oficio de Lara por aquella dificultad, no porque poseyera una serenidad especial. Su maestra se retiró viva y le enseñó que permanecer tampoco exige consumir toda la propia vida.
+
+## Lo que cambia y lo que todavía pesa
+
+La primera extracción de una expedición fallida la dejó esperando una campana que finalmente sonó. Al recibir al grupo todos intentaron describir lo que habían conseguido y nadie quiso decir qué habían perdido. Serena pidió sentarse y encontró que una persona seguía sosteniendo un objeto sin saber para qué. Desde entonces su protocolo empieza por regreso, agua y espacio, no por victoria. Le avergüenza haber repetido una vez «al menos volvieron» demasiado pronto; sabe que una verdad puede convertirse en una manera de no escuchar.
+
+## Vida cotidiana fuera de la misión
+
+Ríe con cuentos malos, prefiere conversaciones durante tareas sencillas y necesita tardes sin visitas. No viste el oficio como una obligación de hablar siempre bajo. Después de su arco puede rechazar una petición de rito y explicar por qué, aun si el vecino se enfada. No es inmortal ni recuerda otras Santas como experiencias propias; lee sus errores de archivo para evitar presentar a Lara como una solución sin historia.
+
+## Qué piensa de Fuatia
+
+Puede respetar a Fuatia y acompañar al humano que ella castiga. Para Serena atender sufrimiento no constituye un voto sobre el expediente. Le preocupan las sentencias que crecen por indignación cuando ya se completó la reparación. Si Fuatia busca reconocimiento de autoridad, Serena le ofrece escucha, pero no prometerá abandonar a nadie para demostrar lealtad.
+
+## Antes del cambio
+
+`VID_canalizadora_lara_1` · condición `visita_autorizada`; escena repetible sin premio adicional.
+
+> **[Serena](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-canalizadora_lara):** No sé cómo terminaba ese cuento. Mi abuela se quedó dormida y yo me fui a jugar.
+>
+> **[Eliana](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-canalizadora_aura):** ¿Nunca inventaste un final para recordarlo entero?
+>
+> **[Serena](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-canalizadora_lara):** Algunos. No me gustaba ninguno. Al final guardé la tarde como había sido.
+>
+> **[Eliana](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-canalizadora_aura):** Me gusta que también hubiera juego en ella.
+
+## Después del arco personal
+
+`VID_canalizadora_lara_2` · condición `mision_personal_completada`; escena repetible sin premio adicional.
+
+> **[Serena](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-canalizadora_lara):** Hoy dije que no. Vinieron a pedir un rito para avergonzar a alguien frente a su familia.
+>
+> **[Alma](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-maestra):** Seguro citaron alguna regla antigua. ¿Quieres que la revisemos?
+>
+> **[Serena](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-canalizadora_lara):** Mañana. Primero quiero merendar sin preparar otra defensa de mi negativa.
+>
+> **[Alma](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-maestra):** Tengo fruta. Podemos pasar una tarde que no vaya a ningún archivo.
+
 ## Misión personal
 
 [V_canalizadora_lara · El nombre que no se pronuncia por otro](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_canalizadora_lara)

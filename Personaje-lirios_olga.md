@@ -26,6 +26,50 @@ Acuerda cuotas con datos y representación, separa inspección de compra y abre 
 
 Conversación cercana; la ocupación aporta vocabulario, no un acento caricaturesco.
 
+## Primeros años y lo que aprendió a querer
+
+Olga aprendió el mercado desde el lado de quien llevaba una cesta pequeña y esperaba que le compraran todo. Recuerda no conocer el precio hasta que el comprador terminaba de mirar. Al conseguir su puesto quiso ofrecer previsibilidad: balanza visible, cartel legible y pago antes de descargar otro lote. Aquellas decisiones fueron útiles. Le cuesta aceptar que una regla nacida de una injusticia todavía pueda crear otra.
+
+## Aprendizaje, decisiones y vínculos
+
+Una temporada escasa la obligó a repartir compras y soportó críticas de proveedores grandes. Cerró cuotas, publicó precios y consideró que la transparencia resolvía el conflicto. No escuchó a familias pequeñas cuyos gastos no podían esperar otra semana. Creía que cualquiera podría organizarse si conocía la tabla. Esa creencia le evitaba mirar las reservas con que ella misma había podido sostener el negocio.
+
+## Lo que cambia y lo que todavía pesa
+
+Rechazar la captura de Cora la convirtió en guardiana para unos y monopolista para otros. Defendió una inspección que también decidía cuánto compraría su propio puesto. Maite le pidió separar ambas funciones; Olga respondió que nadie más tenía experiencia suficiente. La misión obliga a formar representación y aceptar resultados que no aumentan su margen. Con Bastián comparte gastos, discusiones de cocina y descanso, sin parentesco o romance deducido.
+
+## Vida cotidiana fuera de la misión
+
+Tiene un cajón de recetas que nunca prepara porque llega cansada. Le gustan visitas donde nadie pida el precio de algo. Después de su arco aprende a preguntar qué dejó fuera un criterio sin repesar como única respuesta. No pierde gusto por vender bien.
+
+## Qué piensa de Fuatia
+
+Puede agradecer el agua protegida por Fuatia y negarse a financiar un altar cuyo encargado quiera excepciones de cuota. Necesita que cuidado y acceso a mercado no dependan de demostrar devoción. Su desacuerdo con la diosa no la vuelve partidaria de contaminar.
+
+## Antes del cambio
+
+`VID_lirios_olga_1` · condición `visita_autorizada`; escena repetible sin premio adicional.
+
+> **[Olga](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-lirios_olga):** Antes llevaba una cesta y esperaba el precio. Ahora veo gente esperando mi respuesta.
+>
+> **[Maite](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-lirios_maite):** Publicaste la tabla, pero algunos necesitan hablar de lo que la tabla no alcanza.
+>
+> **[Olga](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-lirios_olga):** Me enfada que parezca que nunca basta. Ese enfado no contesta lo que preguntas.
+>
+> **[Maite](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-lirios_maite):** Podemos empezar por una familia, sin rediseñar el río antes del almuerzo.
+
+## Después del arco personal
+
+`VID_lirios_olga_2` · condición `mision_personal_completada`; escena repetible sin premio adicional.
+
+> **[Olga](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-lirios_olga):** La inspección nueva rechazó un lote que yo ya quería comprar.
+>
+> **[Cora](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-pescadora):** ¿Pediste repetirla hasta que saliera bien?
+>
+> **[Olga](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-lirios_olga):** Casi. Luego recordé por qué dejamos de hacerla detrás de mi puesto.
+>
+> **[Cora](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-pescadora):** Hoy puedo quedarme a tomar café sin traer una captura para defender.
+
 ## Misión personal
 
 [V_lirios_olga · Una balanza que se pueda discutir](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_lirios_olga)

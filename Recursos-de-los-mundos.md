@@ -1,0 +1,28 @@
+# Recursos de los mundos
+
+**24 territorios de recursos diseñados; no todos existen todavía en el juego.** Conservan 19 asentamientos: los Fragmentos tienen dos rutas y Confluencia cuatro territorios sin nuevas aldeas.
+
+- [Pueblo del Sol](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Recursos-pueblo_sol)
+- [Puerto de los Lirios](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Recursos-puerto_lirios)
+- [Brumaverde](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Recursos-brumaverde)
+- [Piedralumbre](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Recursos-piedralumbre)
+- [Brasaviva](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Recursos-brasaviva)
+- [Nieveclara](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Recursos-nieveclara)
+- [Vigilia de Ceniza](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Recursos-vigilia)
+- [Rosal Eterno](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Recursos-rosal_eterno)
+- [Jardines del Eco](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Recursos-jardines_eco)
+- [Umbral de la Travesía](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Recursos-travesia)
+- [Refugio de los Hilos](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Recursos-refugio_hilos)
+- [Bastión del Velo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Recursos-bastion_velo)
+- [Estación sobre Celia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Recursos-estacion_celia)
+- [Huerto de Aurelia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Recursos-huerto_aurelia)
+- [Vigía de Nocturna](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Recursos-vigia_nocturna)
+- [Cantera de Esmeralda](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Recursos-cantera_esmeralda)
+- [Fragmento Cobrizo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Recursos-fragmentos_cobre)
+- [Fragmento Prismático](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Recursos-fragmentos_cristal)
+- [Ambarina](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Recursos-ambarina)
+- [Iridalia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Recursos-iridalia)
+- [Caldera del Rescoldo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Recursos-confluencia_fuego)
+- [Mar de los Retornos](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Recursos-confluencia_agua)
+- [Terraza de las Raíces](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Recursos-confluencia_tierra)
+- [Altura de las Corrientes](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Recursos-confluencia_aire)

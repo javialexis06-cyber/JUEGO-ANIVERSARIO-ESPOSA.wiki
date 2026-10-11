@@ -26,6 +26,50 @@ Aprende a ofrecer posibilidades y aceptar un no. En la campaña renuncia a un gr
 
 Conversación cercana; la ocupación aporta vocabulario, no un acento caricaturesco.
 
+## Primeros años y lo que aprendió a querer
+
+Eliana ayudaba a Flora a mover macetas y se inventaba ceremonias para celebrar cada brote. Un plantón que no germinaba recibía un nombre más largo, como si necesitar mayor atención explicara la demora. Flora la dejó comparar semillas sin ridiculizar el rito. Aprendió que una fiesta podía acompañar una observación, pero no volverla verdadera. Un día una niña preguntó si el entusiasmo de Eliana tenía vacaciones y ella respondió que no. Años más tarde recuerda la pregunta cuando está agotada y siente que debe parecer un amanecer para todos.
+
+## Aprendizaje, decisiones y vínculos
+
+Solicitó aprender el oficio de Santa creyendo que Aura la ayudaría a impedir sus propios errores. La formación incluía inventarios de comida y turnos de escucha que le parecían auxiliares frente a los ritos. Una antigua oficiante le pidió explicar cómo recibiría a quien no quisiera bendición. Eliana contestó ofreciendo una ceremonia más pequeña. Solo al oír la pregunta repetida comprendió que no había aceptado la negativa. No perdió su fe; perdió una imagen de sí misma donde entusiasmo y cuidado siempre coincidían.
+
+## Lo que cambia y lo que todavía pesa
+
+Durante una helada ofreció un rito a una familia que llevaba jornadas protegiendo cultivos. Preparó música y flores, pidió que vinieran y tomó el silencio por timidez. Al llegar encontró al padre dormido junto a recipientes y a la madre intentando agradecer sin sostenerse de pie. Eliana empezó a recoger el altar con vergüenza; la mujer le pidió primero cargar agua. Pasaron la tarde trabajando casi sin hablar. Esa escena explica por qué en campaña puede renunciar a una aparición vistosa y organizar comida sin sentir que ha dejado de servir a Aura.
+
+## Vida cotidiana fuera de la misión
+
+Disfruta vestirse para una fiesta y luego quitarse las sandalias bajo la mesa. Inventaría juegos para que los niños descubrieran plantas, siempre con supervisión y terreno seguro. Tras su misión acepta que un día tranquilo no es un fracaso espiritual. Todavía quiere que sus ritos sean hermosos; pregunta antes de invitar y puede admitir que una respuesta le decepciona sin cobrar esa emoción a quien la dio.
+
+## Qué piensa de Fuatia
+
+Reconoce lo amoroso de Fuatia y rechaza que una ayuda se retire para educar mediante miedo. No pide a la diosa que sea Aura. Propone una segunda oportunidad verificable y acepta que Fuatia exija pruebas. La diferencia que defenderá es que aceptar reparación no deba requerir entusiasmo por quien dictó la sentencia.
+
+## Antes del cambio
+
+`VID_canalizadora_aura_1` · condición `visita_autorizada`; escena repetible sin premio adicional.
+
+> **[Eliana](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-canalizadora_aura):** Preparé una ceremonia para una familia que necesitaba dormir. Hasta ensayé la bienvenida.
+>
+> **[Flora](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-botanica):** Recuerdo que luego llevaste recipientes y volviste sin flores.
+>
+> **[Eliana](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-canalizadora_aura):** Mi peor parte fue querer que me consolaran por haberme equivocado.
+>
+> **[Flora](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-botanica):** Pudiste cargar agua sin hacerlo. Esa parte también ocurrió.
+
+## Después del arco personal
+
+`VID_canalizadora_aura_2` · condición `mision_personal_completada`; escena repetible sin premio adicional.
+
+> **[Eliana](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-canalizadora_aura):** Dijeron que no vendrían y no les propuse otro horario. Dejé la invitación en paz.
+>
+> **[Serena](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-canalizadora_lara):** ¿Y tú cómo quedaste? Puedes decir que triste sin cambiar su respuesta.
+>
+> **[Eliana](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-canalizadora_aura):** Un poquito. Y aliviada. Aura no me pidió sonreír para aprobar el día.
+>
+> **[Serena](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-canalizadora_lara):** Entonces ven a sentarte. No he organizado ningún rito para el descanso.
+
 ## Misión personal
 
 [V_canalizadora_aura · El brote que puede esperar](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_canalizadora_aura)

@@ -41,3 +41,7 @@
 ## Encuentro comunitario
 
 [E03 · El club de los sombreros feos](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E03)
+
+## Recursos y motivos para regresar
+
+- [Brumaverde](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Recursos-brumaverde)

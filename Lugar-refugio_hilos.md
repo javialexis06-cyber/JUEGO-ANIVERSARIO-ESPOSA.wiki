@@ -35,3 +35,7 @@
 ## Encuentro comunitario
 
 [E11 · Nudos que no atan](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E11)
+
+## Recursos y motivos para regresar
+
+- [Refugio de los Hilos](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Recursos-refugio_hilos)

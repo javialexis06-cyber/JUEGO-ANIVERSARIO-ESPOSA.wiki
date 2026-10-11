@@ -4,7 +4,7 @@
 
 ## Cómo iniciar
 
-Completar [P20 · Una voz no representa a todos](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-P20).
+Completar [F12 · Confluencia puede cambiar](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-F12).
 
 Participan: [Alma](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-maestra), [Aurelio](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-veterano), [Vera](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-exploradora).
 

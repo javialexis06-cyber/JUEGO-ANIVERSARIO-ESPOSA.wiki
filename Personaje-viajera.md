@@ -26,6 +26,50 @@ Adopta manifiestos con procedencia y derecho de rechazo. Se reconcilia con Teo m
 
 Conversación cercana; la ocupación aporta vocabulario, no un acento caricaturesco.
 
+## Primeros años y lo que aprendió a querer
+
+Paloma empezó de correo local porque disfrutaba conocer las esquinas donde alguien siempre esperaba un paquete. De niña era ella quien recibía cartas de familiares y distinguía noticias por el tamaño del sobre. Teo, su hermano menor, prefería saber de antemano cuánto tardaría en volver. Sus primeras rutas fueron un proyecto compartido: él ayudaba a ordenar y ella traía historias. Con los años convirtió regresar en una parada breve, mientras Teo siguió sosteniendo tareas que los relatos no mostraban. Ninguno recuerda aquella distribución con la misma sensación de justicia.
+
+## Aprendizaje, decisiones y vínculos
+
+Al trabajar para el Concejo aceptó la regla de no abrir paquetes y la extendió a no preguntar procedencia ni destino efectivo. Un buen correo, pensaba, no escogía qué noticia merecía llegar. La neutralidad de la entrega le daba orgullo profesional y una manera de evitar disputas políticas. Damián registraba sin revelar, Aurelio decidía sin explicar y los tres podían describir su pequeña parte sin nombrar el efecto conjunto. Paloma no conoció todo el contenido oculto en AV 305; sí decidió no mirar preguntas que habría podido plantear.
+
+## Lo que cambia y lo que todavía pesa
+
+Teo le reprochó irse cuando el puerto necesitaba trabajo difícil. Ella respondió enumerando peligros de sus viajes, como si el riesgo pudiera saldar cualquier ausencia. Pasaron cartas donde cada uno repetía lo que hacía y ninguno decía qué extrañaba. En su misión acuerdan turnos concretos, manifiestos y derecho de rechazo. No tiene que abandonar rutas para reconciliarse ni Teo tiene que admirar cada regreso. Podrán volver a discutir, ahora sobre una distribución que ambos pueden ver.
+
+## Vida cotidiana fuera de la misión
+
+Dobla ropa por tamaño de bolsa, disfruta comer algo que no deba cargar y tiene dos historias que cuenta demasiado por cansancio. Después de su arco pregunta por destinatario y procedencia sin abrir cartas privadas. Reserva tardes de puerto con Teo que no son únicamente jornadas de reparación. Puede quedarse por gusto, no porque toda partida vuelva a ser un pecado familiar.
+
+## Qué piensa de Fuatia
+
+Quiere que Fuatia distinga transportar una herramienta de decidir su uso, pero no usa esa diferencia para negarse a investigar un daño conocido. Defenderá rutas de salida para trabajadores atrapados por un castigo. Si la diosa la protege de un viento, no le promete obediencia sobre todos los paquetes futuros. Un favor no cancela la responsabilidad de preguntar.
+
+## Antes del cambio
+
+`VID_viajera_1` · condición `visita_autorizada`; escena repetible sin premio adicional.
+
+> **[Paloma](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-viajera):** Teo ordenaba sobres conmigo. Cuando empecé a viajar, seguí diciendo nosotros como si todavía hiciera la mitad.
+>
+> **[Damián](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-archivero):** A veces una palabra conserva una relación que las jornadas ya cambiaron.
+>
+> **[Paloma](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-viajera):** Lo extraño. Esa frase no la puse en ninguna de las cartas donde defendía mi trabajo.
+>
+> **[Damián](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-archivero):** Puedes escribirla sin decidir antes quién ganó la discusión.
+
+## Después del arco personal
+
+`VID_viajera_2` · condición `mision_personal_completada`; escena repetible sin premio adicional.
+
+> **[Paloma](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-viajera):** Me quedo dos tardes. Una para ayudar y la otra para ver el puerto sin entregar nada.
+>
+> **[Inés](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-mercader):** ¿Tu hermano conoce esa distinción o esperas que la adivine como todo lo anterior?
+>
+> **[Paloma](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-viajera):** Se lo escribí. Respondió que en la segunda también habría platos por lavar.
+>
+> **[Inés](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-mercader):** Suena a una invitación bastante poco solemne. Me alegra por ustedes.
+
 ## Misión personal
 
 [V_viajera · La carta que puedo negarme a llevar](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_viajera)

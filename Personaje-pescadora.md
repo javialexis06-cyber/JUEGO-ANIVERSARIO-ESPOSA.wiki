@@ -26,13 +26,58 @@ Se vuelve una pescadora que muestra también lo que devolvió. Defiende cuotas b
 
 Conversación cercana; la ocupación aporta vocabulario, no un acento caricaturesco.
 
+## Primeros años y lo que aprendió a querer
+
+Cora veía a su madre salir al puerto cuando todavía no podía acompañarla y medía la jornada por los barcos que regresaban. Aprendió corrientes con Julián, que le pedía describir un remolino antes de darle un nombre. Una vez volvió con un pez pequeño y lo mostró más orgullosa que otra captura mayor: había sabido soltar la línea antes de enganchar un ave. Nadie fotografió aquel día. Años después descubrió que quería el aplauso que no había recibido por algo que solamente ella y Julián comprendieron.
+
+## Aprendizaje, decisiones y vínculos
+
+El torneo le ofreció una respuesta fácil: captura grande, nombre en un cartel y compradores que preguntaban por su técnica. Se convenció de que conocer una corriente le daba derecho a aprovecharla mejor que otros. No contó las jornadas sin peces pequeños, porque perjudicarían el relato de talento. Al llegar a una zona agotada vio otra barca esperándola y tuvo rabia, como si un lugar público le perteneciera por haberlo encontrado primero. Esa reacción le resulta más difícil de admitir que la captura excesiva.
+
+## Lo que cambia y lo que todavía pesa
+
+Olga rechazó comprarle el lote y Cora lo oyó como un ataque a su madre, cuyos ingresos habían sido variables. Empezó a defender a todos los pescadores para no hablar de sí misma. Maite mostró registros donde coincidían la caída de crías y las capturas del torneo. Cora reconoció su propia firma, quiso discutir el método y después dejó la hoja sobre la mesa. La reparación exige reducir ingreso una temporada y negociar el reparto; una disculpa no devuelve al agua lo que ya salió de ella.
+
+## Vida cotidiana fuera de la misión
+
+Cuenta anécdotas exageradas señalando cuáles adornó. Le gusta cocinar pescado con personas que no esperan una clase de pesca, y acompaña a Mara a caminar cuando consigue un relevo. Tras el arco conserva el cartel del torneo, con fecha y una nota de lo que faltaba medir. Puede seguir queriendo ganar otro sin repetir el abuso ni vivir castigándose por haber deseado reconocimiento.
+
+## Qué piensa de Fuatia
+
+Pide a Fuatia proteger el río y teme usar esa protección como sello comercial. Una captura bendecida no se convierte en sostenible por su nombre. Quiere que la diosa explique cuánto se puede extraer y acepte contrastar el criterio con habitantes que dependen del lugar. No comprará absolución ofreciendo el pez más hermoso en un altar.
+
+## Antes del cambio
+
+`VID_pescadora_1` · condición `visita_autorizada`; escena repetible sin premio adicional.
+
+> **[Cora](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-pescadora):** Julián me vio devolver una línea para no atrapar un ave. Nadie me aplaudió; todavía me acuerdo.
+>
+> **[Mara](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-cuidadora):** ¿Querías aplausos por el ave o que alguien supiera que tú también sabías cuidar?
+>
+> **[Cora](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-pescadora):** Lo segundo, creo. Luego conseguí un cartel enorme por hacer exactamente lo contrario.
+>
+> **[Mara](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-cuidadora):** Podemos guardar el cartel. También sirve para recordar qué cosas sí reciben aplausos.
+
+## Después del arco personal
+
+`VID_pescadora_2` · condición `mision_personal_completada`; escena repetible sin premio adicional.
+
+> **[Cora](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-pescadora):** Hoy volví con menos. No voy a adornar el cuento diciendo que fue una gran jornada.
+>
+> **[Mara](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-cuidadora):** ¿Quieres que caminemos o prefieres hablar de lo que vas a vender?
+>
+> **[Cora](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-pescadora):** Caminemos. Tengo una idea para otro torneo y necesito que me escuches antes de enamorarme del cartel.
+>
+> **[Mara](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-cuidadora):** Entonces cuéntamela despacio. Todavía no hemos llegado al río.
+
 ## Misión personal
 
 [V_pescadora · La captura que vuelve](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_pescadora)
 
 ## Otras historias en las que participa
 
-Su arco personal sostiene por ahora su participación escrita.
+- [F08 · La orilla que devuelve](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-F08)
+- [T02 · El pez no es una ofrenda](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-T02)
 
 ## Relaciones y secretos
 

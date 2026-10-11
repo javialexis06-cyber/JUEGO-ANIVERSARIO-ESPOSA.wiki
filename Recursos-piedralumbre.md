@@ -1,0 +1,49 @@
+# Piedralumbre · recursos
+
+**Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
+
+Mundo: Celia. Acceso: Mina habilitada y equipo ordinario.
+
+El accidente de AV 281 dejó a Bruno y Darío con versiones distintas de la misma decisión.
+
+## Estaño de junta · mineral
+
+Depósito señalado y autorizado; cupo de seis unidades por ciclo.
+
+- Aleación con cobre que mantiene arcos, bastones y mecanismos de aire incluso en el final.
+- Catalizador de un lote de mantenimiento local: dura ocho expediciones, no se gasta por golpe.
+
+## Semilla de liquen de lámpara · semilla
+
+Intercambio con banco local o cosecha autorizada; cultivar devuelve una semilla por planta adulta, no una multiplicación infinita.
+
+- Aceite de señalización y marcador visible para galerías.
+- Reponer el banco de semillas en encargos renovables de cupo finito.
+
+## Madera de apuntalamiento recuperada · madera
+
+Poda acordada, caída natural o recuperación de estructuras descartadas; cupo de ocho unidades por ciclo.
+
+- Carcasa reparable del utensilio de esta región; conserva su función en el tramo final.
+- Armazón de cuatro unidades de munición o un sello elemental, junto con un mineral común de Celia.
+
+## Topillos de piedra · fauna
+
+Abrir pasos seguros lejos de las vetas; no usar animales como alarma desechable de derrumbes.
+
+- Observación y tareas de rescate que revelan rutas y cambios del ecosistema.
+- Producto de cuidado consentido si la especie lo admite; ninguna criatura ni alma se consume para fabricar armas.
+
+## Combate
+
+Galerías y ruinas con enemigos; cooperativa y talleres sin combate.
+
+## Renovación y regreso
+
+Ciclo: 2 jornadas dormidas.
+
+Contador de jornadas dormidas y último ciclo reclamado por depósito en la partida. Reentrar, morir, cargar o ver una escena no renueva recursos. No exige fecha real.
+
+Una primera visita resuelve una pregunta; las siguientes abastecen ajustes, lotes de consumibles y encargos locales. El diario indica cupo y próximo ciclo; no es obligatorio visitar todos los destinos. Los materiales básicos de Celia siguen participando en las recetas tardías.
+
+[Reglas, economía y catálogo completo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Confluencia-y-recursos) · [Armas y combate](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Armas-y-combate)

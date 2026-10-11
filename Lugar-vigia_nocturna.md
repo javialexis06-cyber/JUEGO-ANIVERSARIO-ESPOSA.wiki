@@ -35,3 +35,7 @@
 ## Encuentro comunitario
 
 [E15 · Cuentos del lado oscuro](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E15)
+
+## Recursos y motivos para regresar
+
+- [Vigía de Nocturna](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Recursos-vigia_nocturna)

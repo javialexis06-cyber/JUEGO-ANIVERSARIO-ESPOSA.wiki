@@ -26,6 +26,50 @@ Registra referencias y crédito incierto, coordina con Ulises y acepta un plan d
 
 Conversación cercana; la ocupación aporta vocabulario, no un acento caricaturesco.
 
+## Primeros años y lo que aprendió a querer
+
+Asha entró a rutas buscando conocer lugares que no podía visitar como turista. Disfrutaba aprender de señales dejadas por manos distintas y al principio acreditaba cada indicación con entusiasmo. Un contrato importante pidió una responsable visible y ella empezó a narrar trayectos como si hubiera descubierto todo. No todas las omisiones nacían de cálculo; algunas se volvían cómodas al repetir una historia exitosa.
+
+## Aprendizaje, decisiones y vínculos
+
+Escapó de una ruta falsa siguiendo una señal cuyo autor desconocía. Al regresar dijo que había encontrado el paso. Quería sonar preparada ante quienes ya dudaban de su juventud. La versión ocultó una cadena de conocimiento que otro equipo necesitaba conservar. Su vergüenza por no saber un nombre terminó impidiendo reconocer que alguien había ayudado.
+
+## Lo que cambia y lo que todavía pesa
+
+La misión documenta señal, incertidumbre y aporte sin inventar autor. No exige que aparezca un salvador secreto para cerrar correctamente. Asha puede seguir guiando y decir encontrado gracias a un aviso desconocido. Trabaja viva con autorización y no cruza almas como carga sin elección. Con Fabián comparte oficio útil que ha llamado hazaña a ayudas ajenas.
+
+## Vida cotidiana fuera de la misión
+
+Colecciona mapas de comidas y conoce refugios por una conversación agradable además de coordenadas. Tras el arco publica la duda antes de contratar una ruta. Puede sentir orgullo de haber leído bien una señal sin reclamar haberla creado.
+
+## Qué piensa de Fuatia
+
+Fuatia puede mandar una corriente y no anunciarse. Asha no le atribuirá cada ayuda desconocida por deseo de un relato divino. Agradecer una señal y registrar no identificado permite que otro testimonio futuro la complete sin comprar una explicación hoy.
+
+## Antes del cambio
+
+`VID_hilos_asha_1` · condición `visita_autorizada`; escena repetible sin premio adicional.
+
+> **[Asha](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-hilos_asha):** Seguí una marca y dije encontré la salida. Me parecía peor no saber quién la había dejado.
+>
+> **[Fabián](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-senda_fabian):** Peor para tu reputación o para la gente que necesitaba volver a usarla.
+>
+> **[Asha](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-hilos_asha):** Para mi reputación. Los siguientes perdieron la indicación al oír mi resumen.
+>
+> **[Fabián](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-senda_fabian):** Guardemos ahora la marca aunque el nombre quede abierto.
+
+## Después del arco personal
+
+`VID_hilos_asha_2` · condición `mision_personal_completada`; escena repetible sin premio adicional.
+
+> **[Asha](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-hilos_asha):** La ficha acredita la señal y dice autor desconocido. No inventamos uno para terminarla.
+>
+> **[Tecla](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-hilos_tecla):** ¿Cómo te sientes firmándola así?
+>
+> **[Asha](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-hilos_asha):** Bastante orgullosa. Pude usar una ayuda sin convertirla en mi descubrimiento entero.
+>
+> **[Tecla](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-hilos_tecla):** Entonces tenemos un registro terminado con una pregunta todavía viva.
+
 ## Misión personal
 
 [V_hilos_asha · La señal que no inventé](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_hilos_asha)

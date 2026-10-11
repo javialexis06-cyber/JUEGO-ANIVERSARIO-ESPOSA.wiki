@@ -1,6 +1,6 @@
 # Personajes de Astra
 
-142 habitantes con biografía y misión; cinco figuras cósmicas y tres protagonistas/antagonistas adicionales. Todos los arcos nuevos están diseñados, no activados en la partida.
+142 habitantes con biografía y misión; seis figuras cósmicas y tres protagonistas/antagonistas adicionales. Todos los arcos nuevos están diseñados, no activados en la partida.
 
 ## [Pueblo del Sol](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Lugar-pueblo_sol)
 
@@ -208,6 +208,7 @@
 - [Celia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-figura_celia)
 - [Nath’Gora](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-figura_nathgora)
 - [Vael’Thor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-figura_vaelthor)
+- [Fuatia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-figura_fuatia)
 - [Él](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-El)
 - [Ella](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-Ella)
 - [Conde Sangrevil](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-Conde-Sangrevil)

@@ -38,3 +38,7 @@
 ## Encuentro comunitario
 
 [E09 · El ensayo que se detiene](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E09)
+
+## Recursos y motivos para regresar
+
+- [Jardines del Eco](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Recursos-jardines_eco)
