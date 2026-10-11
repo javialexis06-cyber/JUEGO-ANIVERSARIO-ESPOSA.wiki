@@ -1,0 +1,43 @@
+# Piedralumbre
+
+**Estado: región y contenidos planificados; consultar Nuestra Granjita para los sistemas ya integrados.**
+
+## Piedralumbre
+
+**Población:** 8 · **Tipo:** pueblo · **Alojamientos:** 4 · **Estado:** planificado.
+
+**Acceso:** Permiso de Darío y reparación del ascensor y la ventilación; viviendas en superficie.
+
+**Distribución y ambiente:** Entrada sur. Plaza y comedor en el centro. Ascensor al norte. Laterales: forja, talleres, laboratorio y casas. Cantera, arroyo de lavado, vigas y luz ámbar; ninguna vivienda dentro de salas de combate.
+
+**Servicios y espacios:** Oficina de Galería, Laboratorio de Vetas, Fundición, Taller de Gemas, Armería del Paso, Taller de Poleas, Comedor Minero.
+
+**Restauración y progresión:** Ascensor, railes, bombas y señales por etapas que habilitan cotas.
+
+**Vida y evento:** Feria de los Oficios. Horarios de trabajo, descanso y clima se definirán sobre el calendario jugado.
+
+**Anclaje actual del motor:** mina; mina_celia.
+
+| Alojamiento propuesto | Ocupantes |
+|---|---|
+| Casa 01 · Piedralumbre | Eloy, Úrsula |
+| Casa 02 · Piedralumbre | Gonzalo, Petra |
+| Casa 03 · Piedralumbre | Santiago, Mireya |
+| Casa 04 · Piedralumbre | Hugo, Ciro |
+
+
+
+## Habitantes y sus historias
+
+- [Eloy](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-piedra_eloy) — [V_piedra_eloy · Un permiso con razones](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_piedra_eloy)
+- [Úrsula](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-piedra_ursula) — [V_piedra_ursula · La piedra y el camino](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_piedra_ursula)
+- [Gonzalo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-piedra_gonzalo) — [V_piedra_gonzalo · El metal no recuerda por nosotros](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_piedra_gonzalo)
+- [Petra](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-piedra_petra) — [V_piedra_petra · Una grieta que entra en el diseño](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_piedra_petra)
+- [Santiago](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-piedra_santiago) — [V_piedra_santiago · La armadura donde alguien cabe](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_piedra_santiago)
+- [Mireya](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-piedra_mireya) — [V_piedra_mireya · La máquina que sabe detenerse](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_piedra_mireya)
+- [Hugo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-piedra_hugo) — [V_piedra_hugo · Una alarma de más de una forma](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_piedra_hugo)
+- [Ciro](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-piedra_ciro) — [V_piedra_ciro · La porción del cocinero](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_piedra_ciro)
+
+## Encuentro comunitario
+
+[E04 · La sinfonía de herramientas quietas](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E04)

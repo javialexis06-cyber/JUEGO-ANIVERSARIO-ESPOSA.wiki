@@ -1,0 +1,57 @@
+# V_aurelia_kiara · La visita que no invade
+
+**Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
+
+## Cómo iniciar
+
+Completar [P17 · Una órbita con reservas](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-P17).
+
+Participan: [Kiara](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-aurelia_kiara).
+
+## Cómo completarla
+
+1. Observar polinización en recinto.
+2. Comparar dos métodos sin liberar especies.
+3. Registrar balance y plan de retiro.
+
+## Guion completo
+
+### Inicio
+
+> **[Kiara](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-aurelia_kiara):** Transportar una abeja también transporta necesidades. Mi maleta no las resolvía.
+
+### Giro
+
+> **[Kiara](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-aurelia_kiara):** Edda preguntó quién había invitado a la especie. Nunca puse esa casilla.
+
+### Cierre
+
+> **[Kiara](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-aurelia_kiara):** El recinto tendrá salida para retirar la prueba, no para soltarla sin control.
+
+## Decisión y respuestas
+
+Método manual o recinto limitado
+
+### Opción 1
+
+> **[Kiara](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-aurelia_kiara):** Manual: Exige trabajo, no producción gratuita.
+
+### Opción 2
+
+> **[Kiara](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-aurelia_kiara):** Recinto: No permite colonizar hábitats exteriores.
+
+## Recompensa diseñada
+
+**La visita que no invade** · familia `conocimiento` · insignia `I_V_aurelia_kiara`.
+
+Guía de ensayo de polinización manual o cerrado, sin liberar fauna ni colonizar mundos.
+
+Límite: No concede materiales, datos no descubiertos ni estadísticas.
+
+Una sola entrega, no vendible; no otorga monedas ni multiplicadores globales. Especificación: `Q_V_aurelia_kiara`.
+
+## Si se interrumpe
+
+Puede suspenderse y retomarse sin reloj real; devolver reservas no consumidas. Lo ya confirmado conserva su recibo. Una negativa de otro personaje ofrece espera o documento autorizado equivalente; nunca falsificar consentimiento.
+
+[Índice de misiones](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Misiones)

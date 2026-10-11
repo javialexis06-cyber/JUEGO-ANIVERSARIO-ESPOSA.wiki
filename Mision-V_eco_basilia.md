@@ -1,0 +1,57 @@
+# V_eco_basilia · La ofrenda que puede ser nada
+
+**Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
+
+## Cómo iniciar
+
+Completar [P12 · Una mesa sin juramento](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-P12).
+
+Participan: [Basilia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-eco_basilia).
+
+## Cómo completarla
+
+1. Comparar costos de rito.
+2. Preparar vela o símbolo sin consumo obligatorio.
+3. Publicar opciones con silencio y ausencia válidos.
+
+## Guion completo
+
+### Inicio
+
+> **[Basilia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-eco_basilia):** La vela no es una medida del amor. Yo la vendía como si lo fuera.
+
+### Giro
+
+> **[Basilia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-eco_basilia):** No necesitaban una ofrenda más barata. Necesitaban que no hubiera una entrada que pagar.
+
+### Cierre
+
+> **[Basilia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-eco_basilia):** Habrá luz. También se podrá recordar con las manos vacías.
+
+## Decisión y respuestas
+
+Vela compartida o gesto sin objeto
+
+### Opción 1
+
+> **[Basilia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-eco_basilia):** Compartida: No dará bendición mayor por aportar más.
+
+### Opción 2
+
+> **[Basilia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-eco_basilia):** Gesto: Tendrá el mismo cierre narrativo.
+
+## Recompensa diseñada
+
+**La ofrenda que puede ser nada** · familia `trofeo` · insignia `I_V_eco_basilia`.
+
+Recuerdo ceremonial con ofrenda compartida o manos vacías y misma utilidad.
+
+Límite: Sin estadísticas, monedas o inventario comercial; lectura y exhibición no pagan.
+
+Una sola entrega, no vendible; no otorga monedas ni multiplicadores globales. Especificación: `Q_V_eco_basilia`.
+
+## Si se interrumpe
+
+Puede suspenderse y retomarse sin reloj real; devolver reservas no consumidas. Lo ya confirmado conserva su recibo. Una negativa de otro personaje ofrece espera o documento autorizado equivalente; nunca falsificar consentimiento.
+
+[Índice de misiones](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Misiones)

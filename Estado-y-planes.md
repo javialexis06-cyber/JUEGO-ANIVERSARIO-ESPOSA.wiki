@@ -1,0 +1,33 @@
+# Estado y planes
+
+La documentación distingue el juego existente de los diseños. El estado de una APK depende del commit con el que fue compilada; esta wiki no publica ejecutables.
+
+| Frente | Estado documentado | Siguiente paso |
+|---|---|---|
+| Nuestro Hogar | Casa y minijuegos integrados | Revisión de las ampliaciones de tele, tocador y escenas premium |
+| Supermercado | Juego, niveles y logros existentes | Mejoras según la cola de trabajo |
+| Cien Puertas | 100 acertijos funcionales y revisión de pareja documentada | Continuar ajustes de presentación sin cambiar soluciones sin revisión |
+| Sangre y Ceniza 2 | Cinco fases de expansión completadas en la cola remota | Aceite de lámparas, sellos de Procesión, espejos del castillo y suelo de fuego de la abadía |
+| Lavarse la Cara 2 | Fase 1 y fase 2a completas | Fase 2b: mercader viajero y Monedero; fases siguientes: biomas de ducha, disfraces, cartas y aventuras |
+| Retrete Espacial | Juego existente y edición amigos | Revisión y ampliaciones según cola |
+| Cocina de Chef | Tres restaurantes existentes | Balance y mejoras según cola |
+| Juegos de Mesa | Cinco juegos existentes | Show pendiente de integrar desde rama separada |
+| Sala de Juegos | Seis familias de juegos para amigos | Mantener economías y contenido separados |
+| Granja | Motor V5 y módulos integrados parcialmente | Capacidades pendientes del plan del motor |
+| Cuadernos de mina K07 | Implementación y comprobaciones locales, código sin publicar | Integrar después de que finalice el trabajo remoto en paralelo |
+| Astra ampliada | Biblia, 142 NPC, 197 misiones y guiones completos | Implementación de estados, condiciones, escenas y premios; producción de audio posterior |
+| Sótano de terror y teléfono de crímenes | Ideas iniciales | Diseñar; no existen campañas completas jugables ni guiones cerrados |
+
+La publicación de esta wiki no levanta la pausa del push del código del juego. Los textos de Astra se publican aquí como documentación del diseño, sin activar misiones.
+
+
+- [Plan-del-motor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Plan-del-motor)
+- [Plan-de-pueblos-y-mundos](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Plan-de-pueblos-y-mundos)
+- [Plan-Sangre-y-Ceniza-2](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Plan-Sangre-y-Ceniza-2)
+- [Plan-Lavarse-la-Cara-2](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Plan-Lavarse-la-Cara-2)
+- [El-Show-de-Nosotros](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/El-Show-de-Nosotros)
+- [Ideas-futuras](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Ideas-futuras)
+- [Granja-Cuadernos-locales](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Cuadernos-locales)
+- [Escenas-Premium](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Escenas-Premium)
+- [Musica-y-efectos-de-los-juegos](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Musica-y-efectos-de-los-juegos)
+- [Astra-Canon-base](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Astra-Canon-base)

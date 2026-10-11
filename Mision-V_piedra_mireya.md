@@ -1,0 +1,57 @@
+# V_piedra_mireya · La máquina que sabe detenerse
+
+**Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
+
+## Cómo iniciar
+
+Completar [P01 · La semilla que no despierta](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-P01).
+
+Participan: [Mireya](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-piedra_mireya).
+
+## Cómo completarla
+
+1. Registrar entradas y salidas de una máquina real.
+2. Configurar reserva con consumo finito.
+3. Probar falta de insumo y parada sin duplicar productos.
+
+## Guion completo
+
+### Inicio
+
+> **[Mireya](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-piedra_mireya):** Si funciona solo mientras yo explico, no funciona solo.
+
+### Giro
+
+> **[Mireya](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-piedra_mireya):** El panel estaba claro para mí. No para quien tuvo que decidir sin mi ayuda.
+
+### Cierre
+
+> **[Mireya](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-piedra_mireya):** La reserva gana prioridad. La velocidad no será la respuesta a toda alarma.
+
+## Decisión y respuestas
+
+Prioridad de cuidado o prioridad de retorno
+
+### Opción 1
+
+> **[Mireya](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-piedra_mireya):** Cuidado: Mantendrá raciones antes de fabricar.
+
+### Opción 2
+
+> **[Mireya](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-piedra_mireya):** Retorno: Mantendrá combustible antes de enviar carga.
+
+## Recompensa diseñada
+
+**La máquina que sabe detenerse** · familia `agenda` · insignia `I_V_piedra_mireya`.
+
+Plantilla de prioridades de máquina con reservas y parada; solo configura recursos existentes.
+
+Límite: Tres planes fijados; no altera tiempo ni consume recursos automáticamente.
+
+Una sola entrega, no vendible; no otorga monedas ni multiplicadores globales. Especificación: `Q_V_piedra_mireya`.
+
+## Si se interrumpe
+
+Puede suspenderse y retomarse sin reloj real; devolver reservas no consumidas. Lo ya confirmado conserva su recibo. Una negativa de otro personaje ofrece espera o documento autorizado equivalente; nunca falsificar consentimiento.
+
+[Índice de misiones](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Misiones)

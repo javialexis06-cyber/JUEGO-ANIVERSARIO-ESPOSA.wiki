@@ -1,0 +1,57 @@
+# V_verdia_aina · El botón que no es un tesoro
+
+**Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
+
+## Cómo iniciar
+
+Completar [P12 · Una mesa sin juramento](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-P12).
+
+Participan: [Aina](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-verdia_aina).
+
+## Cómo completarla
+
+1. Consultar procedencia de objeto.
+2. Escuchar relato permitido por dueño.
+3. Crear ficha privada o devolver pieza.
+
+## Guion completo
+
+### Inicio
+
+> **[Aina](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-verdia_aina):** No sé cuánto vale. Sé quién puede decidir si quiere compartirlo.
+
+### Giro
+
+> **[Aina](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-verdia_aina):** Un museo puede robar sin llevarse nada: basta con contar la vida de alguien sin permiso.
+
+### Cierre
+
+> **[Aina](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-verdia_aina):** La ficha tendrá una puerta cerrada para lo que no nos corresponde.
+
+## Decisión y respuestas
+
+Ficha privada o devolución
+
+### Opción 1
+
+> **[Aina](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-verdia_aina):** Privada: Solo guardará el texto autorizado.
+
+### Opción 2
+
+> **[Aina](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-verdia_aina):** Devolución: El catálogo anotará entrega sin reproducir intimidad.
+
+## Recompensa diseñada
+
+**El botón que no es un tesoro** · familia `conocimiento` · insignia `I_V_verdia_aina`.
+
+Ficha privada de objeto o registro de devolución, sin transformar intimidad en trofeo público.
+
+Límite: No concede materiales, datos no descubiertos ni estadísticas.
+
+Una sola entrega, no vendible; no otorga monedas ni multiplicadores globales. Especificación: `Q_V_verdia_aina`.
+
+## Si se interrumpe
+
+Puede suspenderse y retomarse sin reloj real; devolver reservas no consumidas. Lo ya confirmado conserva su recibo. Una negativa de otro personaje ofrece espera o documento autorizado equivalente; nunca falsificar consentimiento.
+
+[Índice de misiones](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Misiones)

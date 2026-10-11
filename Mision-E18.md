@@ -1,0 +1,63 @@
+# E18 · La sombra de una conversación
+
+**Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
+
+## Cómo iniciar
+
+Completar [P18 · Las tres lunas distintas](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-P18).
+
+Participan: [Zora](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-ambar_zora), [Alina](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-ambar_alina), [Baltasar](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-ambar_baltasar), [Samira](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-ambar_samira), [Kenzo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-ambar_kenzo).
+
+Zona prevista: [Ambarina](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Lugar-ambarina).
+
+## Cómo completarla
+
+1. Contar agua y asientos de encuentro.
+2. Preparar té con ingredientes disponibles.
+3. Conversar en sombra y registrar gasto sin auditoría de afectos.
+
+## Guion completo
+
+> **[Zora](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-ambar_zora):** Hay agua para cinco tazas y una de reserva.
+>
+> **[Baltasar](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-ambar_baltasar):** ¿La reserva también viene a conversar?
+>
+> **[Alina](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-ambar_alina):** La sexta taza se sienta donde quiera.
+>
+> **[Samira](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-ambar_samira):** Pronostico chistes secos durante la tarde.
+>
+> **[Kenzo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-ambar_kenzo):** El mío es antiguo y puede consultarse sin llevárselo.
+>
+> **[Zora](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-ambar_zora):** Quiero una conversación que no termine en tratado.
+>
+> **[Baltasar](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-ambar_baltasar):** Podemos hablar de tu cerámica.
+>
+> **[Zora](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-ambar_zora):** Ahora sí vamos a discutir.
+
+## Decisión y respuestas
+
+Mesa de dibujos o sobremesa libre
+
+### Opción 1
+
+> **[Kenzo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-ambar_kenzo):** Los dibujos conservarán permiso de sus autores.
+
+### Opción 2
+
+> **[Zora](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-ambar_zora):** No habrá acta de lo que cada persona decidió callar.
+
+## Recompensa diseñada
+
+**La sombra de una conversación** · familia `agenda` · insignia `I_E18`.
+
+Plantilla de planificación del oficio y recordatorio en la partida. Tema exclusivo: Conversar en sombra y registrar gasto sin auditoría de afectos
+
+Límite: Tres planes fijados; no altera tiempo ni consume recursos automáticamente.
+
+Una sola entrega, no vendible; no otorga monedas ni multiplicadores globales. Especificación: `Q_E18`.
+
+## Si se interrumpe
+
+Conservar el último paso confirmado y poder reanudar sin duplicar entregas o premios. Los materiales siguen las acciones normales del motor; no se descuenta ni concede nada por una escena inconclusa.
+
+[Índice de misiones](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Misiones)

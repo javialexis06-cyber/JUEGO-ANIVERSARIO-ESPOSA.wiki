@@ -1,0 +1,37 @@
+# Huerto de Aurelia
+
+**Estado: región y contenidos planificados; consultar Nuestra Granjita para los sistemas ya integrados.**
+
+## Huerto de Aurelia
+
+**Población:** 4 · **Tipo:** puesto lunar · **Alojamientos:** 2 · **Estado:** planificado.
+
+**Acceso:** Ruta orbital y permiso, módulo de luz y soporte vital. Presencia humana en la luna: propuesta nueva.
+
+**Distribución y ambiente:** Esclusa sur, cultivo central, colectores al norte, laboratorio y módulos laterales. Vidrio dorado y jardines dentro de cúpula; exterior inhóspito.
+
+**Servicios y espacios:** Huerto Dorado, Campo de Colectores, Jardín de Polinizadores, Laboratorio de Néctar.
+
+**Restauración y progresión:** Cúpula, colectores y banco de semillas.
+
+**Vida y evento:** Observación del Fulgor; nunca crecimiento offline. Horarios de trabajo, descanso y clima se definirán sobre el calendario jugado.
+
+**Anclaje actual del motor:** Mapa nuevo planificado; sin coordenadas o zona añadidas todavía..
+
+| Alojamiento propuesto | Ocupantes |
+|---|---|
+| Módulo 01 · Huerto de Aurelia | Aitana, Óscar |
+| Módulo 02 · Huerto de Aurelia | Kiara, Saúl |
+
+
+
+## Habitantes y sus historias
+
+- [Aitana](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-aurelia_aitana) — [V_aurelia_aitana · El sol que no sirve para todo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_aurelia_aitana)
+- [Óscar](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-aurelia_oscar) — [V_aurelia_oscar · La reserva que todavía funciona](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_aurelia_oscar)
+- [Kiara](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-aurelia_kiara) — [V_aurelia_kiara · La visita que no invade](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_aurelia_kiara)
+- [Saúl](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-aurelia_saul) — [V_aurelia_saul · La etiqueta que sabe igual](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_aurelia_saul)
+
+## Encuentro comunitario
+
+[E14 · El picnic con sombra](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E14)

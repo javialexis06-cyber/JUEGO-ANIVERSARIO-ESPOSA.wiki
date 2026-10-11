@@ -1,0 +1,37 @@
+# Cantera de Esmeralda
+
+**Estado: región y contenidos planificados; consultar Nuestra Granjita para los sistemas ya integrados.**
+
+## Cantera de Esmeralda
+
+**Población:** 4 · **Tipo:** puesto lunar · **Alojamientos:** 2 · **Estado:** planificado.
+
+**Acceso:** Ruta orbital, herramientas y laboratorio de resonancia; población propuesta.
+
+**Distribución y ambiente:** Entrada sur, laboratorio central, extracción controlada al norte, musgos y módulos laterales. Piedra verde y sensores; no agotar indiscriminadamente energía del núcleo de Celia.
+
+**Servicios y espacios:** Oficina de Vetas, Laboratorio de Manátides, Jardín Mineral, Control Sísmico.
+
+**Restauración y progresión:** Sensores, plataforma y laboratorio.
+
+**Vida y evento:** Censo de las Manátides. Horarios de trabajo, descanso y clima se definirán sobre el calendario jugado.
+
+**Anclaje actual del motor:** Mapa nuevo planificado; sin coordenadas o zona añadidas todavía..
+
+| Alojamiento propuesto | Ocupantes |
+|---|---|
+| Módulo 01 · Cantera de Esmeralda | Olmo, Indira |
+| Módulo 02 · Cantera de Esmeralda | Duna, Raimundo |
+
+
+
+## Habitantes y sus historias
+
+- [Olmo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-esmeralda_olmo) — [V_esmeralda_olmo · La veta que ya tenía historia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_esmeralda_olmo)
+- [Indira](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-esmeralda_indira) — [V_esmeralda_indira · El silencio del sensor lleno](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_esmeralda_indira)
+- [Duna](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-esmeralda_duna) — [V_esmeralda_duna · El verde que no pertenece aquí](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_esmeralda_duna)
+- [Raimundo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-esmeralda_raimundo) — [V_esmeralda_raimundo · La serie de avisos pequeños](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_esmeralda_raimundo)
+
+## Encuentro comunitario
+
+[E16 · Un dibujo de lo pequeño](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E16)

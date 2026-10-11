@@ -1,0 +1,57 @@
+# V_cocinero · Lo que alcanza una olla
+
+**Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
+
+## Cómo iniciar
+
+Completar [P01 · La semilla que no despierta](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-P01).
+
+Participan: [Simón](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-cocinero).
+
+## Cómo completarla
+
+1. Inventariar ingredientes del catálogo y caducidad aplicable.
+2. Cocinar dos porciones con receta ordinaria.
+3. Comparar costo y gustos, acordar menú que no prometa cantidades ausentes.
+
+## Guion completo
+
+### Inicio
+
+> **[Simón](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-cocinero):** La receta está rica. La cuenta está mintiendo. No puedo servir aplausos cuando se acaba la harina.
+
+### Giro
+
+> **[Simón](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-cocinero):** Lucio decía que primero había que alimentar. Yo oía que había que impresionar.
+
+### Cierre
+
+> **[Simón](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-cocinero):** Este plato no necesita una historia triste para valer la pena. Necesita llegar caliente.
+
+## Decisión y respuestas
+
+Menú compartido o porciones reservables
+
+### Opción 1
+
+> **[Simón](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-cocinero):** Compartido: Nadie tendrá que competir por el último plato.
+
+### Opción 2
+
+> **[Simón](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-cocinero):** Reservas: Mostraremos cupos antes de cobrar.
+
+## Recompensa diseñada
+
+**Lo que alcanza una olla** · familia `plano` · insignia `I_V_cocinero`.
+
+Variante de emplatado del menú con mismas recetas y cupos; no transforma sobrantes en nuevos productos gratis.
+
+Límite: Mismos insumos y rendimiento; sin venta ni multiplicador global.
+
+Una sola entrega, no vendible; no otorga monedas ni multiplicadores globales. Especificación: `Q_V_cocinero`.
+
+## Si se interrumpe
+
+Puede suspenderse y retomarse sin reloj real; devolver reservas no consumidas. Lo ya confirmado conserva su recibo. Una negativa de otro personaje ofrece espera o documento autorizado equivalente; nunca falsificar consentimiento.
+
+[Índice de misiones](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Misiones)

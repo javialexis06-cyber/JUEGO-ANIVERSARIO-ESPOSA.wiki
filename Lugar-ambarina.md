@@ -1,0 +1,40 @@
+# Ambarina
+
+**Estado: región y contenidos planificados; consultar Nuestra Granjita para los sistemas ya integrados.**
+
+## Ambarina
+
+**Población:** 6 · **Tipo:** colonia planetaria · **Alojamientos:** 3 · **Estado:** planificado.
+
+**Acceso:** Ruta de estación, cartografía y módulos térmicos; núcleo seguro separado de ruinas hostiles.
+
+**Distribución y ambiente:** Llegada este, cisterna y plaza cubierta centrales, geotermia y talleres al norte, oasis y casas al sur. Basalto ocre, agua medida, corredores de sombra y alarmas de tormenta.
+
+**Servicios y espacios:** Sala Geotérmica, Forja del Ámbar, Banco de Semillas Secas, Taller de Cascos, Observatorio de Arena, Casa de las Terrazas.
+
+**Restauración y progresión:** Cisterna, sensores y talleres; recuperar agua habilita agricultura.
+
+**Vida y evento:** Feria del Agua Conservada. Horarios de trabajo, descanso y clima se definirán sobre el calendario jugado.
+
+**Anclaje actual del motor:** planeta_ambar.
+
+| Alojamiento propuesto | Ocupantes |
+|---|---|
+| Casa 01 · Ambarina | Zora, Néstor |
+| Casa 02 · Ambarina | Alina, Baltasar |
+| Casa 03 · Ambarina | Samira, Kenzo |
+
+
+
+## Habitantes y sus historias
+
+- [Zora](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-ambar_zora) — [V_ambar_zora · El tratado que sí cabe en un tanque](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_ambar_zora)
+- [Néstor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-ambar_nestor) — [V_ambar_nestor · La aleación con camino](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_ambar_nestor)
+- [Alina](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-ambar_alina) — [V_ambar_alina · La planta que igual tiene sed](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_ambar_alina)
+- [Baltasar](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-ambar_baltasar) — [V_ambar_baltasar · La cúpula donde se puede respirar](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_ambar_baltasar)
+- [Samira](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-ambar_samira) — [V_ambar_samira · La arena entre dos cifras](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_ambar_samira)
+- [Kenzo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-ambar_kenzo) — [V_ambar_kenzo · El plano que no se arranca](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_ambar_kenzo)
+
+## Encuentro comunitario
+
+[E18 · La sombra de una conversación](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E18)

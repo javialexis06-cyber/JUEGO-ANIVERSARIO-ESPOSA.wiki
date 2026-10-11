@@ -1,0 +1,57 @@
+# V_nieve_eira · La manta antes del pedido
+
+**Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
+
+## Cómo iniciar
+
+Completar [P01 · La semilla que no despierta](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-P01).
+
+Participan: [Eira](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nieve_eira).
+
+## Cómo completarla
+
+1. Revisar refugio y bienestar.
+2. Reservar lana ya obtenida legítimamente.
+3. Tejer muestra y publicar cupos sostenibles.
+
+## Guion completo
+
+### Inicio
+
+> **[Eira](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nieve_eira):** Construí un refugio para que estuvieran bien y después les cobré el refugio con más producción.
+
+### Giro
+
+> **[Eira](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nieve_eira):** Anselmo estaba defendiendo mi proyecto de mis propias cuentas.
+
+### Cierre
+
+> **[Eira](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nieve_eira):** Habrá menos mantas este mes. Las habrá también el siguiente.
+
+## Decisión y respuestas
+
+Manta compartida o abrigo modular
+
+### Opción 1
+
+> **[Eira](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nieve_eira):** Compartida: Se asignará por necesidad visible.
+
+### Opción 2
+
+> **[Eira](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nieve_eira):** Modular: Cada sección se podrá reparar.
+
+## Recompensa diseñada
+
+**La manta antes del pedido** · familia `plano` · insignia `I_V_nieve_eira`.
+
+Variante de manta modular con mismo costo de lana y abrigo base, sin exigir más producción animal.
+
+Límite: Mismos insumos y rendimiento; sin venta ni multiplicador global.
+
+Una sola entrega, no vendible; no otorga monedas ni multiplicadores globales. Especificación: `Q_V_nieve_eira`.
+
+## Si se interrumpe
+
+Puede suspenderse y retomarse sin reloj real; devolver reservas no consumidas. Lo ya confirmado conserva su recibo. Una negativa de otro personaje ofrece espera o documento autorizado equivalente; nunca falsificar consentimiento.
+
+[Índice de misiones](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Misiones)

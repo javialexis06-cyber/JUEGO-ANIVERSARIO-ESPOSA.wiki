@@ -1,0 +1,43 @@
+# Brasaviva
+
+**Estado: región y contenidos planificados; consultar Nuestra Granjita para los sistemas ya integrados.**
+
+## Brasaviva
+
+**Población:** 8 · **Tipo:** pueblo · **Alojamientos:** 4 · **Estado:** planificado.
+
+**Acceso:** Paso desde Piedralumbre; reparar puente de basalto, preparar equipo térmico e inspeccionar hábitat.
+
+**Distribución y ambiente:** Entrada oeste con agua. Centro: horno y mercado. Norte: nido de dragones. Sur: bancales, baños y casas. Lava inaccesible, respiraderos señalizados, sombra y caminos seguros.
+
+**Servicios y espacios:** Corral de Basalto, Horno de Tierra Roja, Bancales Termales, Taller de Vidrio Vivo, Nido de la Brasa, Puesto del Paso Cálido, Baños de la Caldera.
+
+**Restauración y progresión:** Puente, canales de enfriamiento y horno; casas fuera del flujo de lava.
+
+**Vida y evento:** Vigilia de las Brasas. Horarios de trabajo, descanso y clima se definirán sobre el calendario jugado.
+
+**Anclaje actual del motor:** Mapa nuevo planificado; sin coordenadas o zona añadidas todavía..
+
+| Alojamiento propuesto | Ocupantes |
+|---|---|
+| Casa 01 · Brasaviva | Tarek, Sol |
+| Casa 02 · Brasaviva | Nadia, Ramiro |
+| Casa 03 · Brasaviva | Idalia, Dante |
+| Casa 04 · Brasaviva | Rufina, Yago |
+
+
+
+## Habitantes y sus historias
+
+- [Tarek](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-brasa_tarek) — [V_brasa_tarek · Un refugio antes del producto](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_brasa_tarek)
+- [Sol](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-brasa_sol) — [V_brasa_sol · La vasija que admite salir](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_brasa_sol)
+- [Nadia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-brasa_nadia) — [V_brasa_nadia · El calor que también cuesta agua](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_brasa_nadia)
+- [Ramiro](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-brasa_ramiro) — [V_brasa_ramiro · El cliente que debía rechazar](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_brasa_ramiro)
+- [Idalia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-brasa_idalia) — [V_brasa_idalia · El fuego que no se gastó](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_brasa_idalia)
+- [Dante](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-brasa_dante) — [V_brasa_dante · La excursión que no sale](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_brasa_dante)
+- [Rufina](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-brasa_rufina) — [V_brasa_rufina · El turno de quien abre](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_brasa_rufina)
+- [Yago](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-brasa_yago) — [V_brasa_yago · La grieta de arcilla fría](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_brasa_yago)
+
+## Encuentro comunitario
+
+[E05 · El mapa de las tazas](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E05)

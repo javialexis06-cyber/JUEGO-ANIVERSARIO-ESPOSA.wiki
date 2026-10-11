@@ -1,0 +1,67 @@
+# S03 · Una receta en dos manos
+
+**Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
+
+## Cómo iniciar
+
+Primera misión: no requiere otra misión de esta campaña.
+
+Participan: [Adela](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-veterinaria), [Zaira](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-bruma_zaira).
+
+## Pistas para encontrarla
+
+- Cuaderno técnico compartido con iniciales, mostrado por Adela
+- Dos versiones de una misma ficha con correcciones recíprocas
+- Zaira menciona una mudanza sin explicar vida doméstica
+
+## Cómo completarla
+
+1. Consultar datos públicos y no inferir romance como certeza.
+2. Pedir permiso por separado para conversación.
+3. Leer solo parte autorizada o dejar tema sin investigar.
+
+## Guion completo
+
+> **[Adela](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-veterinaria):** Fuimos pareja. También nos equivocamos intentando tener siempre razón en la cocina y en la consulta.
+>
+> **[Zaira](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-bruma_zaira):** Separarnos no convirtió cada recuerdo en una pelea.
+>
+> **[Ella](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-Ella):** No necesitamos saber más de lo que quieran contar.
+>
+> **[Adela](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-veterinaria):** El límite de la ficha vino de una discusión que aprendimos a terminar después.
+>
+> **[Zaira](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-bruma_zaira):** Ahora podemos trabajar juntas sin decidir otra vez dónde debe vivir cada una.
+>
+> **[Él](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-El):** ¿Quieren conservar esta nota técnica?
+>
+> **[Adela](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-veterinaria):** Sí. Lo doméstico, no.
+>
+> **[Zaira](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-bruma_zaira):** Gracias. No todo lo que explica a alguien necesita volverse público.
+
+## Decisión y respuestas
+
+Escuchar parte autorizada o cerrar conversación
+
+### Opción 1
+
+> **[Adela](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-veterinaria):** La guía quedará con ambas firmas.
+
+### Opción 2
+
+> **[Zaira](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-bruma_zaira):** Podemos seguir con la dosis; esa era la pregunta útil.
+
+## Recompensa diseñada
+
+**Una receta en dos manos** · familia `conocimiento` · insignia `I_S03`.
+
+Ficha comparativa reutilizable de la prueba y sus límites. Tema exclusivo: Leer solo parte autorizada o dejar tema sin investigar
+
+Límite: No concede materiales, datos no descubiertos ni estadísticas.
+
+Una sola entrega, no vendible; no otorga monedas ni multiplicadores globales. Especificación: `Q_S03`.
+
+## Si se interrumpe
+
+Conservar el último paso confirmado y poder reanudar sin duplicar entregas o premios. Los materiales siguen las acciones normales del motor; no se descuenta ni concede nada por una escena inconclusa.
+
+[Índice de misiones](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Misiones)

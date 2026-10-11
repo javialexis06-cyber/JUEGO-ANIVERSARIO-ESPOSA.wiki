@@ -1,0 +1,63 @@
+# E08 · La receta de estar juntos
+
+**Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
+
+## Cómo iniciar
+
+Completar [P12 · Una mesa sin juramento](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-P12).
+
+Participan: [Lucio](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-verdia_lucio), [Amaranta](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-verdia_amaranta), [Yara](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-verdia_yara), [Tobías](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-verdia_tobias).
+
+Zona prevista: [Rosal Eterno](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Lugar-rosal_eterno).
+
+## Cómo completarla
+
+1. Preparar encuentro sin necesidades corporales fingidas.
+2. Elegir sabor recordado o aroma con permiso.
+3. Conversar y recoger objetos de visita.
+
+## Guion completo
+
+> **[Lucio](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-verdia_lucio):** No tienen que comer para vivir. Igual pueden opinar de mi sopa.
+>
+> **[Amaranta](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-verdia_amaranta):** Esa libertad abre demasiadas posibilidades.
+>
+> **[Tobías](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-verdia_tobias):** Yo recuerdo otra textura.
+>
+> **[Lucio](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-verdia_lucio):** Perfecto. No hemos venido a ganar una investigación de sopa.
+>
+> **[Yara](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-verdia_yara):** ¿Puedo cantar sobre eso?
+>
+> **[Amaranta](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-verdia_amaranta):** Solo si es muy corta.
+>
+> **[Tobías](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-verdia_tobias):** Mi pez más grande era...
+>
+> **[Lucio](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-verdia_lucio):** La sopa se enfría en el relato, Tobías. Volvamos a la mesa.
+
+## Decisión y respuestas
+
+Encuentro con canción o conversación sin música
+
+### Opción 1
+
+> **[Yara](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-verdia_yara):** Cantaré solo después de preguntar.
+
+### Opción 2
+
+> **[Lucio](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-verdia_lucio):** La reunión no necesita otro motivo que querer compañía.
+
+## Recompensa diseñada
+
+**La receta de estar juntos** · familia `plano` · insignia `I_E08`.
+
+Variante reparable o contextual del diseño autorizado. Tema exclusivo: Conversar y recoger objetos de visita
+
+Límite: Mismos insumos y rendimiento; sin venta ni multiplicador global.
+
+Una sola entrega, no vendible; no otorga monedas ni multiplicadores globales. Especificación: `Q_E08`.
+
+## Si se interrumpe
+
+Conservar el último paso confirmado y poder reanudar sin duplicar entregas o premios. Los materiales siguen las acciones normales del motor; no se descuenta ni concede nada por una escena inconclusa.
+
+[Índice de misiones](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Misiones)

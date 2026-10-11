@@ -1,0 +1,57 @@
+# V_fragmentos_lazaro · Tres nombres para la misma pieza
+
+**Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
+
+## Cómo iniciar
+
+Completar [P18 · Las tres lunas distintas](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-P18).
+
+Participan: [Lázaro](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-fragmentos_lazaro).
+
+## Cómo completarla
+
+1. Seguir pieza entre depósitos.
+2. Separar reuso y nuevo hallazgo.
+3. Reciclar una muestra con pérdida material registrada.
+
+## Guion completo
+
+### Inicio
+
+> **[Lázaro](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-fragmentos_lazaro):** No encontramos tres motores. Movimos uno tres veces.
+
+### Giro
+
+> **[Lázaro](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-fragmentos_lazaro):** Óscar no quería tirar nada. Yo tampoco. El inventario empezó a contar nuestros deseos.
+
+### Cierre
+
+> **[Lázaro](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-fragmentos_lazaro):** La pieza tendrá un solo origen y todos sus caminos.
+
+## Decisión y respuestas
+
+Reparación o desmontaje
+
+### Opción 1
+
+> **[Lázaro](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-fragmentos_lazaro):** Reparación: Consumirá insumos nuevos y mantendrá desgaste.
+
+### Opción 2
+
+> **[Lázaro](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-fragmentos_lazaro):** Desmontaje: Nunca devolverá valor mayor que la pieza de entrada.
+
+## Recompensa diseñada
+
+**Tres nombres para la misma pieza** · familia `plano` · insignia `I_V_fragmentos_lazaro`.
+
+Plano de pieza reparable o desmontable con devolución material menor que inversión.
+
+Límite: Mismos insumos y rendimiento; sin venta ni multiplicador global.
+
+Una sola entrega, no vendible; no otorga monedas ni multiplicadores globales. Especificación: `Q_V_fragmentos_lazaro`.
+
+## Si se interrumpe
+
+Puede suspenderse y retomarse sin reloj real; devolver reservas no consumidas. Lo ya confirmado conserva su recibo. Una negativa de otro personaje ofrece espera o documento autorizado equivalente; nunca falsificar consentimiento.
+
+[Índice de misiones](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Misiones)

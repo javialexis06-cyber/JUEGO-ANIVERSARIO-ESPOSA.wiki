@@ -1,0 +1,57 @@
+# V_ambar_kenzo · El plano que no se arranca
+
+**Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
+
+## Cómo iniciar
+
+Completar [P18 · Las tres lunas distintas](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-P18).
+
+Participan: [Kenzo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-ambar_kenzo).
+
+## Cómo completarla
+
+1. Consultar custodios de terraza.
+2. Copiar marcas sin retirar soporte.
+3. Entregar versión local y registrar usos permitidos.
+
+## Guion completo
+
+### Inicio
+
+> **[Kenzo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-ambar_kenzo):** Podemos conocerlo sin llevárnoslo. Esa opción debería haber estado primero.
+
+### Giro
+
+> **[Kenzo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-ambar_kenzo):** El permiso del despacho no incluía borrar el lugar de quienes vivían aquí.
+
+### Cierre
+
+> **[Kenzo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-ambar_kenzo):** Habrá una copia para ustedes y otra que se queda. El original seguirá teniendo suelo.
+
+## Decisión y respuestas
+
+Copia o préstamo limitado
+
+### Opción 1
+
+> **[Kenzo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-ambar_kenzo):** Copia: No dará objeto vendible.
+
+### Opción 2
+
+> **[Kenzo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-ambar_kenzo):** Préstamo: Exige restitución antes de completar misión.
+
+## Recompensa diseñada
+
+**El plano que no se arranca** · familia `conocimiento` · insignia `I_V_ambar_kenzo`.
+
+Copia de plano de terraza con permisos de uso, sin extraer soporte ni objeto vendible.
+
+Límite: No concede materiales, datos no descubiertos ni estadísticas.
+
+Una sola entrega, no vendible; no otorga monedas ni multiplicadores globales. Especificación: `Q_V_ambar_kenzo`.
+
+## Si se interrumpe
+
+Puede suspenderse y retomarse sin reloj real; devolver reservas no consumidas. Lo ya confirmado conserva su recibo. Una negativa de otro personaje ofrece espera o documento autorizado equivalente; nunca falsificar consentimiento.
+
+[Índice de misiones](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Misiones)

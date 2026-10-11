@@ -1,0 +1,43 @@
+# Puerto de los Lirios
+
+**Estado: región y contenidos planificados; consultar Nuestra Granjita para los sistemas ya integrados.**
+
+## Puerto de los Lirios
+
+**Población:** 8 · **Tipo:** pueblo · **Alojamientos:** 4 · **Estado:** planificado.
+
+**Acceso:** Reparar el muelle con Cora; llegar andando a la otra orilla. Barca como transporte local posterior.
+
+**Distribución y ambiente:** Norte: llegada y tablón del agua. Centro: lonja y plaza seca. Sur: muelles y estanques. Este: redes y viviendas. Casas sobre suelo firme, madera húmeda y juncos; futura conexión al delta, sin confundir agua dulce y salada.
+
+**Servicios y espacios:** Astillero de Ribera, Lonja de los Lirios, Estanques de Junco, Faro del Delta, Taller de Redes, Huerta del Juncal.
+
+**Restauración y progresión:** Muelle, faro fluvial y estanques deteriorados; cada reparación habilita una función.
+
+**Vida y evento:** Feria del Lago y Noche de Faroles. Horarios de trabajo, descanso y clima se definirán sobre el calendario jugado.
+
+**Anclaje actual del motor:** lago.
+
+| Alojamiento propuesto | Ocupantes |
+|---|---|
+| Casa 01 · Puerto de los Lirios | Bastián, Olga |
+| Casa 02 · Puerto de los Lirios | Maite, Julián |
+| Casa 03 · Puerto de los Lirios | Belén, Teo |
+| Casa 04 · Puerto de los Lirios | Dalia, Tina |
+
+
+
+## Habitantes y sus historias
+
+- [Bastián](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-lirios_bastian) — [V_lirios_bastian · El espacio que no era sobrante](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_lirios_bastian)
+- [Olga](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-lirios_olga) — [V_lirios_olga · Una balanza que se pueda discutir](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_lirios_olga)
+- [Maite](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-lirios_maite) — [V_lirios_maite · El estanque que también respira](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_lirios_maite)
+- [Julián](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-lirios_julian) — [V_lirios_julian · La luz que no depende de uno](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_lirios_julian)
+- [Belén](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-lirios_belen) — [V_lirios_belen · La red que deja pasar](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_lirios_belen)
+- [Teo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-lirios_teo) — [V_lirios_teo · El puerto también es un viaje](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_lirios_teo)
+- [Dalia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-lirios_dalia) — [V_lirios_dalia · El río que no firma fronteras](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_lirios_dalia)
+- [Tina](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-lirios_tina) — [V_lirios_tina · La libreta de lo que vi](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_lirios_tina)
+
+## Encuentro comunitario
+
+[E02 · Una regata sin carrera](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E02)

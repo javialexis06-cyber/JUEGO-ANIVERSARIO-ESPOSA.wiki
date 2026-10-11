@@ -1,0 +1,57 @@
+# V_posadera · Una mesa para el presente
+
+**Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
+
+## Cómo iniciar
+
+Completar [P01 · La semilla que no despierta](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-P01).
+
+Participan: [Rosa](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-posadera).
+
+## Cómo completarla
+
+1. Inventariar camas y preparar menú con capacidad real.
+2. Encontrar receta anotada por Lucio con permiso.
+3. Organizar cena pequeña y escoger disposición de la mesa.
+
+## Guion completo
+
+### Inicio
+
+> **[Rosa](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-posadera):** No quiero que todo lo que cocinemos sepa a despedida. Pero tampoco quiero fingir que nunca comimos aquí juntos.
+
+### Giro
+
+> **[Rosa](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-posadera):** Este garabato dice menos sal. Nos pasamos veinte años discutiendo la misma sopa. Me alegra que no lo borrara.
+
+### Cierre
+
+> **[Rosa](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-posadera):** Voy a guardar una silla. Las otras vuelven a ser de quien llegue.
+
+## Decisión y respuestas
+
+Conservar receta o crear versión nueva
+
+### Opción 1
+
+> **[Rosa](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-posadera):** Conservar: No tiene que saber idéntica para seguir siendo nuestra.
+
+### Opción 2
+
+> **[Rosa](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-posadera):** Nueva: Lucio se habría quejado. Y habría pedido otra cucharada.
+
+## Recompensa diseñada
+
+**Una mesa para el presente** · familia `plano` · insignia `I_V_posadera`.
+
+Variante de presentación de menú de sopa con mismas entradas, porciones y energía que la receta base elegida.
+
+Límite: Mismos insumos y rendimiento; sin venta ni multiplicador global.
+
+Una sola entrega, no vendible; no otorga monedas ni multiplicadores globales. Especificación: `Q_V_posadera`.
+
+## Si se interrumpe
+
+Puede suspenderse y retomarse sin reloj real; devolver reservas no consumidas. Lo ya confirmado conserva su recibo. Una negativa de otro personaje ofrece espera o documento autorizado equivalente; nunca falsificar consentimiento.
+
+[Índice de misiones](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Misiones)

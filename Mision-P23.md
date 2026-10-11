@@ -1,0 +1,57 @@
+# P23 · La estrella que no será nuestra casa
+
+**Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
+
+## Cómo iniciar
+
+Completar [P22 · La vasija abierta](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-P22).
+
+Participan: [Eliana](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-canalizadora_aura), [Serena](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-canalizadora_lara).
+
+Zona prevista: borde_astra.
+
+## Cómo completarla
+
+Sostener tres relevos de la red con reservas pactadas; rescatar operarios y cerrar conducto. Si una etapa falla, volver al puesto y reintentar sin repetir costos confirmados; final no convierte minería en arma de consumo infinito.
+
+## Guion completo
+
+### Inicio
+
+> **nathgora:** Ellos también prometieron ayudar. Cuando su estrella tenga hambre, descubrirán cuánto vale su pacto.
+>
+> **[Ella](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-Ella):** Por eso el pacto tiene reservas y límites. No solo palabras.
+
+### Giro
+
+> **aura:** No puedo devolver tu estrella. Puedo negarte otra víctima.
+>
+> **lara:** Tu pérdida merece ser nombrada. Tu venganza no merece nuestro consentimiento.
+>
+> **[Él](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-El):** Este mundo puede cambiar. No te lo vamos a entregar para evitarlo.
+
+### Cierre
+
+> **nathgora:** Volverán a necesitar una certeza.
+>
+> **[Ella](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-Ella):** Y volveremos a pedir ayuda. No es lo mismo que pedir un dueño.
+
+## Recompensa diseñada
+
+**La estrella que no será nuestra casa** · familia `trofeo` · insignia `I_P23`.
+
+Recuerdo exhibible con escena y motivo instrumental si existe. Tema exclusivo: Sostener tres relevos de la red con reservas pactadas; rescatar operarios y cerrar conducto. Si una etapa falla, volver al puesto y reintentar sin repetir costos confirmados; final no convierte minería en arma de consumo infinito.
+
+Límite: Sin estadísticas, monedas o inventario comercial; lectura y exhibición no pagan.
+
+Una sola entrega, no vendible; no otorga monedas ni multiplicadores globales. Especificación: `Q_P23`.
+
+## Si se interrumpe
+
+Guardar el último recibo confirmado; reintentar desde puesto seguro sin duplicar premios ni costos. Las pruebas de la Noche usan sus reglas de recuperación actuales.
+
+## Misiones que abre
+
+- [P24 · La parcela de mañana](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-P24)
+
+[Índice de misiones](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Misiones)

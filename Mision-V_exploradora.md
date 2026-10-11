@@ -1,0 +1,57 @@
+# V_exploradora · Dos caminos que sirven
+
+**Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
+
+## Cómo iniciar
+
+Completar [P01 · La semilla que no despierta](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-P01).
+
+Participan: [Vera](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-exploradora).
+
+## Cómo completarla
+
+1. Recorrer dos rutas autorizadas y anotar obstáculos.
+2. Consultar a residente y contrastar desgaste.
+3. Publicar opción rápida y opción protegida sin declarar una universal.
+
+## Guion completo
+
+### Inicio
+
+> **[Vera](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-exploradora):** Un camino corto puede ser larguísimo para quien lo cruza con un carro.
+
+### Giro
+
+> **[Vera](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-exploradora):** Ulises no me salvó por conocer todo. Me salvó porque preguntó dónde había dejado de saber.
+
+### Cierre
+
+> **[Vera](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-exploradora):** El mapa llevará nuestros nombres y la fecha. Que nadie lo confunda con el terreno.
+
+## Decisión y respuestas
+
+Priorizar sombra o firmeza
+
+### Opción 1
+
+> **[Vera](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-exploradora):** Sombra: Pondremos el consumo de agua en la leyenda.
+
+### Opción 2
+
+> **[Vera](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-exploradora):** Firmeza: Anotaremos que no protege igual del calor.
+
+## Recompensa diseñada
+
+**Dos caminos que sirven** · familia `agenda` · insignia `I_V_exploradora`.
+
+Comparador de distancia, sombra y obstáculos de rutas conocidas, con fecha y costo de regreso.
+
+Límite: Tres planes fijados; no altera tiempo ni consume recursos automáticamente.
+
+Una sola entrega, no vendible; no otorga monedas ni multiplicadores globales. Especificación: `Q_V_exploradora`.
+
+## Si se interrumpe
+
+Puede suspenderse y retomarse sin reloj real; devolver reservas no consumidas. Lo ya confirmado conserva su recibo. Una negativa de otro personaje ofrece espera o documento autorizado equivalente; nunca falsificar consentimiento.
+
+[Índice de misiones](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Misiones)

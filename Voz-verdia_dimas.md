@@ -1,0 +1,38 @@
+**Estado: guion escrito; no se ha generado ni contratado audio nuevo.**
+
+# Dimas
+
+Texto pronunciado y dirección separados. No leer IDs, títulos ni acotaciones.
+
+## V_verdia_dimas.A1.01
+
+Dirección: Ofrecer sin presión, tono cotidiano. Capa: mundo.
+
+Esta semilla no nació mejor por estar aquí. La guardamos mejor y anotamos lo que ocurrió.
+
+## V_verdia_dimas.A2.01
+
+Dirección: Reconocer contradicción sin pedir consuelo al oyente. Capa: mundo.
+
+Eliana me pidió una guía, no un milagro. Me costó creerle.
+
+## V_verdia_dimas.A3.01
+
+Dirección: Cambio pequeño y concreto, sin fanfarria. Capa: mundo.
+
+También van los lotes que fallaron. Si no, enseñaría solo la mitad.
+
+## V_verdia_dimas.R1.01
+
+Dirección: Responder a una elección válida, sin juzgar la otra. Capa: mundo.
+
+Completo: Habrá causas conocidas y desconocidas.
+
+## V_verdia_dimas.R2.01
+
+Dirección: Responder a una elección válida, sin juzgar la otra. Capa: mundo.
+
+Muestra: No concederá producción gratuita para la granja.
+
+
+[Índice de voces y producción](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voces-y-guiones)

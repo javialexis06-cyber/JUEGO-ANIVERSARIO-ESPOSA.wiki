@@ -1,0 +1,1 @@
+[Inicio](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Home) · [Estado y planes](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Estado-y-planes) · Los diseños futuros se identifican en cada página.

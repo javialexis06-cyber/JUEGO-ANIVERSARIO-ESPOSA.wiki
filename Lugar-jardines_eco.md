@@ -1,0 +1,40 @@
+# Jardines del Eco
+
+**Estado: región y contenidos planificados; consultar Nuestra Granjita para los sistemas ya integrados.**
+
+## Jardines del Eco
+
+**Población:** 6 · **Tipo:** aldea de cuidadores · **Alojamientos:** 3 · **Estado:** planificado.
+
+**Acceso:** Caminar desde Rosal Eterno después de recuperar el puente de memoria.
+
+**Distribución y ambiente:** Entrada oeste. Centro: anfiteatro. Norte: arboleda y archivo. Sur: claro de unicornios y casas. Senderos florales, pérgolas y árboles de recuerdo.
+
+**Servicios y espacios:** Anfiteatro del Eco, Arboleda de Recuerdos, Claro del Velo Plateado, Semillero del Alba, Casa de las Velas, Pérgola del Lazo.
+
+**Restauración y progresión:** Anfiteatro, pasarela y arboleda; cada tarea añade vida comunitaria.
+
+**Vida y evento:** Canto de los Rosales. Horarios de trabajo, descanso y clima se definirán sobre el calendario jugado.
+
+**Anclaje actual del motor:** reino_verdia.
+
+| Alojamiento propuesto | Ocupantes |
+|---|---|
+| Casa 01 · Jardines del Eco | Sora, Esteban |
+| Casa 02 · Jardines del Eco | Violeta, Nazario |
+| Casa 03 · Jardines del Eco | Basilia, Oriel |
+
+
+
+## Habitantes y sus historias
+
+- [Sora](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-eco_sora) — [V_eco_sora · El coro que admite una silla vacía](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_eco_sora)
+- [Esteban](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-eco_esteban) — [V_eco_esteban · El margen donde cabía otra voz](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_eco_esteban)
+- [Violeta](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-eco_violeta) — [V_eco_violeta · La cicatriz fértil](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_eco_violeta)
+- [Nazario](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-eco_nazario) — [V_eco_nazario · La frase que casi creí](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_eco_nazario)
+- [Basilia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-eco_basilia) — [V_eco_basilia · La ofrenda que puede ser nada](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_eco_basilia)
+- [Oriel](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-eco_oriel) — [V_eco_oriel · El permiso de no contar](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_eco_oriel)
+
+## Encuentro comunitario
+
+[E09 · El ensayo que se detiene](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E09)

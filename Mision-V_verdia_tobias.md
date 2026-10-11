@@ -1,0 +1,57 @@
+# V_verdia_tobias · La colección que sigue nadando
+
+**Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
+
+## Cómo iniciar
+
+Completar [P12 · Una mesa sin juramento](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-P12).
+
+Participan: [Tobías](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-verdia_tobias).
+
+## Cómo completarla
+
+1. Observar tres sombras acuáticas.
+2. Dibujar sin capturar.
+3. Publicar registro con ubicación general y protección.
+
+## Guion completo
+
+### Inicio
+
+> **[Tobías](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-verdia_tobias):** Aquí el mejor resultado no cabe en una bolsa.
+
+### Giro
+
+> **[Tobías](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-verdia_tobias):** Me pasé una vida diciendo mío cuando quería decir lo vi.
+
+### Cierre
+
+> **[Tobías](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-verdia_tobias):** El dibujo se queda con nosotros. El pez, donde eligió nadar.
+
+## Decisión y respuestas
+
+Dibujo o descripción sonora
+
+### Opción 1
+
+> **[Tobías](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-verdia_tobias):** Dibujo: No revelará refugios delicados.
+
+### Opción 2
+
+> **[Tobías](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-verdia_tobias):** Sonora: Tendrá transcripción y no exigirá escuchar audio.
+
+## Recompensa diseñada
+
+**La colección que sigue nadando** · familia `trofeo` · insignia `I_V_verdia_tobias`.
+
+Álbum de avistamientos acuáticos sin captura y con ubicación general no sensible.
+
+Límite: Sin estadísticas, monedas o inventario comercial; lectura y exhibición no pagan.
+
+Una sola entrega, no vendible; no otorga monedas ni multiplicadores globales. Especificación: `Q_V_verdia_tobias`.
+
+## Si se interrumpe
+
+Puede suspenderse y retomarse sin reloj real; devolver reservas no consumidas. Lo ya confirmado conserva su recibo. Una negativa de otro personaje ofrece espera o documento autorizado equivalente; nunca falsificar consentimiento.
+
+[Índice de misiones](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Misiones)

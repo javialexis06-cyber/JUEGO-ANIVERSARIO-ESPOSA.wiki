@@ -1,0 +1,40 @@
+# Bastión del Velo
+
+**Estado: región y contenidos planificados; consultar Nuestra Granjita para los sistemas ya integrados.**
+
+## Bastión del Velo
+
+**Población:** 6 · **Tipo:** puesto de frontera · **Alojamientos:** 3 · **Estado:** planificado.
+
+**Acceso:** Autorización narrativa de Lara, preparación especial y ancla de extracción. Solo personal aliado en el perímetro.
+
+**Distribución y ambiente:** Entrada y extracción sur. Sala de control central. Norte: puertas selladas. Laterales: enfermería, taller y dormitorios de custodios. El interior de Nox sigue fuera del ciclo de la vida; no es un pueblo de almas inocentes ni ofrece reencarnación a prisioneros.
+
+**Servicios y espacios:** Guardia del Velo, Enfermería del Umbral, Taller de Sellos, Registro de Nox, Puesto de Patrulla, Ancla del Regreso.
+
+**Restauración y progresión:** Puestos y balizas del perímetro; no abrir sellos del aislamiento mediante compras.
+
+**Vida y evento:** Operaciones de contención, sin ferias dentro del aislamiento. Horarios de trabajo, descanso y clima se definirán sobre el calendario jugado.
+
+**Anclaje actual del motor:** reino_nox.
+
+| Alojamiento propuesto | Ocupantes |
+|---|---|
+| Módulo 01 · Bastión del Velo | Dorian, Salma |
+| Módulo 02 · Bastión del Velo | Viggo, Mirta |
+| Módulo 03 · Bastión del Velo | Íñigo, Tamara |
+
+
+
+## Habitantes y sus historias
+
+- [Dorian](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nox_dorian) — [V_nox_dorian · El límite escrito con precisión](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_nox_dorian)
+- [Salma](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nox_salma) — [V_nox_salma · La palabra en la ficha](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_nox_salma)
+- [Viggo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nox_viggo) — [V_nox_viggo · El sello que se deja revisar](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_nox_viggo)
+- [Mirta](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nox_mirta) — [V_nox_mirta · La pieza que nunca salió](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_nox_mirta)
+- [Íñigo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nox_inigo) — [V_nox_inigo · El refugio sin letra pequeña](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_nox_inigo)
+- [Tamara](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nox_tamara) — [V_nox_tamara · La alarma que escuchamos tarde](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_nox_tamara)
+
+## Encuentro comunitario
+
+[E12 · El relevo y la comedia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E12)

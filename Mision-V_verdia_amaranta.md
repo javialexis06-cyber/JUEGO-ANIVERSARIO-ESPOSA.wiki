@@ -1,0 +1,57 @@
+# V_verdia_amaranta · El rosal sin inscripción
+
+**Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
+
+## Cómo iniciar
+
+Completar [P12 · Una mesa sin juramento](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-P12).
+
+Participan: [Amaranta](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-verdia_amaranta).
+
+## Cómo completarla
+
+1. Pedir permiso para visitar jardín.
+2. Reunir testimonio voluntario sin identificar a terceros.
+3. Diseñar placa reversible o zona sin placa.
+
+## Guion completo
+
+### Inicio
+
+> **[Amaranta](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-verdia_amaranta):** No toda ausencia quiere convertirse en una inscripción.
+
+### Giro
+
+> **[Amaranta](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-verdia_amaranta):** Pensé que si no escribíamos su nombre, nadie lo acompañaba. Ella quería acompañarlo en silencio.
+
+### Cierre
+
+> **[Amaranta](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-verdia_amaranta):** La rosa no contará lo que su dueña no quiso contar.
+
+## Decisión y respuestas
+
+Placa consentida o jardín sin nombres
+
+### Opción 1
+
+> **[Amaranta](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-verdia_amaranta):** Placa: Se podrá retirar por petición del testigo.
+
+### Opción 2
+
+> **[Amaranta](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-verdia_amaranta):** Sin nombres: No contará como colección incompleta.
+
+## Recompensa diseñada
+
+**El rosal sin inscripción** · familia `trofeo` · insignia `I_V_verdia_amaranta`.
+
+Recuerdo del jardín con o sin inscripción, retirables por permiso; misma recompensa en silencio.
+
+Límite: Sin estadísticas, monedas o inventario comercial; lectura y exhibición no pagan.
+
+Una sola entrega, no vendible; no otorga monedas ni multiplicadores globales. Especificación: `Q_V_verdia_amaranta`.
+
+## Si se interrumpe
+
+Puede suspenderse y retomarse sin reloj real; devolver reservas no consumidas. Lo ya confirmado conserva su recibo. Una negativa de otro personaje ofrece espera o documento autorizado equivalente; nunca falsificar consentimiento.
+
+[Índice de misiones](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Misiones)

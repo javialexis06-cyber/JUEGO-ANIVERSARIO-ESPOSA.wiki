@@ -1,0 +1,40 @@
+# Iridalia
+
+**Estado: región y contenidos planificados; consultar Nuestra Granjita para los sistemas ya integrados.**
+
+## Iridalia
+
+**Población:** 6 · **Tipo:** colonia planetaria · **Alojamientos:** 3 · **Estado:** planificado.
+
+**Acceso:** Cartografiar balizas y demostrar convivencia ambiental; habitantes humanoides propuestos, sin asignar un panteón nuevo.
+
+**Distribución y ambiente:** Llegada sur, plaza de resonancia central, bosque y jardín al norte, talleres y casas laterales. Cristales violetas y aguas reflectantes; zona habitada distinta de corredores hostiles.
+
+**Servicios y espacios:** Pabellón de Convivencia, Taller de Resonancia, Jardín de Cristal, Laboratorio de Fauna, Puesto de Huellas, Casa de Semillas de Iris.
+
+**Restauración y progresión:** Balizas, jardín y puentes de resonancia.
+
+**Vida y evento:** Festival de la Resonancia. Horarios de trabajo, descanso y clima se definirán sobre el calendario jugado.
+
+**Anclaje actual del motor:** planeta_iris.
+
+| Alojamiento propuesto | Ocupantes |
+|---|---|
+| Casa 01 · Iridalia | Calista, Orin |
+| Casa 02 · Iridalia | Liora, Edda |
+| Casa 03 · Iridalia | Mauro, Yuna |
+
+
+
+## Habitantes y sus historias
+
+- [Calista](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-iris_calista) — [V_iris_calista · La propuesta que puede perder](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_iris_calista)
+- [Orin](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-iris_orin) — [V_iris_orin · La nota no es una sentencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_iris_orin)
+- [Liora](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-iris_liora) — [V_iris_liora · La variedad que casi no vimos](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_iris_liora)
+- [Edda](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-iris_edda) — [V_iris_edda · Lo que no necesita dueño](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_iris_edda)
+- [Mauro](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-iris_mauro) — [V_iris_mauro · La huella que no perseguimos](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_iris_mauro)
+- [Yuna](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-iris_yuna) — [V_iris_yuna · La lista que dejó una semilla fuera](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_iris_yuna)
+
+## Encuentro comunitario
+
+[E19 · El cristal que desafina a propósito](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E19)

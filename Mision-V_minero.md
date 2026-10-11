@@ -1,0 +1,57 @@
+# V_minero · El tramo que no conozco
+
+**Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
+
+## Cómo iniciar
+
+Completar [P01 · La semilla que no despierta](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-P01).
+
+Participan: [Darío](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-minero).
+
+## Cómo completarla
+
+1. Leer cuaderno minero recuperado legítimamente o ficha pública equivalente.
+2. Inspeccionar salida y tres señales sin generar mineral extra.
+3. Marcar incertidumbre y ruta de retirada.
+
+## Guion completo
+
+### Inicio
+
+> **[Darío](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-minero):** El hueco en el plano no es un desafío. Es información que todavía no tenemos.
+
+### Giro
+
+> **[Darío](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-minero):** Yo dibujaba una línea para no soportar el blanco. Alguien podía seguirla creyendo que la había recorrido.
+
+### Cierre
+
+> **[Darío](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-minero):** Este mapa tiene un límite. Por eso ahora sí puedo firmarlo.
+
+## Decisión y respuestas
+
+Añadir baliza o cerrar ramal para estudio
+
+### Opción 1
+
+> **[Darío](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-minero):** Baliza: Indicará regreso, no una promesa de paso.
+
+### Opción 2
+
+> **[Darío](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-minero):** Cierre: Anotaremos cuándo revisarlo; no desaparecerá del registro.
+
+## Recompensa diseñada
+
+**El tramo que no conozco** · familia `agenda` · insignia `I_V_minero`.
+
+Mapa anotable de retirada con incertidumbres y balizas; no revela mineral, pisos ni tesoros sin recorrer.
+
+Límite: Tres planes fijados; no altera tiempo ni consume recursos automáticamente.
+
+Una sola entrega, no vendible; no otorga monedas ni multiplicadores globales. Especificación: `Q_V_minero`.
+
+## Si se interrumpe
+
+Puede suspenderse y retomarse sin reloj real; devolver reservas no consumidas. Lo ya confirmado conserva su recibo. Una negativa de otro personaje ofrece espera o documento autorizado equivalente; nunca falsificar consentimiento.
+
+[Índice de misiones](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Misiones)

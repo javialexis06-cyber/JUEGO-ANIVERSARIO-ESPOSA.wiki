@@ -1,0 +1,57 @@
+# V_nox_dorian · El límite escrito con precisión
+
+**Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
+
+## Cómo iniciar
+
+Completar [P15 · Una casa que no cambia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-P15).
+
+Participan: [Dorian](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nox_dorian).
+
+## Cómo completarla
+
+1. Consultar condiciones de visita.
+2. Simular rechazo y apelación sin entrar a celdas.
+3. Publicar permiso por función y riesgo medido.
+
+## Guion completo
+
+### Inicio
+
+> **[Dorian](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nox_dorian):** No voy a abrir Nox. Sí voy a dejar de llamar seguridad a todo lo que yo prohíba.
+
+### Giro
+
+> **[Dorian](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nox_dorian):** Salma pidió un equipo médico. Mi formulario respondió sobre su lugar de nacimiento.
+
+### Cierre
+
+> **[Dorian](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nox_dorian):** La autorización tendrá razones y fecha. Mi firma no será una categoría moral.
+
+## Decisión y respuestas
+
+Revisión médica o técnica
+
+### Opción 1
+
+> **[Dorian](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nox_dorian):** Médica: No expondrá historiales privados.
+
+### Opción 2
+
+> **[Dorian](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nox_dorian):** Técnica: Evaluará tarea, equipo y retorno.
+
+## Recompensa diseñada
+
+**El límite escrito con precisión** · familia `acceso` · insignia `I_V_nox_dorian`.
+
+Consulta de permisos por función y riesgo, no llave de celdas ni juicio moral de visitantes.
+
+Límite: Conserva consentimiento, permisos, equipo y recursos requeridos.
+
+Una sola entrega, no vendible; no otorga monedas ni multiplicadores globales. Especificación: `Q_V_nox_dorian`.
+
+## Si se interrumpe
+
+Puede suspenderse y retomarse sin reloj real; devolver reservas no consumidas. Lo ya confirmado conserva su recibo. Una negativa de otro personaje ofrece espera o documento autorizado equivalente; nunca falsificar consentimiento.
+
+[Índice de misiones](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Misiones)

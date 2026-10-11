@@ -1,0 +1,57 @@
+# P03 · El oficio del regreso
+
+**Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
+
+## Cómo iniciar
+
+Completar [P02 · La carta sin campana](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-P02).
+
+Participan: [Mara](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-cuidadora), [Adela](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-veterinaria), [Azucena](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-vigilia_azucena).
+
+Zona prevista: [Pueblo del Sol](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Lugar-pueblo_sol).
+
+## Cómo completarla
+
+Preparar comida y equipo del catálogo existente; realizar entrenamiento de extracción sin consumir animal propio; verificar ancla y espacio de retorno. La prueba registra simulación, no victoria de Sangre.
+
+## Guion completo
+
+### Inicio
+
+> **[Mara](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-cuidadora):** Un grifo no es una montura que dejas esperando mientras decides ser valiente.
+>
+> **[Azucena](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-vigilia_azucena):** Si lo llamas, te irás. Aunque te falte una piedra preciosa.
+
+### Giro
+
+> **[Adela](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-veterinaria):** Nadie aprende a cuidarse a punta de hacerse daño. La prueba termina antes del combate.
+>
+> **[Ella](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-Ella):** ¿Y si alguno no quiere seguir?
+>
+> **[Azucena](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-vigilia_azucena):** Regresan. La ruta no exige que se pongan de acuerdo con miedo.
+
+### Cierre
+
+> **[Él](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-El):** Prefiero una mochila incompleta a una mesa con una silla vacía.
+>
+> **[Mara](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-cuidadora):** Guarda esa frase para cuando aparezca el botín.
+
+## Recompensa diseñada
+
+**El oficio del regreso** · familia `conocimiento` · insignia `I_P03`.
+
+Ficha comparativa reutilizable de la prueba y sus límites. Tema exclusivo: Preparar comida y equipo del catálogo existente; realizar entrenamiento de extracción sin consumir animal propio; verificar ancla y espacio de retorno. La prueba registra simulación, no victoria de Sangre.
+
+Límite: No concede materiales, datos no descubiertos ni estadísticas.
+
+Una sola entrega, no vendible; no otorga monedas ni multiplicadores globales. Especificación: `Q_P03`.
+
+## Si se interrumpe
+
+Guardar el último recibo confirmado; reintentar desde puesto seguro sin duplicar premios ni costos. Las pruebas de la Noche usan sus reglas de recuperación actuales.
+
+## Misiones que abre
+
+- [P04 · Las Afueras](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-P04)
+
+[Índice de misiones](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Misiones)
