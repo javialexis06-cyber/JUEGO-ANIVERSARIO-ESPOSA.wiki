@@ -1,6 +1,6 @@
 # V_bruma_roque · La pieza que faltaba
 
-**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+**Estado: contrato jugable en Campaña; la utilidad de premio está conectada; la producción visual y actividades regionales adicionales siguen en desarrollo.**
 
 ## Objetivos disponibles en el motor
 
@@ -60,7 +60,9 @@ Módulo plegable o fijo reparable
 
 > **[Roque](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-bruma_roque):** Fijo: Cada pieza se podrá sustituir sin demoler.
 
-## Recompensa diseñada
+## Recompensa y utilidad
+
+[Controles, costes y límites disponibles en el motor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Premios-Integracion)
 
 **La pieza que faltaba** · familia `plano` · insignia `I_V_bruma_roque`.
 

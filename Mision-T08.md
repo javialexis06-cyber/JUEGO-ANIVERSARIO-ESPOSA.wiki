@@ -1,6 +1,6 @@
 # T08 · Quien guardó una piedra sin altar
 
-**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+**Estado: contrato jugable en Campaña; la utilidad de premio está conectada; la producción visual y actividades regionales adicionales siguen en desarrollo.**
 
 ## Objetivos disponibles en el motor
 
@@ -72,7 +72,9 @@ Leer relato autorizado o respetar privacidad y documentar únicamente la prácti
 >
 > **[Fuatia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-figura_fuatia):** La piedra sigue siendo suya sin que la historia se vuelva tu hallazgo.
 
-## Recompensa diseñada
+## Recompensa y utilidad
+
+[Controles, costes y límites disponibles en el motor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Premios-Integracion)
 
 **Quien guardó una piedra sin altar** · familia `trofeo` · insignia `I_T08`.
 

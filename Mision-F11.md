@@ -1,6 +1,6 @@
 # F11 · Cuatro cuentas y ninguna deuda oculta
 
-**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+**Estado: contrato jugable en Campaña; la utilidad de premio está conectada; la producción visual y actividades regionales adicionales siguen en desarrollo.**
 
 ## Objetivos disponibles en el motor
 
@@ -70,7 +70,9 @@ Mostrar lectura por territorio o por tipo de retorno; ambas vistas conservan los
 
 Se confirma matriz apta para F12. Las vistas son accesibilidad de consulta, no elecciones de afinidad. Ningún sello aumenta daño, minería, producción o amistad.
 
-## Recompensa diseñada
+## Recompensa y utilidad
+
+[Controles, costes y límites disponibles en el motor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Premios-Integracion)
 
 **Cuatro cuentas y ninguna deuda oculta** · familia `agenda` · insignia `I_F11`.
 

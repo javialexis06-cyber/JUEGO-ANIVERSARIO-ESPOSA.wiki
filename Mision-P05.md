@@ -1,6 +1,6 @@
 # P05 · Una grieta en el acta
 
-**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+**Estado: contrato jugable en Campaña; la utilidad de premio está conectada; la producción visual y actividades regionales adicionales siguen en desarrollo.**
 
 ## Objetivos disponibles en el motor
 
@@ -70,7 +70,9 @@ Publicar de inmediato o primero leer el acta en asamblea.
 
 Ambas rutas publican el mismo contenido. Inmediato: Damián organiza preguntas individuales. Asamblea: Alma facilita una reunión. No se pierde amistad ni evidencia.
 
-## Recompensa diseñada
+## Recompensa y utilidad
+
+[Controles, costes y límites disponibles en el motor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Premios-Integracion)
 
 **Una grieta en el acta** · familia `conocimiento` · insignia `I_P05`.
 

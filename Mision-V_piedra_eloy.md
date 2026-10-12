@@ -1,6 +1,6 @@
 # V_piedra_eloy · Un permiso con razones
 
-**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+**Estado: contrato jugable en Campaña; la utilidad de premio está conectada; la producción visual y actividades regionales adicionales siguen en desarrollo.**
 
 ## Objetivos disponibles en el motor
 
@@ -56,7 +56,9 @@ Inspección por pares o segundo responsable
 
 > **[Eloy](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-piedra_eloy):** Responsable: Tendrá autoridad para corregirme, no solo avisarme.
 
-## Recompensa diseñada
+## Recompensa y utilidad
+
+[Controles, costes y límites disponibles en el motor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Premios-Integracion)
 
 **Un permiso con razones** · familia `acceso` · insignia `I_V_piedra_eloy`.
 

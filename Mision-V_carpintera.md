@@ -1,6 +1,6 @@
 # V_carpintera · La puerta de quien vive ahí
 
-**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+**Estado: contrato jugable en Campaña; la utilidad de premio está conectada; la producción visual y actividades regionales adicionales siguen en desarrollo.**
 
 ## Objetivos disponibles en el motor
 
@@ -60,7 +60,9 @@ Rampa lateral o entrada baja
 
 > **[Olivia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-carpintera):** Baja: Cuidaremos el drenaje para no cambiar un obstáculo por otro.
 
-## Recompensa diseñada
+## Recompensa y utilidad
+
+[Controles, costes y límites disponibles en el motor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Premios-Integracion)
 
 **La puerta de quien vive ahí** · familia `plano` · insignia `I_V_carpintera`.
 

@@ -1,6 +1,6 @@
 # V_nox_dorian · El límite escrito con precisión
 
-**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+**Estado: contrato jugable en Campaña; la utilidad de premio está conectada; la producción visual y actividades regionales adicionales siguen en desarrollo.**
 
 ## Objetivos disponibles en el motor
 
@@ -56,7 +56,9 @@ Revisión médica o técnica
 
 > **[Dorian](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nox_dorian):** Técnica: Evaluará tarea, equipo y retorno.
 
-## Recompensa diseñada
+## Recompensa y utilidad
+
+[Controles, costes y límites disponibles en el motor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Premios-Integracion)
 
 **El límite escrito con precisión** · familia `acceso` · insignia `I_V_nox_dorian`.
 

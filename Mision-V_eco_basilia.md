@@ -1,6 +1,6 @@
 # V_eco_basilia · La ofrenda que puede ser nada
 
-**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+**Estado: contrato jugable en Campaña; la utilidad de premio está conectada; la producción visual y actividades regionales adicionales siguen en desarrollo.**
 
 ## Objetivos disponibles en el motor
 
@@ -59,7 +59,9 @@ Vela compartida o gesto sin objeto
 
 > **[Basilia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-eco_basilia):** Gesto: Tendrá el mismo cierre narrativo.
 
-## Recompensa diseñada
+## Recompensa y utilidad
+
+[Controles, costes y límites disponibles en el motor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Premios-Integracion)
 
 **La ofrenda que puede ser nada** · familia `trofeo` · insignia `I_V_eco_basilia`.
 

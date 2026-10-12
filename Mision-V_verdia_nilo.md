@@ -1,6 +1,6 @@
 # V_verdia_nilo · El guía que no decide
 
-**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+**Estado: contrato jugable en Campaña; la utilidad de premio está conectada; la producción visual y actividades regionales adicionales siguen en desarrollo.**
 
 ## Objetivos disponibles en el motor
 
@@ -56,7 +56,9 @@ Recorrido breve o descanso junto al umbral
 
 > **[Nilo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-verdia_nilo):** Descanso: No interpretaré silencio como permiso.
 
-## Recompensa diseñada
+## Recompensa y utilidad
+
+[Controles, costes y límites disponibles en el motor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Premios-Integracion)
 
 **El guía que no decide** · familia `acceso` · insignia `I_V_verdia_nilo`.
 

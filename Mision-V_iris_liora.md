@@ -1,6 +1,6 @@
 # V_iris_liora · La variedad que casi no vimos
 
-**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+**Estado: contrato jugable en Campaña; la utilidad de premio está conectada; la producción visual y actividades regionales adicionales siguen en desarrollo.**
 
 ## Objetivos disponibles en el motor
 
@@ -56,7 +56,9 @@ Banco local o intercambio pequeño
 
 > **[Liora](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-iris_liora):** Intercambio: Será reversible y sin liberar especies fuera del recinto.
 
-## Recompensa diseñada
+## Recompensa y utilidad
+
+[Controles, costes y límites disponibles en el motor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Premios-Integracion)
 
 **La variedad que casi no vimos** · familia `conocimiento` · insignia `I_V_iris_liora`.
 

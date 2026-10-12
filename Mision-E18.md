@@ -1,6 +1,6 @@
 # E18 · La sombra de una conversación
 
-**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+**Estado: contrato jugable en Campaña; la utilidad de premio está conectada; la producción visual y actividades regionales adicionales siguen en desarrollo.**
 
 ## Objetivos disponibles en el motor
 
@@ -73,7 +73,9 @@ Mesa de dibujos o sobremesa libre
 
 > **[Zora](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-ambar_zora):** No habrá acta de lo que cada persona decidió callar.
 
-## Recompensa diseñada
+## Recompensa y utilidad
+
+[Controles, costes y límites disponibles en el motor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Premios-Integracion)
 
 **La sombra de una conversación** · familia `agenda` · insignia `I_E18`.
 

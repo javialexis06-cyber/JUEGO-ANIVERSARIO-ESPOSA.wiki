@@ -1,6 +1,6 @@
 # V_brasa_nadia · El calor que también cuesta agua
 
-**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+**Estado: contrato jugable en Campaña; la utilidad de premio está conectada; la producción visual y actividades regionales adicionales siguen en desarrollo.**
 
 ## Objetivos disponibles en el motor
 
@@ -56,7 +56,9 @@ Recircular o reducir parcela
 
 > **[Nadia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-brasa_nadia):** Reducir: El área menor conserva los mismos tiempos de crecimiento.
 
-## Recompensa diseñada
+## Recompensa y utilidad
+
+[Controles, costes y límites disponibles en el motor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Premios-Integracion)
 
 **El calor que también cuesta agua** · familia `conocimiento` · insignia `I_V_brasa_nadia`.
 

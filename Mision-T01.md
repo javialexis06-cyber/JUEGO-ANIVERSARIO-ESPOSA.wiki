@@ -1,6 +1,6 @@
 # T01 · Un árbol también sostiene una casa
 
-**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+**Estado: contrato jugable en Campaña; la utilidad de premio está conectada; la producción visual y actividades regionales adicionales siguen en desarrollo.**
 
 ## Objetivos disponibles en el motor
 
@@ -70,7 +70,9 @@ Reutilizar pieza almacenada o retirar madera autorizada con reposición equivale
 >
 > **[Fuatia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-figura_fuatia):** Mi permiso no volverá ilimitado el siguiente corte.
 
-## Recompensa diseñada
+## Recompensa y utilidad
+
+[Controles, costes y límites disponibles en el motor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Premios-Integracion)
 
 **Un árbol también sostiene una casa** · familia `plano` · insignia `I_T01`.
 

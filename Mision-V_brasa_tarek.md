@@ -1,6 +1,6 @@
 # V_brasa_tarek · Un refugio antes del producto
 
-**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+**Estado: contrato jugable en Campaña; la utilidad de premio está conectada; la producción visual y actividades regionales adicionales siguen en desarrollo.**
 
 ## Objetivos disponibles en el motor
 
@@ -53,7 +53,9 @@ Sombra pasiva o intercambio térmico
 
 > **[Tarek](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-brasa_tarek):** Intercambio: Tendrá entrada finita y parada visible.
 
-## Recompensa diseñada
+## Recompensa y utilidad
+
+[Controles, costes y límites disponibles en el motor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Premios-Integracion)
 
 **Un refugio antes del producto** · familia `plano` · insignia `I_V_brasa_tarek`.
 

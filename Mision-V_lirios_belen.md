@@ -1,6 +1,6 @@
 # V_lirios_belen · La red que deja pasar
 
-**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+**Estado: contrato jugable en Campaña; la utilidad de premio está conectada; la producción visual y actividades regionales adicionales siguen en desarrollo.**
 
 ## Objetivos disponibles en el motor
 
@@ -63,7 +63,9 @@ Malla selectiva o trampa revisable
 
 > **[Belén](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-lirios_belen):** Trampa: Exige revisión; no dejaré venderla como automática.
 
-## Recompensa diseñada
+## Recompensa y utilidad
+
+[Controles, costes y límites disponibles en el motor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Premios-Integracion)
 
 **La red que deja pasar** · familia `plano` · insignia `I_V_lirios_belen`.
 

@@ -1,6 +1,6 @@
 # V_vigilia_ulises · La frontera del papel
 
-**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+**Estado: contrato jugable en Campaña; la utilidad de premio está conectada; la producción visual y actividades regionales adicionales siguen en desarrollo.**
 
 ## Objetivos disponibles en el motor
 
@@ -56,7 +56,9 @@ Referencias de terreno o balizas de equipo
 
 > **[Ulises](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-vigilia_ulises):** Balizas: Cada una exigirá mantenimiento y registro.
 
-## Recompensa diseñada
+## Recompensa y utilidad
+
+[Controles, costes y límites disponibles en el motor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Premios-Integracion)
 
 **La frontera del papel** · familia `agenda` · insignia `I_V_vigilia_ulises`.
 

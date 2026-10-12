@@ -1,6 +1,6 @@
 # S02 · La sopa del otro lado
 
-**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+**Estado: contrato jugable en Campaña; la utilidad de premio está conectada; la producción visual y actividades regionales adicionales siguen en desarrollo.**
 
 ## Objetivos disponibles en el motor
 
@@ -66,7 +66,9 @@ Entregar carta o ofrecer solo receta y guardar carta
 
 > **[Berenice](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-verdia_berenice):** Aquí seguirá hasta que Rosa decida; el premio no depende de abrirla.
 
-## Recompensa diseñada
+## Recompensa y utilidad
+
+[Controles, costes y límites disponibles en el motor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Premios-Integracion)
 
 **La sopa del otro lado** · familia `plano` · insignia `I_S02`.
 

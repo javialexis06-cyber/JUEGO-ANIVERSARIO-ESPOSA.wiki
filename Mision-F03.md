@@ -1,6 +1,6 @@
 # F03 · El hambre detrás del altar
 
-**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+**Estado: contrato jugable en Campaña; la utilidad de premio está conectada; la producción visual y actividades regionales adicionales siguen en desarrollo.**
 
 ## Objetivos disponibles en el motor
 
@@ -74,7 +74,9 @@ Organizar cocina distribuida o alojamiento con turnos de comida; el presupuesto 
 
 Ambas alternativas mantienen atención y evidencias para P11. Cambian escenas posteriores de Rosa y Noemí. Ninguna obliga a todos los beneficiarios a declarar contra la secta.
 
-## Recompensa diseñada
+## Recompensa y utilidad
+
+[Controles, costes y límites disponibles en el motor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Premios-Integracion)
 
 **El hambre detrás del altar** · familia `agenda` · insignia `I_F03`.
 

@@ -1,6 +1,6 @@
 # V_agricultor · La acequia de todos
 
-**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+**Estado: contrato jugable en Campaña; la utilidad de premio está conectada; la producción visual y actividades regionales adicionales siguen en desarrollo.**
 
 ## Objetivos disponibles en el motor
 
@@ -60,7 +60,9 @@ Aporte material o jornadas de trabajo
 
 > **[Tomás](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-agricultor):** Jornadas: Anotaremos horas reales de trabajo, no promesas.
 
-## Recompensa diseñada
+## Recompensa y utilidad
+
+[Controles, costes y límites disponibles en el motor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Premios-Integracion)
 
 **La acequia de todos** · familia `agenda` · insignia `I_V_agricultor`.
 

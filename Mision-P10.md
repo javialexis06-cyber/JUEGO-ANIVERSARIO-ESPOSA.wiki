@@ -1,6 +1,6 @@
 # P10 · La mañana de los nombres
 
-**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+**Estado: contrato jugable en Campaña; la utilidad de premio está conectada; la producción visual y actividades regionales adicionales siguen en desarrollo.**
 
 ## Objetivos disponibles en el motor
 
@@ -71,7 +71,9 @@ Priorizar residencia local o retorno voluntario.
 
 Las plazas y el costo total son equivalentes; ninguna ruta fuerza a regresar a una ciudad destruida. Se habilitan dos cartas ambientales distintas.
 
-## Recompensa diseñada
+## Recompensa y utilidad
+
+[Controles, costes y límites disponibles en el motor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Premios-Integracion)
 
 **La mañana de los nombres** · familia `conocimiento` · insignia `I_P10`.
 

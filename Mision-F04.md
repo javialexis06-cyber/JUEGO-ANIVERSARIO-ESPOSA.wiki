@@ -1,6 +1,6 @@
 # F04 · Los que no celebraron el nacimiento
 
-**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+**Estado: contrato jugable en Campaña; la utilidad de premio está conectada; la producción visual y actividades regionales adicionales siguen en desarrollo.**
 
 ## Objetivos disponibles en el motor
 
@@ -70,7 +70,9 @@ Exponer las fuentes juntas o organizar lectura voluntaria por separado.
 
 Las fuentes completas quedan disponibles en ambas rutas y P13 se abre. No hay bonus por hacer pública una identidad protegida; se conservan autorizaciones de copia.
 
-## Recompensa diseñada
+## Recompensa y utilidad
+
+[Controles, costes y límites disponibles en el motor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Premios-Integracion)
 
 **Los que no celebraron el nacimiento** · familia `acceso` · insignia `I_F04`.
 

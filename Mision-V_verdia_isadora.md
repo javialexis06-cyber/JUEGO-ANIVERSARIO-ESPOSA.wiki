@@ -1,6 +1,6 @@
 # V_verdia_isadora · Dos frutos, dos recuerdos
 
-**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+**Estado: contrato jugable en Campaña; la utilidad de premio está conectada; la producción visual y actividades regionales adicionales siguen en desarrollo.**
 
 ## Objetivos disponibles en el motor
 
@@ -59,7 +59,9 @@ Archivo paralelo o encuentro consentido
 
 > **[Isadora](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-verdia_isadora):** Encuentro: Podrán detener la lectura cuando quieran.
 
-## Recompensa diseñada
+## Recompensa y utilidad
+
+[Controles, costes y límites disponibles en el motor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Premios-Integracion)
 
 **Dos frutos, dos recuerdos** · familia `conocimiento` · insignia `I_V_verdia_isadora`.
 

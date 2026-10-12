@@ -1,6 +1,6 @@
 # V_lirios_teo · El puerto también es un viaje
 
-**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+**Estado: contrato jugable en Campaña; la utilidad de premio está conectada; la producción visual y actividades regionales adicionales siguen en desarrollo.**
 
 ## Objetivos disponibles en el motor
 
@@ -59,7 +59,9 @@ Carta privada o conversación acompañada
 
 > **[Teo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-lirios_teo):** Acompañada: Rosa ayudará a que terminemos las frases.
 
-## Recompensa diseñada
+## Recompensa y utilidad
+
+[Controles, costes y límites disponibles en el motor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Premios-Integracion)
 
 **El puerto también es un viaje** · familia `agenda` · insignia `I_V_lirios_teo`.
 

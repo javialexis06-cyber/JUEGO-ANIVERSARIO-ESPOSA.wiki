@@ -1,6 +1,6 @@
 # E03 · El club de los sombreros feos
 
-**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+**Estado: contrato jugable en Campaña; la utilidad de premio está conectada; la producción visual y actividades regionales adicionales siguen en desarrollo.**
 
 ## Objetivos disponibles en el motor
 
@@ -69,7 +69,9 @@ Muestra pública o paseo corto
 
 > **[Roque](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-bruma_roque):** El paseo irá por sendero; las ramas no participarán del concurso.
 
-## Recompensa diseñada
+## Recompensa y utilidad
+
+[Controles, costes y límites disponibles en el motor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Premios-Integracion)
 
 **El club de los sombreros feos** · familia `plano` · insignia `I_E03`.
 

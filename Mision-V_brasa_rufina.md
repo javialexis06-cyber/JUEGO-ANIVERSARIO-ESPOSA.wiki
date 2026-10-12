@@ -1,6 +1,6 @@
 # V_brasa_rufina · El turno de quien abre
 
-**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+**Estado: contrato jugable en Campaña; la utilidad de premio está conectada; la producción visual y actividades regionales adicionales siguen en desarrollo.**
 
 ## Objetivos disponibles en el motor
 
@@ -53,7 +53,9 @@ Turno fijo o calendario cooperativo
 
 > **[Rufina](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-brasa_rufina):** Cooperativo: Reservaremos días sin aperturas obligatorias.
 
-## Recompensa diseñada
+## Recompensa y utilidad
+
+[Controles, costes y límites disponibles en el motor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Premios-Integracion)
 
 **El turno de quien abre** · familia `agenda` · insignia `I_V_brasa_rufina`.
 

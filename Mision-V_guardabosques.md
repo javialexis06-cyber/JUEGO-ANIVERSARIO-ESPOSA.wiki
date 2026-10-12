@@ -1,6 +1,6 @@
 # V_guardabosques · La rama que sí se puede cortar
 
-**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+**Estado: contrato jugable en Campaña; la utilidad de premio está conectada; la producción visual y actividades regionales adicionales siguen en desarrollo.**
 
 ## Objetivos disponibles en el motor
 
@@ -53,7 +53,9 @@ Madera caída o poda supervisada
 
 > **[Gael](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-guardabosques):** Poda: La recuperación quedará registrada antes de otra extracción.
 
-## Recompensa diseñada
+## Recompensa y utilidad
+
+[Controles, costes y límites disponibles en el motor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Premios-Integracion)
 
 **La rama que sí se puede cortar** · familia `agenda` · insignia `I_V_guardabosques`.
 

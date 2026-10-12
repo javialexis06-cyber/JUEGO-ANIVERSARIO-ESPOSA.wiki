@@ -1,6 +1,6 @@
 # V_brasa_ramiro · El cliente que debía rechazar
 
-**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+**Estado: contrato jugable en Campaña; la utilidad de premio está conectada; la producción visual y actividades regionales adicionales siguen en desarrollo.**
 
 ## Objetivos disponibles en el motor
 
@@ -59,7 +59,9 @@ Retirada supervisada o sellado temporal
 
 > **[Ramiro](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-brasa_ramiro):** Sellado: No quedarán accesibles mientras preparamos transporte.
 
-## Recompensa diseñada
+## Recompensa y utilidad
+
+[Controles, costes y límites disponibles en el motor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Premios-Integracion)
 
 **El cliente que debía rechazar** · familia `plano` · insignia `I_V_brasa_ramiro`.
 

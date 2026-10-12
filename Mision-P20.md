@@ -1,6 +1,6 @@
 # P20 · Una voz no representa a todos
 
-**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+**Estado: contrato jugable en Campaña; la utilidad de premio está conectada; la producción visual y actividades regionales adicionales siguen en desarrollo.**
 
 ## Objetivos disponibles en el motor
 
@@ -53,7 +53,9 @@ Presentar evidencia a asamblea y contrastar resonancia con un hábitat; elegir p
 >
 > **[Calista](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-iris_calista):** Por primera vez me traen una propuesta que acepta perder una votación.
 
-## Recompensa diseñada
+## Recompensa y utilidad
+
+[Controles, costes y límites disponibles en el motor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Premios-Integracion)
 
 **Una voz no representa a todos** · familia `acceso` · insignia `I_P20`.
 

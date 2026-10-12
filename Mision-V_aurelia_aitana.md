@@ -1,6 +1,6 @@
 # V_aurelia_aitana · El sol que no sirve para todo
 
-**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+**Estado: contrato jugable en Campaña; la utilidad de premio está conectada; la producción visual y actividades regionales adicionales siguen en desarrollo.**
 
 ## Objetivos disponibles en el motor
 
@@ -56,7 +56,9 @@ Sombra ajustable o lote pequeño
 
 > **[Aitana](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-aurelia_aitana):** Pequeño: No ampliará producción sin otra medición.
 
-## Recompensa diseñada
+## Recompensa y utilidad
+
+[Controles, costes y límites disponibles en el motor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Premios-Integracion)
 
 **El sol que no sirve para todo** · familia `conocimiento` · insignia `I_V_aurelia_aitana`.
 

@@ -1,6 +1,6 @@
 # V_lirios_dalia · El río que no firma fronteras
 
-**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+**Estado: contrato jugable en Campaña; la utilidad de premio está conectada; la producción visual y actividades regionales adicionales siguen en desarrollo.**
 
 ## Objetivos disponibles en el motor
 
@@ -57,7 +57,9 @@ Restauración lenta o barrera temporal
 
 > **[Dalia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-lirios_dalia):** Temporal: Tendrá fecha de retiro y materiales recuperables.
 
-## Recompensa diseñada
+## Recompensa y utilidad
+
+[Controles, costes y límites disponibles en el motor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Premios-Integracion)
 
 **El río que no firma fronteras** · familia `plano` · insignia `I_V_lirios_dalia`.
 

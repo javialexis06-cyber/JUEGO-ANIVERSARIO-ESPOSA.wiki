@@ -1,6 +1,6 @@
 # V_esmeralda_indira · El silencio del sensor lleno
 
-**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+**Estado: contrato jugable en Campaña; la utilidad de premio está conectada; la producción visual y actividades regionales adicionales siguen en desarrollo.**
 
 ## Objetivos disponibles en el motor
 
@@ -59,7 +59,9 @@ Rango amplio o sensor doble
 
 > **[Indira](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-esmeralda_indira):** Doble: Consumirá mantenimiento y no duplicará energía medida.
 
-## Recompensa diseñada
+## Recompensa y utilidad
+
+[Controles, costes y límites disponibles en el motor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Premios-Integracion)
 
 **El silencio del sensor lleno** · familia `tecnica` · insignia `I_V_esmeralda_indira`.
 

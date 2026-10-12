@@ -1,6 +1,6 @@
 # V_nox_mirta · La pieza que nunca salió
 
-**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+**Estado: contrato jugable en Campaña; la utilidad de premio está conectada; la producción visual y actividades regionales adicionales siguen en desarrollo.**
 
 ## Objetivos disponibles en el motor
 
@@ -60,7 +60,9 @@ Auditoría abierta de proceso o revisión independiente
 
 > **[Mirta](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nox_mirta):** Independiente: El revisor podrá contradecir mi firma.
 
-## Recompensa diseñada
+## Recompensa y utilidad
+
+[Controles, costes y límites disponibles en el motor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Premios-Integracion)
 
 **La pieza que nunca salió** · familia `conocimiento` · insignia `I_V_nox_mirta`.
 

@@ -1,6 +1,6 @@
 # V_mercader · Lo que debe una semilla
 
-**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+**Estado: contrato jugable en Campaña; la utilidad de premio está conectada; la producción visual y actividades regionales adicionales siguen en desarrollo.**
 
 ## Objetivos disponibles en el motor
 
@@ -56,7 +56,9 @@ Corregir públicamente o contactar primero a deudores
 
 > **[Inés](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-mercader):** Contactar: Nadie tendrá que contar su pobreza en una plaza para recuperar lo suyo.
 
-## Recompensa diseñada
+## Recompensa y utilidad
+
+[Controles, costes y límites disponibles en el motor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Premios-Integracion)
 
 **Lo que debe una semilla** · familia `acceso` · insignia `I_V_mercader`.
 

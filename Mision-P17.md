@@ -1,6 +1,6 @@
 # P17 · Una órbita con reservas
 
-**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+**Estado: contrato jugable en Campaña; la utilidad de premio está conectada; la producción visual y actividades regionales adicionales siguen en desarrollo.**
 
 ## Objetivos disponibles en el motor
 
@@ -50,7 +50,9 @@ Preparar combustible, aire y carga desde cantidades disponibles; tutorial sin vi
 >
 > **[Helena](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-orbita_helena):** Ese es el único que voy a firmar.
 
-## Recompensa diseñada
+## Recompensa y utilidad
+
+[Controles, costes y límites disponibles en el motor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Premios-Integracion)
 
 **Una órbita con reservas** · familia `acceso` · insignia `I_P17`.
 

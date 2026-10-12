@@ -1,6 +1,6 @@
 # V_senda_ofelia · La casa que dejé esperando
 
-**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+**Estado: contrato jugable en Campaña; la utilidad de premio está conectada; la producción visual y actividades regionales adicionales siguen en desarrollo.**
 
 ## Objetivos disponibles en el motor
 
@@ -56,7 +56,9 @@ Reconocer ahora o descansar antes
 
 > **[Ofelia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-senda_ofelia):** Descanso: La misión no vencerá ni retrocederá mi reparación.
 
-## Recompensa diseñada
+## Recompensa y utilidad
+
+[Controles, costes y límites disponibles en el motor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Premios-Integracion)
 
 **La casa que dejé esperando** · familia `conocimiento` · insignia `I_V_senda_ofelia`.
 

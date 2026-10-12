@@ -1,6 +1,6 @@
 # V_hilos_elian · El día después del día perfecto
 
-**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+**Estado: contrato jugable en Campaña; la utilidad de premio está conectada; la producción visual y actividades regionales adicionales siguen en desarrollo.**
 
 ## Objetivos disponibles en el motor
 
@@ -57,7 +57,9 @@ Salida con compañía o salida en silencio
 
 > **[Elián](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-hilos_elian):** Silencio: Tendré ancla y ayuda visible, no abandono.
 
-## Recompensa diseñada
+## Recompensa y utilidad
+
+[Controles, costes y límites disponibles en el motor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Premios-Integracion)
 
 **El día después del día perfecto** · familia `acceso` · insignia `I_V_hilos_elian`.
 

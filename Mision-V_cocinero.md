@@ -1,6 +1,6 @@
 # V_cocinero · Lo que alcanza una olla
 
-**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+**Estado: contrato jugable en Campaña; la utilidad de premio está conectada; la producción visual y actividades regionales adicionales siguen en desarrollo.**
 
 ## Objetivos disponibles en el motor
 
@@ -60,7 +60,9 @@ Menú compartido o porciones reservables
 
 > **[Simón](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-cocinero):** Reservas: Mostraremos cupos antes de cobrar.
 
-## Recompensa diseñada
+## Recompensa y utilidad
+
+[Controles, costes y límites disponibles en el motor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Premios-Integracion)
 
 **Lo que alcanza una olla** · familia `plano` · insignia `I_V_cocinero`.
 

@@ -1,6 +1,6 @@
 # P09 · La copa del Conde
 
-**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+**Estado: contrato jugable en Campaña; la utilidad de premio está conectada; la producción visual y actividades regionales adicionales siguen en desarrollo.**
 
 ## Objetivos disponibles en el motor
 
@@ -44,7 +44,9 @@ Completar Corte según la Noche. Escena del Lazo y destino de Sangrevil usa el d
 >
 > **[Ella](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-Ella):** Volvamos. El peligro no terminó, pero hoy alguien puede descansar.
 
-## Recompensa diseñada
+## Recompensa y utilidad
+
+[Controles, costes y límites disponibles en el motor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Premios-Integracion)
 
 **La copa del Conde** · familia `trofeo` · insignia `I_P09`.
 

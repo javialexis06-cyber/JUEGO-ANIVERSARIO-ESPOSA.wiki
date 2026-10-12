@@ -1,6 +1,6 @@
 # V_ambar_alina · La planta que igual tiene sed
 
-**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+**Estado: contrato jugable en Campaña; la utilidad de premio está conectada; la producción visual y actividades regionales adicionales siguen en desarrollo.**
 
 ## Objetivos disponibles en el motor
 
@@ -56,7 +56,9 @@ Cultivo de alimento o ensayo de semillas
 
 > **[Alina](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-ambar_alina):** Semillas: No multiplicará lotes sin proceso normal de cosecha.
 
-## Recompensa diseñada
+## Recompensa y utilidad
+
+[Controles, costes y límites disponibles en el motor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Premios-Integracion)
 
 **La planta que igual tiene sed** · familia `conocimiento` · insignia `I_V_ambar_alina`.
 

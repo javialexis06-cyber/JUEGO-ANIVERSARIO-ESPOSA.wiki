@@ -1,6 +1,6 @@
 # E07 · La postal que no da noticias
 
-**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+**Estado: contrato jugable en Campaña; la utilidad de premio está conectada; la producción visual y actividades regionales adicionales siguen en desarrollo.**
 
 ## Objetivos disponibles en el motor
 
@@ -69,7 +69,9 @@ Correo a destinatario consentido o panel de cocina
 
 > **[Noemí](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-vigilia_noemi):** El panel también tendrá días corrientes, sin obligación de alegría.
 
-## Recompensa diseñada
+## Recompensa y utilidad
+
+[Controles, costes y límites disponibles en el motor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Premios-Integracion)
 
 **La postal que no da noticias** · familia `trofeo` · insignia `I_E07`.
 

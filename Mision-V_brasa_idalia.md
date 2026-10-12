@@ -1,6 +1,6 @@
 # V_brasa_idalia · El fuego que no se gastó
 
-**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+**Estado: contrato jugable en Campaña; la utilidad de premio está conectada; la producción visual y actividades regionales adicionales siguen en desarrollo.**
 
 ## Objetivos disponibles en el motor
 
@@ -57,7 +57,9 @@ Observación o archivo acompañado
 
 > **[Idalia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-brasa_idalia):** Archivo: La copia basta para la prueba principal.
 
-## Recompensa diseñada
+## Recompensa y utilidad
+
+[Controles, costes y límites disponibles en el motor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Premios-Integracion)
 
 **El fuego que no se gastó** · familia `conocimiento` · insignia `I_V_brasa_idalia`.
 

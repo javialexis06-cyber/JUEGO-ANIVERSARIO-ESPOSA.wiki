@@ -1,6 +1,6 @@
 # V_eco_violeta · La cicatriz fértil
 
-**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+**Estado: contrato jugable en Campaña; la utilidad de premio está conectada; la producción visual y actividades regionales adicionales siguen en desarrollo.**
 
 ## Objetivos disponibles en el motor
 
@@ -56,7 +56,9 @@ Señal discreta o jardín de memoria
 
 > **[Violeta](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-eco_violeta):** Jardín: Requerirá permiso de quienes vivieron la pérdida.
 
-## Recompensa diseñada
+## Recompensa y utilidad
+
+[Controles, costes y límites disponibles en el motor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Premios-Integracion)
 
 **La cicatriz fértil** · familia `conocimiento` · insignia `I_V_eco_violeta`.
 

@@ -1,6 +1,6 @@
 # V_canalizadora_lara · El nombre que no se pronuncia por otro
 
-**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+**Estado: contrato jugable en Campaña; la utilidad de premio está conectada; la producción visual y actividades regionales adicionales siguen en desarrollo.**
 
 ## Objetivos disponibles en el motor
 
@@ -59,7 +59,9 @@ Lectura consentida o ceremonia sin nombres
 
 > **[Serena](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-canalizadora_lara):** Silencio: El espacio no necesita llenarse para acompañar.
 
-## Recompensa diseñada
+## Recompensa y utilidad
+
+[Controles, costes y límites disponibles en el motor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Premios-Integracion)
 
 **El nombre que no se pronuncia por otro** · familia `acceso` · insignia `I_V_canalizadora_lara`.
 

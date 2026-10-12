@@ -1,6 +1,6 @@
 # T04 · Una marca no es una orden
 
-**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+**Estado: contrato jugable en Campaña; la utilidad de premio está conectada; la producción visual y actividades regionales adicionales siguen en desarrollo.**
 
 ## Objetivos disponibles en el motor
 
@@ -70,7 +70,9 @@ Priorizar símbolos de presión o texto de estado, manteniendo ambas lecturas di
 >
 > **[Fuatia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-figura_fuatia):** El silencio del aviso no significa que el riesgo se haya ido.
 
-## Recompensa diseñada
+## Recompensa y utilidad
+
+[Controles, costes y límites disponibles en el motor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Premios-Integracion)
 
 **Una marca no es una orden** · familia `conocimiento` · insignia `I_T04`.
 

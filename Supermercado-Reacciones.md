@@ -137,4 +137,4 @@ estilo plastilina de la casa, origen en el punto donde se agarra (o, en la coron
 | chocar los cinco, abrazo, sonrojarse | Empate y cariño |
 
 
-Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/0ed6b09fad3ba7b3ca476cb700fb8ec83face585/docs/sistemas/reacciones.md). Esta página no certifica la versión de la APK instalada.
+Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/bb43f0833eddc749f1ab69193083d80a9337d1c6/docs/sistemas/reacciones.md). Esta página no certifica la versión de la APK instalada.

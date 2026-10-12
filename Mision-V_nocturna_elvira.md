@@ -1,6 +1,6 @@
 # V_nocturna_elvira · La belleza que necesita sombra
 
-**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+**Estado: contrato jugable en Campaña; la utilidad de premio está conectada; la producción visual y actividades regionales adicionales siguen en desarrollo.**
 
 ## Objetivos disponibles en el motor
 
@@ -59,7 +59,9 @@ Exhibición breve o ficha ilustrada
 
 > **[Elvira](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nocturna_elvira):** Ficha: No fingirá haber cultivado una pieza por imprimirla.
 
-## Recompensa diseñada
+## Recompensa y utilidad
+
+[Controles, costes y límites disponibles en el motor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Premios-Integracion)
 
 **La belleza que necesita sombra** · familia `plano` · insignia `I_V_nocturna_elvira`.
 

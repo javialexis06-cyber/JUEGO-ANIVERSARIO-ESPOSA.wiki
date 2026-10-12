@@ -1,6 +1,6 @@
 # S01 · Dos iniciales no son un anuncio
 
-**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+**Estado: contrato jugable en Campaña; la utilidad de premio está conectada; la producción visual y actividades regionales adicionales siguen en desarrollo.**
 
 ## Objetivos disponibles en el motor
 
@@ -66,7 +66,9 @@ Escuchar relato autorizado o respetar privacidad sin conversación
 
 > **[Renata](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-artesana):** Gracias por aceptar el límite a la primera.
 
-## Recompensa diseñada
+## Recompensa y utilidad
+
+[Controles, costes y límites disponibles en el motor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Premios-Integracion)
 
 **Dos iniciales no son un anuncio** · familia `agenda` · insignia `I_S01`.
 

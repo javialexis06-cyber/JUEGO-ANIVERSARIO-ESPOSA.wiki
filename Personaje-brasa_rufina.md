@@ -1,6 +1,6 @@
 # Rufina
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; los efectos especializados del premio y las consecuencias ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
 
 ID estable: `brasa_rufina`. Naturaleza: `persona_viva`.
 

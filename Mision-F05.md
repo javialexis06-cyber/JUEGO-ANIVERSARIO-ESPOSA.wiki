@@ -1,6 +1,6 @@
 # F05 · Cuánto dura una sentencia
 
-**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+**Estado: contrato jugable en Campaña; la utilidad de premio está conectada; la producción visual y actividades regionales adicionales siguen en desarrollo.**
 
 ## Objetivos disponibles en el motor
 
@@ -70,7 +70,9 @@ Mantener cierre con depósito alternativo o reapertura limitada tras verificaci�
 
 Ambas rutas responden al daño y permiten P17. Fuatia conserva reserva crítica; los vecinos discrepan. El depósito original no pasa al inventario ni se concede un multiplicador de producción.
 
-## Recompensa diseñada
+## Recompensa y utilidad
+
+[Controles, costes y límites disponibles en el motor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Premios-Integracion)
 
 **Cuánto dura una sentencia** · familia `conocimiento` · insignia `I_F05`.
 

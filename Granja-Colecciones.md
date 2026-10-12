@@ -83,4 +83,4 @@ Ambas compilaciones pasan; amigos revisa 503 archivos contra 45 palabras y 132 f
 usa viewport horizontal 844 × 390 sin errores JavaScript, recursos fallidos ni desbordamiento.
 
 
-Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/0ed6b09fad3ba7b3ca476cb700fb8ec83face585/juego/web/src/granja-v3/COLECCIONES-INTEGRACION.md). Esta página no certifica la versión de la APK instalada.
+Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/bb43f0833eddc749f1ab69193083d80a9337d1c6/juego/web/src/granja-v3/COLECCIONES-INTEGRACION.md). Esta página no certifica la versión de la APK instalada.

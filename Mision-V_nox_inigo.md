@@ -1,6 +1,6 @@
 # V_nox_inigo · El refugio sin letra pequeña
 
-**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+**Estado: contrato jugable en Campaña; la utilidad de premio está conectada; la producción visual y actividades regionales adicionales siguen en desarrollo.**
 
 ## Objetivos disponibles en el motor
 
@@ -59,7 +59,9 @@ Testimonio reservado o declaración de proceso
 
 > **[Íñigo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nox_inigo):** Proceso: Describirá hechos sin volver propaganda la escena.
 
-## Recompensa diseñada
+## Recompensa y utilidad
+
+[Controles, costes y límites disponibles en el motor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Premios-Integracion)
 
 **El refugio sin letra pequeña** · familia `acceso` · insignia `I_V_nox_inigo`.
 

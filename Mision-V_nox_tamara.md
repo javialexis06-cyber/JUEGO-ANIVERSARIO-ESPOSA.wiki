@@ -1,6 +1,6 @@
 # V_nox_tamara · La alarma que escuchamos tarde
 
-**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+**Estado: contrato jugable en Campaña; la utilidad de premio está conectada; la producción visual y actividades regionales adicionales siguen en desarrollo.**
 
 ## Objetivos disponibles en el motor
 
@@ -63,7 +63,9 @@ Panel de texto o patrones luminosos
 
 > **[Tamara](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nox_tamara):** Luz: No dependerá solo de distinguir colores.
 
-## Recompensa diseñada
+## Recompensa y utilidad
+
+[Controles, costes y límites disponibles en el motor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Premios-Integracion)
 
 **La alarma que escuchamos tarde** · familia `agenda` · insignia `I_V_nox_tamara`.
 

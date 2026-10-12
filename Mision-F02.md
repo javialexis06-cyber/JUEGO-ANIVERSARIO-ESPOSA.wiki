@@ -1,6 +1,6 @@
 # F02 · El intercambio falseado
 
-**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+**Estado: contrato jugable en Campaña; la utilidad de premio está conectada; la producción visual y actividades regionales adicionales siguen en desarrollo.**
 
 ## Objetivos disponibles en el motor
 
@@ -69,7 +69,9 @@ Documentar primero el retorno de agua o el retorno de aire; ambas pruebas ordina
 
 La secuencia de investigación cambia, no su costo ni el acceso a P07. La segunda lectura queda anotada antes del cierre; ninguna rama destruye un núcleo.
 
-## Recompensa diseñada
+## Recompensa y utilidad
+
+[Controles, costes y límites disponibles en el motor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Premios-Integracion)
 
 **El intercambio falseado** · familia `conocimiento` · insignia `I_F02`.
 

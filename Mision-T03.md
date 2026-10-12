@@ -1,6 +1,6 @@
 # T03 · La cría que no quiere hablar
 
-**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+**Estado: contrato jugable en Campaña; la utilidad de premio está conectada; la producción visual y actividades regionales adicionales siguen en desarrollo.**
 
 ## Objetivos disponibles en el motor
 
@@ -67,7 +67,9 @@ Visita breve silenciosa o retirarse y consultar observación autorizada después
 >
 > **[Fuatia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-figura_fuatia):** Ninguna de sus líneas tendrá que pronunciarla el animal.
 
-## Recompensa diseñada
+## Recompensa y utilidad
+
+[Controles, costes y límites disponibles en el motor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Premios-Integracion)
 
 **La cría que no quiere hablar** · familia `agenda` · insignia `I_T03`.
 

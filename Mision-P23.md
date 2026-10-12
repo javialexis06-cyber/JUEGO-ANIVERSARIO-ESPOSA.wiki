@@ -1,6 +1,6 @@
 # P23 · La estrella que no será nuestra casa
 
-**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+**Estado: contrato jugable en Campaña; la utilidad de premio está conectada; la producción visual y actividades regionales adicionales siguen en desarrollo.**
 
 ## Objetivos disponibles en el motor
 
@@ -61,7 +61,9 @@ Sostener tres relevos de la red con reservas pactadas; rescatar operarios y cerr
 >
 > **[Ella](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-Ella):** Y volveremos a pedir ayuda. No es lo mismo que pedir un dueño.
 
-## Recompensa diseñada
+## Recompensa y utilidad
+
+[Controles, costes y límites disponibles en el motor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Premios-Integracion)
 
 **La estrella que no será nuestra casa** · familia `trofeo` · insignia `I_P23`.
 

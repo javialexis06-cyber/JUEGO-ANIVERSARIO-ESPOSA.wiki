@@ -1,6 +1,6 @@
 # P15 · Una casa que no cambia
 
-**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+**Estado: contrato jugable en Campaña; la utilidad de premio está conectada; la producción visual y actividades regionales adicionales siguen en desarrollo.**
 
 ## Objetivos disponibles en el motor
 
@@ -49,7 +49,9 @@ Resolver laberinto con dos testimonios no idénticos y una negativa libre. Pista
 >
 > **[Elián](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-hilos_elian):** No recuerdo todo. Ya no voy a llamar fracaso a esa frase.
 
-## Recompensa diseñada
+## Recompensa y utilidad
+
+[Controles, costes y límites disponibles en el motor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Premios-Integracion)
 
 **Una casa que no cambia** · familia `acceso` · insignia `I_P15`.
 

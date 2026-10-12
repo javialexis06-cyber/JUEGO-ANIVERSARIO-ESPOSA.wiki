@@ -1,6 +1,6 @@
 # P19 · El precio de una terraza
 
-**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+**Estado: contrato jugable en Campaña; la utilidad de premio está conectada; la producción visual y actividades regionales adicionales siguen en desarrollo.**
 
 ## Objetivos disponibles en el motor
 
@@ -69,7 +69,9 @@ Copiar en el lugar o estudiar préstamo supervisado.
 
 Mismo dato principal y gasto de preparación equivalente. Préstamo exige devolución antes del cierre. Copia deja una jornada adicional de trabajo técnico.
 
-## Recompensa diseñada
+## Recompensa y utilidad
+
+[Controles, costes y límites disponibles en el motor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Premios-Integracion)
 
 **El precio de una terraza** · familia `acceso` · insignia `I_P19`.
 

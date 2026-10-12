@@ -1,6 +1,6 @@
 # V_nieve_anselmo · El hilo de otra voz
 
-**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+**Estado: contrato jugable en Campaña; la utilidad de premio está conectada; la producción visual y actividades regionales adicionales siguen en desarrollo.**
 
 ## Objetivos disponibles en el motor
 
@@ -59,7 +59,9 @@ Versión instrumental o lectura de créditos
 
 > **[Anselmo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nieve_anselmo):** Lectura: No exigiremos actuar a quien solo quiso ser reconocido.
 
-## Recompensa diseñada
+## Recompensa y utilidad
+
+[Controles, costes y límites disponibles en el motor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Premios-Integracion)
 
 **El hilo de otra voz** · familia `trofeo` · insignia `I_V_nieve_anselmo`.
 

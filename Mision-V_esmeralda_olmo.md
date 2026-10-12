@@ -1,6 +1,6 @@
 # V_esmeralda_olmo · La veta que ya tenía historia
 
-**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+**Estado: contrato jugable en Campaña; la utilidad de premio está conectada; la producción visual y actividades regionales adicionales siguen en desarrollo.**
 
 ## Objetivos disponibles en el motor
 
@@ -59,7 +59,9 @@ Muestra mínima o lectura in situ
 
 > **[Olmo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-esmeralda_olmo):** In situ: Dará el mismo dato principal sin objeto extra.
 
-## Recompensa diseñada
+## Recompensa y utilidad
+
+[Controles, costes y límites disponibles en el motor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Premios-Integracion)
 
 **La veta que ya tenía historia** · familia `conocimiento` · insignia `I_V_esmeralda_olmo`.
 

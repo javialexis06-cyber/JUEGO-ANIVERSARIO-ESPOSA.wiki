@@ -1,6 +1,6 @@
 # P22 · La vasija abierta
 
-**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+**Estado: contrato jugable en Campaña; la utilidad de premio está conectada; la producción visual y actividades regionales adicionales siguen en desarrollo.**
 
 ## Objetivos disponibles en el motor
 
@@ -55,7 +55,9 @@ Desactivar tres nodos de prisión con prueba de contradicción, retiro de autori
 >
 > **[Él](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-El):** Lo sabemos. Por eso dejaremos de perder a quienes todavía pueden salir.
 
-## Recompensa diseñada
+## Recompensa y utilidad
+
+[Controles, costes y límites disponibles en el motor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Premios-Integracion)
 
 **La vasija abierta** · familia `trofeo` · insignia `I_P22`.
 

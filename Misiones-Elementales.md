@@ -1,6 +1,6 @@
 # Arcos secundarios de Fuatia
 
-Contratos jugables en Campaña; efectos especializados de premios pendientes.
+Contratos jugables en Campaña y utilidades en Premios; servicios y actividades regionales adicionales siguen en desarrollo.
 
 8 misiones. Cada enlace contiene condiciones, recorrido, guion y recompensa.
 

@@ -1,6 +1,6 @@
 # Campaña principal
 
-Contratos jugables en Campaña; efectos especializados de premios pendientes.
+Contratos jugables en Campaña y utilidades en Premios; servicios y actividades regionales adicionales siguen en desarrollo.
 
 36 misiones. Cada enlace contiene condiciones, recorrido, guion y recompensa.
 

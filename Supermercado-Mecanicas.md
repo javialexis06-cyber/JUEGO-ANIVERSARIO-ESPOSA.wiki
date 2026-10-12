@@ -413,4 +413,4 @@ Desde el menú principal se elige cómo jugar.
 - La cámara es la misma vista isométrica de los renders de las tiendas.
 
 
-Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/0ed6b09fad3ba7b3ca476cb700fb8ec83face585/docs/sistemas/mecanicas.md). Esta página no certifica la versión de la APK instalada.
+Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/bb43f0833eddc749f1ab69193083d80a9337d1c6/docs/sistemas/mecanicas.md). Esta página no certifica la versión de la APK instalada.

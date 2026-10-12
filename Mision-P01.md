@@ -1,6 +1,6 @@
 # P01 · La semilla que no despierta
 
-**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+**Estado: contrato jugable en Campaña; la utilidad de premio está conectada; la producción visual y actividades regionales adicionales siguen en desarrollo.**
 
 ## Objetivos disponibles en el motor
 
@@ -47,7 +47,9 @@ Examinar un surco afectado; sembrar y regar un cultivo ordinario en otro surco; 
 >
 > **[Él](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-El):** Una muestra, dos cuadernos y ninguna sentencia todavía.
 
-## Recompensa diseñada
+## Recompensa y utilidad
+
+[Controles, costes y límites disponibles en el motor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Premios-Integracion)
 
 **La semilla que no despierta** · familia `conocimiento` · insignia `I_P01`.
 

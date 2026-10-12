@@ -1,6 +1,6 @@
 # F08 · La orilla que devuelve
 
-**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+**Estado: contrato jugable en Campaña; la utilidad de premio está conectada; la producción visual y actividades regionales adicionales siguen en desarrollo.**
 
 ## Objetivos disponibles en el motor
 
@@ -74,7 +74,9 @@ Reparar ruta de válvulas o enfrentar constructos del muelle; mismas pruebas de 
 
 Ambas rutas entregan sello de retorno de agua para F11 y dejan zona rejugable. No cambia clima mundial ni permite vender el mismo lote más de una vez.
 
-## Recompensa diseñada
+## Recompensa y utilidad
+
+[Controles, costes y límites disponibles en el motor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Premios-Integracion)
 
 **La orilla que devuelve** · familia `agenda` · insignia `I_F08`.
 

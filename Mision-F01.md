@@ -1,6 +1,6 @@
 # F01 · Lo que bebe un surco
 
-**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+**Estado: contrato jugable en Campaña; la utilidad de premio está conectada; la producción visual y actividades regionales adicionales siguen en desarrollo.**
 
 ## Objetivos disponibles en el motor
 
@@ -71,7 +71,9 @@ Pedir una visita abierta de explicación o conservar por ahora la aparición com
 
 Ambas rutas conservan las medidas y abren P02. Visita abierta: Flora programa preguntas sin rito obligatorio. Testimonio de trabajo: el documento público conserva hechos sin publicar confidencias. Fuatia no concede ni retira clima por la opción.
 
-## Recompensa diseñada
+## Recompensa y utilidad
+
+[Controles, costes y límites disponibles en el motor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Premios-Integracion)
 
 **Lo que bebe un surco** · familia `conocimiento` · insignia `I_F01`.
 

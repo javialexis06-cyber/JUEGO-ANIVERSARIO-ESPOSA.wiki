@@ -1,6 +1,6 @@
 # V_esmeralda_raimundo · La serie de avisos pequeños
 
-**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+**Estado: contrato jugable en Campaña; la utilidad de premio está conectada; la producción visual y actividades regionales adicionales siguen en desarrollo.**
 
 ## Objetivos disponibles en el motor
 
@@ -59,7 +59,9 @@ Panel local o boletín de rutas
 
 > **[Raimundo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-esmeralda_raimundo):** Rutas: Distinguirá zonas sin cerrar toda la luna por defecto.
 
-## Recompensa diseñada
+## Recompensa y utilidad
+
+[Controles, costes y límites disponibles en el motor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Premios-Integracion)
 
 **La serie de avisos pequeños** · familia `agenda` · insignia `I_V_esmeralda_raimundo`.
 

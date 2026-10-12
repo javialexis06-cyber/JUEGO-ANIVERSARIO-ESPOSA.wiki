@@ -1,6 +1,6 @@
 # F07 · El horno que sabe detenerse
 
-**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+**Estado: contrato jugable en Campaña; la utilidad de premio está conectada; la producción visual y actividades regionales adicionales siguen en desarrollo.**
 
 ## Objetivos disponibles en el motor
 
@@ -74,7 +74,9 @@ Completar prueba de combate contra constructos o ajuste técnico con el mismo co
 
 Ambas rutas entregan sello de retorno de fuego para F11. Armas de cualquier familia pueden completar combate; el ajuste técnico es alternativa de campaña sin exigir equipar espada.
 
-## Recompensa diseñada
+## Recompensa y utilidad
+
+[Controles, costes y límites disponibles en el motor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Premios-Integracion)
 
 **El horno que sabe detenerse** · familia `tecnica` · insignia `I_F07`.
 

@@ -1,6 +1,6 @@
 # V_aurelia_saul · La etiqueta que sabe igual
 
-**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+**Estado: contrato jugable en Campaña; la utilidad de premio está conectada; la producción visual y actividades regionales adicionales siguen en desarrollo.**
 
 ## Objetivos disponibles en el motor
 
@@ -63,7 +63,9 @@ Receta mixta o lote de origen único
 
 > **[Saúl](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-aurelia_saul):** Único: Dependerá de disponibilidad, no de promesa perpetua.
 
-## Recompensa diseñada
+## Recompensa y utilidad
+
+[Controles, costes y límites disponibles en el motor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Premios-Integracion)
 
 **La etiqueta que sabe igual** · familia `plano` · insignia `I_V_aurelia_saul`.
 

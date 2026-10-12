@@ -1,6 +1,6 @@
 # F12 · Confluencia puede cambiar
 
-**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+**Estado: contrato jugable en Campaña; la utilidad de premio está conectada; la producción visual y actividades regionales adicionales siguen en desarrollo.**
 
 ## Objetivos disponibles en el motor
 
@@ -70,7 +70,9 @@ Dejar mesa de revisión comunitaria o custodia distribuida con consulta común.
 
 Ambas rutas mantienen Confluencia accesible, abren P21 y conservan materiales regionales útiles. Fuatia no se redime automáticamente, Vael conserva responsabilidad y no se reemplaza el final contra Nath.
 
-## Recompensa diseñada
+## Recompensa y utilidad
+
+[Controles, costes y límites disponibles en el motor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Premios-Integracion)
 
 **Confluencia puede cambiar** · familia `trofeo` · insignia `I_F12`.
 

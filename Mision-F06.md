@@ -1,6 +1,6 @@
 # F06 · Una alianza sin adoración
 
-**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+**Estado: contrato jugable en Campaña; la utilidad de premio está conectada; la producción visual y actividades regionales adicionales siguen en desarrollo.**
 
 ## Objetivos disponibles en el motor
 
@@ -67,7 +67,9 @@ Usar mesa abierta de seguimiento o informes de equipos locales con consulta com�
 
 La forma de coordinación cambia; la evidencia y el acceso a cuatro territorios son equivalentes. No es posible ceder soberanía de mundos como respuesta.
 
-## Recompensa diseñada
+## Recompensa y utilidad
+
+[Controles, costes y límites disponibles en el motor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Premios-Integracion)
 
 **Una alianza sin adoración** · familia `acceso` · insignia `I_F06`.
 
