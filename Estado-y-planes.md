@@ -8,7 +8,7 @@ La documentación distingue el juego existente de los diseños. El estado de una
 | Supermercado | Juego, niveles y logros existentes | Mejoras según la cola de trabajo |
 | Cien Puertas | 100 acertijos funcionales y revisión de pareja documentada | Continuar ajustes de presentación sin cambiar soluciones sin revisión |
 | Sangre y Ceniza 2 | Cinco fases de expansión completadas en la cola remota | Aceite de lámparas, sellos de Procesión, espejos del castillo y suelo de fuego de la abadía |
-| Lavarse la Cara 2 | Fases 1 y 2, La Ducha y La Feria; disfraces, cartas y cajitas integrados por Claude | Más escenarios y aventuras según su cola |
+| Lavarse la Cara 2 | Fases 1 y 2, La Ducha y La Feria; disfraces, cartas, cajitas, aventuras, radio y bichos especiales integrados por Claude | Balance y recorridos de aventuras; revisión en dispositivos físicos |
 | Retrete Espacial | Juego existente y edición amigos | Revisión y ampliaciones según cola |
 | Cocina de Chef | Tres restaurantes existentes | Balance y mejoras según cola |
 | Juegos de Mesa | Cinco juegos existentes | Show pendiente de integrar desde rama separada |
@@ -16,6 +16,7 @@ La documentación distingue el juego existente de los diseños. El estado de una
 | Granja | Siete bloques de software conectados; recorrido lógico ordinario de 36 contratos | No certifica paridad total ni rendimiento en teléfonos |
 | Cuadernos de mina K07 | Integrados: tres cuadernos, prospección y recetas alternativas | Ampliaciones del plan del motor |
 | Armas de granja | Siete familias, cuatro reguladores y dos cámaras; 16 destinos | Modelos y animación final; rendimiento físico |
+| Pesca con sedal | 26 especies, seis familias de movimiento, picada, tensión y captura recuperable | Animaciones de caña y pez; destreza y rendimiento en teléfonos |
 | Astra ampliada | 28 lugares, 27 rutas, 178 habitantes, 93 domicilios, 217 contratos propios y 42 encargos de pueblos | Expansiones, cinemáticas y prueba física |
 | Producción Astra | 3.590 líneas, 3.581 tomas existentes, 23 músicas y contrato de producción | Sustitución de kits, animaciones de historia y mediciones físicas |
 | Sótano de terror y teléfono de crímenes | Ideas iniciales | Diseñar; no existen campañas completas jugables ni guiones cerrados |

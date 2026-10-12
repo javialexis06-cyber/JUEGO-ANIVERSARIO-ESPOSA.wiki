@@ -1,0 +1,32 @@
+# Pesca con sedal
+
+26 especies y seis familias de movimiento.
+
+[Cómo lanzar, enganchar, seguir y guardar; pausa, mochila y recarga](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Pesca)
+
+- [Carpa](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Pez-carpa)
+- [Sardina de lago](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Pez-sardina_lago)
+- [Tenca](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Pez-tenca)
+- [Lisa de los lirios](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Pez-lisa_lirios)
+- [Carpín del vivero cerrado](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Pez-carpin_aurelia)
+- [Perca](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Pez-perca)
+- [Trucha](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Pez-trucha)
+- [Trucha arcoíris](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Pez-trucha_arcoiris)
+- [Barbo de la bruma](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Pez-barbo_bruma)
+- [Perca de la cuenca acordada](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Pez-perca_cuenca)
+- [Bagre](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Pez-bagre)
+- [Anguila](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Pez-anguila)
+- [Esturión](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Pez-esturion)
+- [Siluro del módulo acuícola](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Pez-siluro_celia)
+- [Gobio de Ámbar](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Pez-gobio_ambar)
+- [Lucio](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Pez-lucio)
+- [Salmón](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Pez-salmon)
+- [Pez de lava](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Pez-pez_lava)
+- [Locha del estanque tibio](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Pez-locha_tibia)
+- [Pez sol](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Pez-pez_sol)
+- [Pez de hielo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Pez-pez_hielo)
+- [Anguila de cristal](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Pez-anguila_cristal)
+- [Danio del acuario cerrado](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Pez-danio_cristal)
+- [Koi lunar](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Pez-koi_lunar)
+- [Carpa ancestral](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Pez-carpa_ancestral)
+- [Pez aurora](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Pez-pez_aurora)

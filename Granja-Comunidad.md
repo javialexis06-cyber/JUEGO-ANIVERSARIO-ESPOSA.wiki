@@ -19,7 +19,8 @@ Se conservan los 18 peces anteriores, sus precios, cebos, rarezas, horas, estaci
 Se añaden ocho pesquerías: Lirios, Brumaverde, Piedralumbre, Ámbar, Aurelia, Celia, cuenca de Agua
 y fragmentos de Cristal. Su puesto está en **−24, 22**; se interactúa desde terreno libre a tres
 metros. Los tres puestos espaciales son acuarios cerrados, nunca agua expuesta al vacío.
-La caña utiliza el minijuego existente, gasta cebo y energía, comprueba espacio y conserva calidad.
+La caña usa ahora [PESCA-INTEGRACION.md](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Pesca): lanzamiento, picada, sedal y
+captura guardada; gasta cebo y energía, comprueba espacio y conserva las reglas de calidad.
 La API anterior sin coordenadas sigue admitida en las cuatro zonas antiguas para sus contratos;
 la interfaz actual envía coordenadas y las pesquerías nuevas siempre las exigen.
 
@@ -107,4 +108,4 @@ persistencia con dibujo pausado tras arrancar; `verificar-demo.mjs` mantiene la 
 con WebGL real. El recorrido ordinario corresponde al bloque 7. Teléfonos físicos no disponibles.
 
 
-Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/b0bba912626713839b2a25bf57c276744b097834/juego/web/src/granja-v3/COMUNIDAD-INTEGRACION.md). Esta página no certifica la versión de la APK instalada.
+Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/3e661c2da15eee5ad13e07c898bf6ed016b426d2/juego/web/src/granja-v3/COMUNIDAD-INTEGRACION.md). Esta página no certifica la versión de la APK instalada.

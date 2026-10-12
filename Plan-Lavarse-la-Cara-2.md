@@ -1,6 +1,6 @@
 # Plan Lavarse la Cara 2
 
-**Estado:** Propuesta por fases: fases 1 y 2 completas; La Ducha (3a) integrada; otros escenarios y fases posteriores pendientes.
+**Estado:** Propuesta por fases: fases 1 y 2, La Ducha, La Feria, aventuras, radio y bichos especiales integrados por el frente visual; balance y revisión en dispositivos físicos pendientes.
 
 # Lavarse la cara · propuesta para la versión 2 (lo que le falta para ser un Vampire Survivors completo)
 
@@ -9,7 +9,7 @@ Pedido de Él: terminar de completar Lavarse la cara con las armas, mejoras, mod
 y las clases serias). Nada de esto se ha programado todavía: primero se pule aquí con él.
 
 Fuente: la transcripción de la wiki de Vampire Survivors que hizo Él (vampire.survivors.wiki, ~1 870 páginas,
-octubre de 2026; en [`docs/referencias/vampire-survivors/`](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/b0bba912626713839b2a25bf57c276744b097834/docs/referencias/vampire-survivors)), sobre todo las páginas
+octubre de 2026; en [`docs/referencias/vampire-survivors/`](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/3e661c2da15eee5ad13e07c898bf6ed016b426d2/docs/referencias/vampire-survivors)), sobre todo las páginas
 «Weapons», «Evolution», «Passive items», «Arcanas», «PowerUps», «Pickups», «Relics», «Stages», «Merchant», «Coffin»,
 «Limit Break», «Random Events» y «Adventures». Se toma el **juego base**; de las expansiones solo ideas sueltas que
 caen bien en el baño.
@@ -188,6 +188,10 @@ ganar premio), la **ruleta** de La Feria de las cremas, la **carrera** del Tobog
 
 ### I. Bichos y jefes nuevos
 
+> **Hecho** (12 de octubre): los bichos y jefes de cada escenario nuevo y los especiales: el ratón ladrón (carga un
+> cofre), el Tapón que persigue y la Llave que gotea (la que inunda). Los guardianes de los anillos son los élites que
+> salen a cuidar cada tesoro.
+
 Cada escenario trae sus bichos y jefes (Blender, mismo estilo de arcilla y felpa). Además, los bichos especiales del
 original: el **que carga el tesoro** (cofre extra), el **que persigue** (el Stalker: aquí el Tapón que te sigue y se
 acelera a ratos), el **que inunda** (el Drowner: sube el agua desde abajo) y los **guardianes** de los anillos escondidos
@@ -205,6 +209,9 @@ con Él, con los apodos de `la-pareja.md`):
   con un nivel más en todo).
 
 ### K. Aventuras (opcional)
+
+> **Hecho** (fase 4d, 12 de octubre): tres aventuras con 13 capítulos (las que contó Él: el carro andando, el bus a
+> Barranquilla y los vuelos cancelados). Detalle en `docs/sistemas/nuestro-hogar.md`.
 
 Mini campañas de 4-6 capítulos con disfraces fijos y reglas propias por capítulo (como «A Garlic Paradise»). Aquí
 quedarían perfectas **las tres aventuras de «la protagonista»** que ya son de este juego (el iPhone más barato del
@@ -229,7 +236,7 @@ Ducha» → una carta…). Todo se ve en la colección y en la Sala de Trofeos.
    - **2a hecha** (11 de octubre): los seis tesoros tirados (Cuento, Mapa, Ruleta, y después de ganar: Libro de
      recetas, Calentador y Espejo al revés) y los seis modos. Mientras no existan los escenarios de la ducha, los
      tesoros están en La Cara, El Lavamanos y La Bañera; el Espejito de mano y los tres frasquitos ya se abrían con
-     logros (fase 1). Quedan para después la Radio (cuando haya música por escenario) y la Mascarilla de noche (fase 4).
+     logros (fase 1). La Radio y la Mascarilla de noche se hicieron después (fase 4).
    - **2b hecha** (11 de octubre): el vendedor ambulante es **Don Jabón** (pastilla de jabón de peluche con sombrero
      vueltiao) con su carrito; vende con las gotas de la partida. Las **cajitas sorpresa** se pasan a la fase 4: cada
      una trae un disfraz nuevo, así que se hacen junto con esos disfraces.
@@ -269,4 +276,4 @@ versión neutra para los amigos, y los ids nuevos no reemplazan ninguno viejo (n
    - les cancelaron los vuelos a Cartagena y a ella le tocó dormir en el aeropuerto mientras él dormía en un hotel.
 
 
-Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/b0bba912626713839b2a25bf57c276744b097834/docs/en-obra/lavado-propuesta.md). Esta página no certifica la versión de la APK instalada.
+Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/3e661c2da15eee5ad13e07c898bf6ed016b426d2/docs/en-obra/lavado-propuesta.md). Esta página no certifica la versión de la APK instalada.

@@ -1,6 +1,6 @@
 # Nuestro Hogar · Wiki
 
-Entrega del motor: [Campaña y progresión comprobadas](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Balance) · [Pesca, museo y transporte](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Comunidad) · [Enlaces civiles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Enlaces-de-campana) · [Reuniones de vecinos](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Reuniones-comunitarias)
+Entrega del motor: [Campaña y progresión comprobadas](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Balance) · [Pesca, museo y transporte](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Comunidad) · [Enlaces civiles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Enlaces-de-campana) · [Reuniones de vecinos](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Reuniones-comunitarias) · [Pesca con sedal](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Pesca-con-sedal)
 
 Guías de todos los juegos, sistemas de la granja y biblia completa de Astra. **Las páginas de personajes, relaciones y misiones contienen spoilers.**
 
