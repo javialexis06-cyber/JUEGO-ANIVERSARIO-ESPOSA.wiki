@@ -97,3 +97,15 @@ Se desarrolla en [V_orbita_ivo · La distancia en dos libretas](https://github.c
 Vínculos del reparto: [Nerea](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-astronoma), [Helena](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-orbita_helena), [Kenzo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-ambar_kenzo).
 
 [Todas sus líneas listas para grabar](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-orbita_ivo)
+
+
+Reunión comunitaria: [Una mesa con lugar para todos](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Reunion-COM_estacion_celia_mesa). Horario, condiciones y decisiones en su guía.
+
+
+Reunión comunitaria: [Antes de volver al trabajo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Reunion-COM_estacion_celia_clima). Horario, condiciones y decisiones en su guía.
+
+
+Reunión comunitaria: [Cuidar después de inaugurar](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Reunion-COM_estacion_celia_cuidado). Horario, condiciones y decisiones en su guía.
+
+
+Reunión comunitaria: [Quién recibe la carga](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Reunion-COM_estacion_celia_terminal). Horario, condiciones y decisiones en su guía.

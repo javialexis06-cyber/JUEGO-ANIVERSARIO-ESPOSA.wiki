@@ -98,3 +98,12 @@ Se desarrolla en [V_bruma_felix · El lote que no se sirve](https://github.com/j
 Vínculos del reparto: [Amira](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-bruma_amira), [Simón](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-cocinero), [Zaira](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-bruma_zaira).
 
 [Todas sus líneas listas para grabar](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-bruma_felix)
+
+
+Reunión comunitaria: [Una mesa con lugar para todos](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Reunion-COM_brumaverde_mesa). Horario, condiciones y decisiones en su guía.
+
+
+Reunión comunitaria: [Antes de volver al trabajo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Reunion-COM_brumaverde_clima). Horario, condiciones y decisiones en su guía.
+
+
+Reunión comunitaria: [Cuidar después de inaugurar](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Reunion-COM_brumaverde_cuidado). Horario, condiciones y decisiones en su guía.

@@ -120,3 +120,30 @@ Doble: Consumirá mantenimiento y no duplicará energía medida.
 
 
 [Índice de voces y producción](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voces-y-guiones)
+
+
+## Una mesa con lugar para todos · subtítulos nuevos sin toma
+
+`COM_cantera_esmeralda_mesa.02` · Una veta no desaparece porque paremos a revisar un soporte. La prisa no debería decidir qué riesgo asume otra persona. · firma `baafedfb8a77e033`
+
+`COM_cantera_esmeralda_mesa.04` · Podemos preparar una cuerda con una madera local y una fibra. Si hoy no puedes aportar, puedes escuchar sin asumir un turno. · firma `a676b07c72235f72`
+
+`COM_cantera_esmeralda_mesa.06` · ¿Quieres aportar los materiales o dejar una observación sin prometer trabajo? · firma `9220dc7e3a6ab6b7`
+
+
+## Antes de volver al trabajo · subtítulos nuevos sin toma
+
+`COM_cantera_esmeralda_clima.02` · No vamos a inventar pérdidas ni a enviar a nadie afuera mientras el tiempo siga siendo peligroso. Esta conversación espera a un momento seguro. · firma `4c1102eee3a0df32`
+
+`COM_cantera_esmeralda_clima.04` · Preparar una cuerda puede servir para el mantenimiento. Una madera local y una fibra bastan; no necesitamos vaciar otra reserva. · firma `461a51df29c641bb`
+
+`COM_cantera_esmeralda_clima.06` · ¿Aportas esos materiales o prefieres registrar lo que escuchaste? · firma `095303a35e573c83`
+
+
+## Cuidar después de inaugurar · subtítulos nuevos sin toma
+
+`COM_cantera_esmeralda_cuidado.02` · Humedad y reserva de alimento; conchas vacías naturales pueden estudiarse sin matar fauna. · firma `5fc8aa84e1c7c885`
+
+`COM_cantera_esmeralda_cuidado.04` · Una cuerda hecha aquí puede acompañar el mantenimiento. No es una trampa ni concede permiso para capturar animales. · firma `cd14f848d3435cec`
+
+`COM_cantera_esmeralda_cuidado.06` · ¿Preparas la cuerda con una madera local y una fibra o acompañas la revisión escuchando? · firma `6ad66325050cf56f`

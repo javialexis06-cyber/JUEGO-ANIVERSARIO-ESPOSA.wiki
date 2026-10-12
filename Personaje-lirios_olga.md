@@ -107,3 +107,12 @@ Se desarrolla en [V_lirios_olga · Una balanza que se pueda discutir](https://gi
 Vínculos del reparto: [Cora](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-pescadora), [Maite](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-lirios_maite), [Bastián](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-lirios_bastian).
 
 [Todas sus líneas listas para grabar](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-lirios_olga)
+
+
+Reunión comunitaria: [Una mesa con lugar para todos](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Reunion-COM_puerto_lirios_mesa). Horario, condiciones y decisiones en su guía.
+
+
+Reunión comunitaria: [Antes de volver al trabajo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Reunion-COM_puerto_lirios_clima). Horario, condiciones y decisiones en su guía.
+
+
+Reunión comunitaria: [Cuidar después de inaugurar](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Reunion-COM_puerto_lirios_cuidado). Horario, condiciones y decisiones en su guía.

@@ -68,3 +68,12 @@ Trabajo: senderos. Renovación: 4 jornadas dormidas. Reserva un mineral y una ma
 Fauna: Mariposas del recuerdo. Jardinería consentida y observación; sus habitantes no trabajan obligados ni se recolectan sus recuerdos.
 
 Conservación silvestre, sin captura ni crianza forzada.
+
+
+Reunión disponible según sus condiciones: [Una mesa con lugar para todos](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Reunion-COM_rosal_eterno_mesa).
+
+
+Reunión disponible según sus condiciones: [Antes de volver al trabajo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Reunion-COM_rosal_eterno_clima).
+
+
+Reunión disponible según sus condiciones: [Cuidar después de inaugurar](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Reunion-COM_rosal_eterno_cuidado).

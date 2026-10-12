@@ -99,3 +99,12 @@ Se desarrolla en [V_vigilia_noemi · La ceniza no es una culpa](https://github.c
 Vínculos del reparto: [Noemí](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-vigilia_noemi), [Dorian](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nox_dorian), [Ulises](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-vigilia_ulises).
 
 [Todas sus líneas listas para grabar](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-vigilia_aldan)
+
+
+Reunión comunitaria: [Una mesa con lugar para todos](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Reunion-COM_vigilia_mesa). Horario, condiciones y decisiones en su guía.
+
+
+Reunión comunitaria: [Antes de volver al trabajo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Reunion-COM_vigilia_clima). Horario, condiciones y decisiones en su guía.
+
+
+Reunión comunitaria: [Cuidar después de inaugurar](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Reunion-COM_vigilia_cuidado). Horario, condiciones y decisiones en su guía.

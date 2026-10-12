@@ -102,3 +102,12 @@ Se desarrolla en [V_brasa_yago · La grieta de arcilla fría](https://github.com
 Vínculos del reparto: [Petra](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-piedra_petra), [Yago](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-brasa_yago), [Tecla](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-hilos_tecla).
 
 [Todas sus líneas listas para grabar](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-brasa_sol)
+
+
+Reunión comunitaria: [Una mesa con lugar para todos](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Reunion-COM_brasaviva_mesa). Horario, condiciones y decisiones en su guía.
+
+
+Reunión comunitaria: [Antes de volver al trabajo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Reunion-COM_brasaviva_clima). Horario, condiciones y decisiones en su guía.
+
+
+Reunión comunitaria: [Cuidar después de inaugurar](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Reunion-COM_brasaviva_cuidado). Horario, condiciones y decisiones en su guía.

@@ -69,3 +69,12 @@ Conservación silvestre, sin captura ni crianza forzada.
 [Caña, trampas, museo y carga](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Comunidad)
 
 Puesto acuícola en −24, 22: Barbo de la bruma. Cebo: `lombriz`. Horario: 5–18 h. El pedido local se renueva cada siete jornadas dormidas.
+
+
+Reunión disponible según sus condiciones: [Una mesa con lugar para todos](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Reunion-COM_brumaverde_mesa).
+
+
+Reunión disponible según sus condiciones: [Antes de volver al trabajo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Reunion-COM_brumaverde_clima).
+
+
+Reunión disponible según sus condiciones: [Cuidar después de inaugurar](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Reunion-COM_brumaverde_cuidado).

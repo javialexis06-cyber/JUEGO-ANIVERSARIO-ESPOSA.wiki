@@ -72,4 +72,4 @@ reducción acotada, calidad de pilas, accesos, mochila llena, trampas y datos da
 y recursos; no certifican la economía desde cero ni el rendimiento en los teléfonos.
 
 
-Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/b8b042fbcb28f34e8266edf00e3c3b136ed08831/juego/web/src/granja-v3/PREMIOS-INTEGRACION.md). Esta página no certifica la versión de la APK instalada.
+Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/b0bba912626713839b2a25bf57c276744b097834/juego/web/src/granja-v3/PREMIOS-INTEGRACION.md). Esta página no certifica la versión de la APK instalada.

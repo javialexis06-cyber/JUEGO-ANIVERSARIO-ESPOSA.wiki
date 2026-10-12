@@ -59,3 +59,12 @@ Trabajo: canales. Renovación: 4 jornadas dormidas. Reserva un mineral y una mad
 Fauna: Abejas de jardín. Colmenas voluntariamente atendidas, cupo de miel con reserva para la colonia; ninguna alma paga en productos.
 
 Colonia con permiso P12, ocho plazas, genotipos y cuidados reales dentro del módulo.
+
+
+Reunión disponible según sus condiciones: [Una mesa con lugar para todos](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Reunion-COM_jardines_eco_mesa).
+
+
+Reunión disponible según sus condiciones: [Antes de volver al trabajo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Reunion-COM_jardines_eco_clima).
+
+
+Reunión disponible según sus condiciones: [Cuidar después de inaugurar](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Reunion-COM_jardines_eco_cuidado).

@@ -56,3 +56,12 @@ Trabajo: cuentas. Renovación: 3 jornadas dormidas. Reserva un mineral y una mad
 Fauna: Polillas de telar. Reducir lámparas dañinas y mantener plantas hospederas; seda solo de prácticas aceptadas, no extracción de criaturas.
 
 Conservación silvestre, sin captura ni crianza forzada.
+
+
+Reunión disponible según sus condiciones: [Una mesa con lugar para todos](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Reunion-COM_refugio_hilos_mesa).
+
+
+Reunión disponible según sus condiciones: [Antes de volver al trabajo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Reunion-COM_refugio_hilos_clima).
+
+
+Reunión disponible según sus condiciones: [Cuidar después de inaugurar](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Reunion-COM_refugio_hilos_cuidado).

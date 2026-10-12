@@ -162,3 +162,30 @@ Procedimiento: Podrá refutarse con un recorrido documentado.
 
 
 [Índice de voces y producción](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voces-y-guiones)
+
+
+## Una mesa con lugar para todos · subtítulos nuevos sin toma
+
+`COM_refugio_hilos_mesa.01` · Nos reunimos para revisar las mesas y los pasos del refugio. No vamos a repartir tareas sin escuchar primero a quienes las sostienen. · firma `5c12a2d806b277ee`
+
+`COM_refugio_hilos_mesa.03` · Traer materiales ayuda, pero también ayuda señalar lo que todavía no sabemos hacer con seguridad. · firma `285dd6e31c5ed2dc`
+
+`COM_refugio_hilos_mesa.05` · No vamos a cambiar los cupos del lugar ni a pedirte que extraigas más. El acuerdo empieza por cuidar lo que ya usamos. · firma `e33634fbcc9fec15`
+
+
+## Antes de volver al trabajo · subtítulos nuevos sin toma
+
+`COM_refugio_hilos_clima.01` · El registro de la jornada anterior marcó tiempo difícil. Queremos revisar las mesas y los pasos del refugio antes de volver a la rutina. · firma `d197e0f8bda80cb2`
+
+`COM_refugio_hilos_clima.03` · Podemos reparar un tejido juntos sin exigir que su dueño nos cuente por qué se rompió. · firma `dc363b3109397654`
+
+`COM_refugio_hilos_clima.05` · Escuchar y dejar constancia también es una forma de ayudar. Ninguna respuesta obliga a alguien a exponerse. · firma `a30e1bba82204730`
+
+
+## Cuidar después de inaugurar · subtítulos nuevos sin toma
+
+`COM_refugio_hilos_cuidado.01` · El refugio de Polillas de telar ya fue restaurado. Ahora falta conversar sobre cómo conservarlo sin volverlo una obligación ajena. · firma `42604e59ba13b170`
+
+`COM_refugio_hilos_cuidado.03` · Podemos reparar un tejido juntos sin exigir que su dueño nos cuente por qué se rompió. · firma `dc363b3109397654`
+
+`COM_refugio_hilos_cuidado.05` · La revisión sigue necesitando materiales y jornadas como antes. Esta reunión no borra el cuidado ni acelera la crianza. · firma `fbce4e3a18738987`

@@ -62,3 +62,12 @@ Trabajo: termica. Renovación: 4 jornadas dormidas. Reserva un mineral y una mad
 Fauna: Liebres de nieve. Corredores de desplazamiento, refugios sin cercos y atención en rescates supervisados.
 
 Conservación silvestre, sin captura ni crianza forzada.
+
+
+Reunión disponible según sus condiciones: [Una mesa con lugar para todos](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Reunion-COM_nieveclara_mesa).
+
+
+Reunión disponible según sus condiciones: [Antes de volver al trabajo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Reunion-COM_nieveclara_clima).
+
+
+Reunión disponible según sus condiciones: [Cuidar después de inaugurar](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Reunion-COM_nieveclara_cuidado).

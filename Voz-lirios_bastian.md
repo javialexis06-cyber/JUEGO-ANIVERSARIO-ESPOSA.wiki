@@ -78,3 +78,30 @@ Asientos: No venderé boletos que no podamos asegurar.
 
 
 [Índice de voces y producción](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voces-y-guiones)
+
+
+## Una mesa con lugar para todos · subtítulos nuevos sin toma
+
+`COM_puerto_lirios_mesa.01` · Nos reunimos para revisar el canal y los embarcaderos. No vamos a repartir tareas sin escuchar primero a quienes las sostienen. · firma `7600fc5f9b69d0f6`
+
+`COM_puerto_lirios_mesa.03` · Traer materiales ayuda, pero también ayuda señalar lo que todavía no sabemos hacer con seguridad. · firma `285dd6e31c5ed2dc`
+
+`COM_puerto_lirios_mesa.05` · No vamos a cambiar los cupos del lugar ni a pedirte que extraigas más. El acuerdo empieza por cuidar lo que ya usamos. · firma `e33634fbcc9fec15`
+
+
+## Antes de volver al trabajo · subtítulos nuevos sin toma
+
+`COM_puerto_lirios_clima.01` · El registro de la jornada anterior marcó tiempo difícil. Queremos revisar el canal y los embarcaderos antes de volver a la rutina. · firma `ad6af87fcd52639c`
+
+`COM_puerto_lirios_clima.03` · Una cuerda aguanta más cuando alguien revisa el nudo; mirar el agua desde lejos no sustituye esa revisión. · firma `2b0e798dc8e802ce`
+
+`COM_puerto_lirios_clima.05` · Escuchar y dejar constancia también es una forma de ayudar. Ninguna respuesta obliga a alguien a exponerse. · firma `a30e1bba82204730`
+
+
+## Cuidar después de inaugurar · subtítulos nuevos sin toma
+
+`COM_puerto_lirios_cuidado.01` · El refugio de Nutrias de estuario ya fue restaurado. Ahora falta conversar sobre cómo conservarlo sin volverlo una obligación ajena. · firma `a6c6d9bd3a0dbe47`
+
+`COM_puerto_lirios_cuidado.03` · Una cuerda aguanta más cuando alguien revisa el nudo; mirar el agua desde lejos no sustituye esa revisión. · firma `2b0e798dc8e802ce`
+
+`COM_puerto_lirios_cuidado.05` · La revisión sigue necesitando materiales y jornadas como antes. Esta reunión no borra el cuidado ni acelera la crianza. · firma `fbce4e3a18738987`

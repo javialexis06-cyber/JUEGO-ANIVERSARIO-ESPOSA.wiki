@@ -84,3 +84,30 @@ In situ: Dará el mismo dato principal sin objeto extra.
 
 
 [Índice de voces y producción](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voces-y-guiones)
+
+
+## Una mesa con lugar para todos · subtítulos nuevos sin toma
+
+`COM_cantera_esmeralda_mesa.01` · Nos reunimos para revisar los soportes y los corredores de la cantera. No vamos a repartir tareas sin escuchar primero a quienes las sostienen. · firma `97c9205dc31bd266`
+
+`COM_cantera_esmeralda_mesa.03` · Traer materiales ayuda, pero también ayuda señalar lo que todavía no sabemos hacer con seguridad. · firma `285dd6e31c5ed2dc`
+
+`COM_cantera_esmeralda_mesa.05` · No vamos a cambiar los cupos del lugar ni a pedirte que extraigas más. El acuerdo empieza por cuidar lo que ya usamos. · firma `e33634fbcc9fec15`
+
+
+## Antes de volver al trabajo · subtítulos nuevos sin toma
+
+`COM_cantera_esmeralda_clima.01` · El registro de la jornada anterior marcó tiempo difícil. Queremos revisar los soportes y los corredores de la cantera antes de volver a la rutina. · firma `e3fbef2fe84f7cce`
+
+`COM_cantera_esmeralda_clima.03` · Una veta no desaparece porque paremos a revisar un soporte. La prisa no debería decidir qué riesgo asume otra persona. · firma `baafedfb8a77e033`
+
+`COM_cantera_esmeralda_clima.05` · Escuchar y dejar constancia también es una forma de ayudar. Ninguna respuesta obliga a alguien a exponerse. · firma `a30e1bba82204730`
+
+
+## Cuidar después de inaugurar · subtítulos nuevos sin toma
+
+`COM_cantera_esmeralda_cuidado.01` · El refugio de Caracoles de cúpula húmeda ya fue restaurado. Ahora falta conversar sobre cómo conservarlo sin volverlo una obligación ajena. · firma `932d442b3628e201`
+
+`COM_cantera_esmeralda_cuidado.03` · Una veta no desaparece porque paremos a revisar un soporte. La prisa no debería decidir qué riesgo asume otra persona. · firma `baafedfb8a77e033`
+
+`COM_cantera_esmeralda_cuidado.05` · La revisión sigue necesitando materiales y jornadas como antes. Esta reunión no borra el cuidado ni acelera la crianza. · firma `fbce4e3a18738987`

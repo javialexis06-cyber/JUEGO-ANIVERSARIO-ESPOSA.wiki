@@ -150,3 +150,12 @@ Lote: Mantendrá transferencias sin contarlas como producción.
 
 
 [Índice de voces y producción](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voces-y-guiones)
+
+
+## Quién recibe la carga · subtítulos nuevos sin toma
+
+`COM_estacion_celia_terminal.01` · La terminal comunitaria ya está abierta. Antes de usarla, quiero que hablemos de quién recibe cada bulto. · firma `26b07fcb63a751a5`
+
+`COM_estacion_celia_terminal.03` · Un recibo claro cuida tanto al que envía como al que recibe. Cuando alguien está cansado, una etiqueta legible evita otro viaje. · firma `edf959a42ab8efac`
+
+`COM_estacion_celia_terminal.05` · El cupo, la calidad y el tiempo de llegada siguen siendo los mismos. Ayudar en el puesto no compra un envío gratuito. · firma `83d88537fcaaf9fc`

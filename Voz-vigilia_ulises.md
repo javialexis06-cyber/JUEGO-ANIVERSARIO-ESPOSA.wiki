@@ -84,3 +84,30 @@ Balizas: Cada una exigirá mantenimiento y registro.
 
 
 [Índice de voces y producción](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voces-y-guiones)
+
+
+## Una mesa con lugar para todos · subtítulos nuevos sin toma
+
+`COM_vigilia_mesa.01` · Nos reunimos para revisar los registros y las rutas fuera del humo. No vamos a repartir tareas sin escuchar primero a quienes las sostienen. · firma `e38876d9b8f5300e`
+
+`COM_vigilia_mesa.03` · Traer materiales ayuda, pero también ayuda señalar lo que todavía no sabemos hacer con seguridad. · firma `285dd6e31c5ed2dc`
+
+`COM_vigilia_mesa.05` · No vamos a cambiar los cupos del lugar ni a pedirte que extraigas más. El acuerdo empieza por cuidar lo que ya usamos. · firma `e33634fbcc9fec15`
+
+
+## Antes de volver al trabajo · subtítulos nuevos sin toma
+
+`COM_vigilia_clima.01` · El registro de la jornada anterior marcó tiempo difícil. Queremos revisar los registros y las rutas fuera del humo antes de volver a la rutina. · firma `9ddfbb76c3ecd3e8`
+
+`COM_vigilia_clima.03` · Un registro sin nombres puede explicar un riesgo sin señalar una familia. No todo lo que sabemos nos pertenece para contarlo. · firma `43031ba28a959e09`
+
+`COM_vigilia_clima.05` · Escuchar y dejar constancia también es una forma de ayudar. Ninguna respuesta obliga a alguien a exponerse. · firma `a30e1bba82204730`
+
+
+## Cuidar después de inaugurar · subtítulos nuevos sin toma
+
+`COM_vigilia_cuidado.01` · El refugio de Búhos de campanario ya fue restaurado. Ahora falta conversar sobre cómo conservarlo sin volverlo una obligación ajena. · firma `ad72856545e27498`
+
+`COM_vigilia_cuidado.03` · Un registro sin nombres puede explicar un riesgo sin señalar una familia. No todo lo que sabemos nos pertenece para contarlo. · firma `43031ba28a959e09`
+
+`COM_vigilia_cuidado.05` · La revisión sigue necesitando materiales y jornadas como antes. Esta reunión no borra el cuidado ni acelera la crianza. · firma `fbce4e3a18738987`

@@ -100,3 +100,6 @@ Se desarrolla en [V_orbita_rita · La caja en dos columnas](https://github.com/j
 Vínculos del reparto: [Paloma](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-viajera), [Telmo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-vigilia_telmo), [Fabián](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-senda_fabian).
 
 [Todas sus líneas listas para grabar](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-orbita_rita)
+
+
+Reunión comunitaria: [Quién recibe la carga](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Reunion-COM_estacion_celia_terminal). Horario, condiciones y decisiones en su guía.

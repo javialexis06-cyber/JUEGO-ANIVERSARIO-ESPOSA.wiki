@@ -108,3 +108,30 @@ Técnica: Evaluará tarea, equipo y retorno.
 
 
 [Índice de voces y producción](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voces-y-guiones)
+
+
+## Una mesa con lugar para todos · subtítulos nuevos sin toma
+
+`COM_bastion_velo_mesa.01` · Nos reunimos para revisar los puestos de vigilancia del Bastión. No vamos a repartir tareas sin escuchar primero a quienes las sostienen. · firma `18075963cee420d4`
+
+`COM_bastion_velo_mesa.03` · Traer materiales ayuda, pero también ayuda señalar lo que todavía no sabemos hacer con seguridad. · firma `285dd6e31c5ed2dc`
+
+`COM_bastion_velo_mesa.05` · No vamos a cambiar los cupos del lugar ni a pedirte que extraigas más. El acuerdo empieza por cuidar lo que ya usamos. · firma `e33634fbcc9fec15`
+
+
+## Antes de volver al trabajo · subtítulos nuevos sin toma
+
+`COM_bastion_velo_clima.01` · El registro de la jornada anterior marcó tiempo difícil. Queremos revisar los puestos de vigilancia del Bastión antes de volver a la rutina. · firma `3a01a27761687ffa`
+
+`COM_bastion_velo_clima.03` · Este trabajo ocurre dentro del Bastión. Un acuerdo de mantenimiento no cambia una sentencia ni concede una salida. · firma `0469a8d4d4c97683`
+
+`COM_bastion_velo_clima.05` · Escuchar y dejar constancia también es una forma de ayudar. Ninguna respuesta obliga a alguien a exponerse. · firma `a30e1bba82204730`
+
+
+## Cuidar después de inaugurar · subtítulos nuevos sin toma
+
+`COM_bastion_velo_cuidado.01` · El refugio de Cuervos del perímetro ya fue restaurado. Ahora falta conversar sobre cómo conservarlo sin volverlo una obligación ajena. · firma `d29ebd0e99c25b4a`
+
+`COM_bastion_velo_cuidado.03` · Este trabajo ocurre dentro del Bastión. Un acuerdo de mantenimiento no cambia una sentencia ni concede una salida. · firma `0469a8d4d4c97683`
+
+`COM_bastion_velo_cuidado.05` · La revisión sigue necesitando materiales y jornadas como antes. Esta reunión no borra el cuidado ni acelera la crianza. · firma `fbce4e3a18738987`

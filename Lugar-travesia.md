@@ -62,3 +62,12 @@ Trabajo: senderos. Renovación: 3 jornadas dormidas. Reserva un mineral y una ma
 Fauna: Grullas de umbral. Reponer agua y trayectos seguros. Ningún acompañante ni alma se obliga a producir materiales.
 
 Conservación silvestre, sin captura ni crianza forzada.
+
+
+Reunión disponible según sus condiciones: [Una mesa con lugar para todos](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Reunion-COM_travesia_mesa).
+
+
+Reunión disponible según sus condiciones: [Antes de volver al trabajo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Reunion-COM_travesia_clima).
+
+
+Reunión disponible según sus condiciones: [Cuidar después de inaugurar](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Reunion-COM_travesia_cuidado).

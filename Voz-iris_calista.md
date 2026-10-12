@@ -156,3 +156,30 @@ Sendero: Exige protección del hábitat y desvío accesible.
 
 
 [Índice de voces y producción](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voces-y-guiones)
+
+
+## Una mesa con lugar para todos · subtítulos nuevos sin toma
+
+`COM_iridalia_mesa.01` · Nos reunimos para revisar los turnos y los espacios de cultivo. No vamos a repartir tareas sin escuchar primero a quienes las sostienen. · firma `29dd4198034fff59`
+
+`COM_iridalia_mesa.03` · Traer materiales ayuda, pero también ayuda señalar lo que todavía no sabemos hacer con seguridad. · firma `285dd6e31c5ed2dc`
+
+`COM_iridalia_mesa.05` · No vamos a cambiar los cupos del lugar ni a pedirte que extraigas más. El acuerdo empieza por cuidar lo que ya usamos. · firma `e33634fbcc9fec15`
+
+
+## Antes de volver al trabajo · subtítulos nuevos sin toma
+
+`COM_iridalia_clima.01` · El registro de la jornada anterior marcó tiempo difícil. Queremos revisar los turnos y los espacios de cultivo antes de volver a la rutina. · firma `2dd08ae2da209627`
+
+`COM_iridalia_clima.03` · Cada quien percibe el lugar a su manera. Para revisar juntos podemos usar señales claras y respetar el ritmo de quien las lee. · firma `3d49961422dacaea`
+
+`COM_iridalia_clima.05` · Escuchar y dejar constancia también es una forma de ayudar. Ninguna respuesta obliga a alguien a exponerse. · firma `a30e1bba82204730`
+
+
+## Cuidar después de inaugurar · subtítulos nuevos sin toma
+
+`COM_iridalia_cuidado.01` · El refugio de Aves de prisma ya fue restaurado. Ahora falta conversar sobre cómo conservarlo sin volverlo una obligación ajena. · firma `c2f8012d52753403`
+
+`COM_iridalia_cuidado.03` · Cada quien percibe el lugar a su manera. Para revisar juntos podemos usar señales claras y respetar el ritmo de quien las lee. · firma `3d49961422dacaea`
+
+`COM_iridalia_cuidado.05` · La revisión sigue necesitando materiales y jornadas como antes. Esta reunión no borra el cuidado ni acelera la crianza. · firma `fbce4e3a18738987`

@@ -69,3 +69,15 @@ Colonia con permiso P16, ocho plazas, genotipos y cuidados reales dentro del mó
 [Caña, trampas, museo y carga](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Comunidad)
 
 Puesto acuícola en −24, 22: Siluro del módulo acuícola. Cebo: `pez_cebo`. Horario: 0–24 h. El pedido local se renueva cada siete jornadas dormidas.
+
+
+Reunión disponible según sus condiciones: [Una mesa con lugar para todos](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Reunion-COM_estacion_celia_mesa).
+
+
+Reunión disponible según sus condiciones: [Antes de volver al trabajo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Reunion-COM_estacion_celia_clima).
+
+
+Reunión disponible según sus condiciones: [Cuidar después de inaugurar](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Reunion-COM_estacion_celia_cuidado).
+
+
+Reunión disponible según sus condiciones: [Quién recibe la carga](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Reunion-COM_estacion_celia_terminal).

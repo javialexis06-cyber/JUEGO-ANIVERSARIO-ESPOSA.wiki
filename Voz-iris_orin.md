@@ -108,3 +108,30 @@ Técnica: Mantendrá leyenda y medición accesible.
 
 
 [Índice de voces y producción](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voces-y-guiones)
+
+
+## Una mesa con lugar para todos · subtítulos nuevos sin toma
+
+`COM_iridalia_mesa.02` · Cada quien percibe el lugar a su manera. Para revisar juntos podemos usar señales claras y respetar el ritmo de quien las lee. · firma `3d49961422dacaea`
+
+`COM_iridalia_mesa.04` · Podemos preparar una cuerda con una madera local y una fibra. Si hoy no puedes aportar, puedes escuchar sin asumir un turno. · firma `a676b07c72235f72`
+
+`COM_iridalia_mesa.06` · ¿Quieres aportar los materiales o dejar una observación sin prometer trabajo? · firma `9220dc7e3a6ab6b7`
+
+
+## Antes de volver al trabajo · subtítulos nuevos sin toma
+
+`COM_iridalia_clima.02` · No vamos a inventar pérdidas ni a enviar a nadie afuera mientras el tiempo siga siendo peligroso. Esta conversación espera a un momento seguro. · firma `4c1102eee3a0df32`
+
+`COM_iridalia_clima.04` · Preparar una cuerda puede servir para el mantenimiento. Una madera local y una fibra bastan; no necesitamos vaciar otra reserva. · firma `461a51df29c641bb`
+
+`COM_iridalia_clima.06` · ¿Aportas esos materiales o prefieres registrar lo que escuchaste? · firma `095303a35e573c83`
+
+
+## Cuidar después de inaugurar · subtítulos nuevos sin toma
+
+`COM_iridalia_cuidado.02` · Zonas de canto y nidales sin trampas; plumas caídas con cupo, nunca capturar animales por un instrumento. · firma `ea8fca279fb4e1ee`
+
+`COM_iridalia_cuidado.04` · Una cuerda hecha aquí puede acompañar el mantenimiento. No es una trampa ni concede permiso para capturar animales. · firma `cd14f848d3435cec`
+
+`COM_iridalia_cuidado.06` · ¿Preparas la cuerda con una madera local y una fibra o acompañas la revisión escuchando? · firma `6ad66325050cf56f`

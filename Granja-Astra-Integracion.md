@@ -161,7 +161,7 @@ en el tercero. Confluencia y el Borde permiten alternativas de combate, conserva
 
 ## Verificación y revisión del arte
 
-Resultados y límites de esta entrega: [ASTRA-VERIFICACION.json](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/b8b042fbcb28f34e8266edf00e3c3b136ed08831/juego/web/src/granja-v3/ASTRA-VERIFICACION.json).
+Resultados y límites de esta entrega: [ASTRA-VERIFICACION.json](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/b0bba912626713839b2a25bf57c276744b097834/juego/web/src/granja-v3/ASTRA-VERIFICACION.json).
 
 ```sh
 cd juego/web
@@ -187,4 +187,4 @@ Las pruebas del motor ahora comparten un grafo ESM por suite, sin URI base64 ani
 los catálogos. Se conservan las comprobaciones de los módulos anteriores.
 
 
-Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/b8b042fbcb28f34e8266edf00e3c3b136ed08831/juego/web/src/granja-v3/ASTRA-INTEGRACION.md). Esta página no certifica la versión de la APK instalada.
+Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/b0bba912626713839b2a25bf57c276744b097834/juego/web/src/granja-v3/ASTRA-INTEGRACION.md). Esta página no certifica la versión de la APK instalada.

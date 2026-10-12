@@ -59,3 +59,12 @@ Trabajo: cuentas. Renovación: 5 jornadas dormidas. Reserva un mineral y una mad
 Fauna: Aves de prisma. Zonas de canto y nidales sin trampas; plumas caídas con cupo, nunca capturar animales por un instrumento.
 
 Conservación silvestre, sin captura ni crianza forzada.
+
+
+Reunión disponible según sus condiciones: [Una mesa con lugar para todos](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Reunion-COM_iridalia_mesa).
+
+
+Reunión disponible según sus condiciones: [Antes de volver al trabajo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Reunion-COM_iridalia_clima).
+
+
+Reunión disponible según sus condiciones: [Cuidar después de inaugurar](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Reunion-COM_iridalia_cuidado).

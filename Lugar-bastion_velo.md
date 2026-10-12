@@ -59,3 +59,12 @@ Trabajo: soportes. Renovación: 5 jornadas dormidas. Reserva un mineral y una ma
 Fauna: Cuervos del perímetro. Atención fuera del sello con equipo autorizado. No soltar entidades ni usar animales para probar corrupción.
 
 Conservación silvestre, sin captura ni crianza forzada.
+
+
+Reunión disponible según sus condiciones: [Una mesa con lugar para todos](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Reunion-COM_bastion_velo_mesa).
+
+
+Reunión disponible según sus condiciones: [Antes de volver al trabajo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Reunion-COM_bastion_velo_clima).
+
+
+Reunión disponible según sus condiciones: [Cuidar después de inaugurar](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Reunion-COM_bastion_velo_cuidado).

@@ -120,3 +120,30 @@ Espacio: El ancla seguirá a mano sin presión de tiempo.
 
 
 [Índice de voces y producción](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voces-y-guiones)
+
+
+## Una mesa con lugar para todos · subtítulos nuevos sin toma
+
+`COM_travesia_mesa.01` · Nos reunimos para revisar las rutas públicas de la Travesía. No vamos a repartir tareas sin escuchar primero a quienes las sostienen. · firma `aee0a80aabe13e09`
+
+`COM_travesia_mesa.03` · Traer materiales ayuda, pero también ayuda señalar lo que todavía no sabemos hacer con seguridad. · firma `285dd6e31c5ed2dc`
+
+`COM_travesia_mesa.05` · No vamos a cambiar los cupos del lugar ni a pedirte que extraigas más. El acuerdo empieza por cuidar lo que ya usamos. · firma `e33634fbcc9fec15`
+
+
+## Antes de volver al trabajo · subtítulos nuevos sin toma
+
+`COM_travesia_clima.01` · El registro de la jornada anterior marcó tiempo difícil. Queremos revisar las rutas públicas de la Travesía antes de volver a la rutina. · firma `e2ea1b3a35ce0750`
+
+`COM_travesia_clima.03` · Escuchar una memoria no nos autoriza a divulgarla ni a decidir cómo debe terminar. Quien habla también puede detenerse. · firma `cf0d85167a1cdc86`
+
+`COM_travesia_clima.05` · Escuchar y dejar constancia también es una forma de ayudar. Ninguna respuesta obliga a alguien a exponerse. · firma `a30e1bba82204730`
+
+
+## Cuidar después de inaugurar · subtítulos nuevos sin toma
+
+`COM_travesia_cuidado.01` · El refugio de Grullas de umbral ya fue restaurado. Ahora falta conversar sobre cómo conservarlo sin volverlo una obligación ajena. · firma `d9ee30ddc9388907`
+
+`COM_travesia_cuidado.03` · Escuchar una memoria no nos autoriza a divulgarla ni a decidir cómo debe terminar. Quien habla también puede detenerse. · firma `cf0d85167a1cdc86`
+
+`COM_travesia_cuidado.05` · La revisión sigue necesitando materiales y jornadas como antes. Esta reunión no borra el cuidado ni acelera la crianza. · firma `fbce4e3a18738987`

@@ -96,3 +96,30 @@ Puerto: Exige permiso y combustible reales.
 
 
 [Índice de voces y producción](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voces-y-guiones)
+
+
+## Una mesa con lugar para todos · subtítulos nuevos sin toma
+
+`COM_vigia_nocturna_mesa.01` · Nos reunimos para revisar las señales y los relevos de observación. No vamos a repartir tareas sin escuchar primero a quienes las sostienen. · firma `eb1ffa7b15d53e91`
+
+`COM_vigia_nocturna_mesa.03` · Traer materiales ayuda, pero también ayuda señalar lo que todavía no sabemos hacer con seguridad. · firma `285dd6e31c5ed2dc`
+
+`COM_vigia_nocturna_mesa.05` · No vamos a cambiar los cupos del lugar ni a pedirte que extraigas más. El acuerdo empieza por cuidar lo que ya usamos. · firma `e33634fbcc9fec15`
+
+
+## Antes de volver al trabajo · subtítulos nuevos sin toma
+
+`COM_vigia_nocturna_clima.01` · El registro de la jornada anterior marcó tiempo difícil. Queremos revisar las señales y los relevos de observación antes de volver a la rutina. · firma `40fac2a7909d6219`
+
+`COM_vigia_nocturna_clima.03` · Observar en silencio también es trabajo. Un relevo a tiempo puede ser más útil que una noche entera de esfuerzo. · firma `74eda147244c04eb`
+
+`COM_vigia_nocturna_clima.05` · Escuchar y dejar constancia también es una forma de ayudar. Ninguna respuesta obliga a alguien a exponerse. · firma `a30e1bba82204730`
+
+
+## Cuidar después de inaugurar · subtítulos nuevos sin toma
+
+`COM_vigia_nocturna_cuidado.01` · El refugio de Zorros de módulo nocturno ya fue restaurado. Ahora falta conversar sobre cómo conservarlo sin volverlo una obligación ajena. · firma `5a51a66ca074aad6`
+
+`COM_vigia_nocturna_cuidado.03` · Observar en silencio también es trabajo. Un relevo a tiempo puede ser más útil que una noche entera de esfuerzo. · firma `74eda147244c04eb`
+
+`COM_vigia_nocturna_cuidado.05` · La revisión sigue necesitando materiales y jornadas como antes. Esta reunión no borra el cuidado ni acelera la crianza. · firma `fbce4e3a18738987`
