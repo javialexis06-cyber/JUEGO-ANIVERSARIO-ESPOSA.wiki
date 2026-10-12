@@ -1,6 +1,6 @@
 **Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
 
-La pestaña Campaña ofrece 217 contratos con 727 objetivos; los efectos especializados de premios y la alternativa final de combate siguen en desarrollo. [Contrato y pendientes actuales](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Astra-Integracion)
+La pestaña Campaña ofrece 217 contratos con 727 objetivos; los premios, actividades regionales y alternativas de combate están conectados; museo, logística ampliada y balance continúan en desarrollo. [Contrato y pendientes actuales](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Astra-Integracion)
 
 # La vida que no cabe en una vasija · campaña
 

@@ -51,3 +51,14 @@ El siguiente documento conserva la planificación original; el contrato anterior
 ## Recursos y motivos para regresar
 
 - [Piedralumbre](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Recursos-piedralumbre)
+
+
+## Actividades y conservación disponibles
+
+[Trabajo, costes, módulos y cuidados](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Regiones)
+
+Trabajo: soportes. Renovación: 2 jornadas dormidas. Reserva un mineral y una madera locales para su pieza de mantenimiento.
+
+Fauna: Topillos de piedra. Abrir pasos seguros lejos de las vetas; no usar animales como alarma desechable de derrumbes.
+
+Conservación silvestre, sin captura ni crianza forzada.

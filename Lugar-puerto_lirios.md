@@ -51,3 +51,14 @@ El siguiente documento conserva la planificación original; el contrato anterior
 ## Recursos y motivos para regresar
 
 - [Puerto de los Lirios](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Recursos-puerto_lirios)
+
+
+## Actividades y conservación disponibles
+
+[Trabajo, costes, módulos y cuidados](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Regiones)
+
+Trabajo: canales. Renovación: 3 jornadas dormidas. Reserva un mineral y una madera locales para su pieza de mantenimiento.
+
+Fauna: Nutrias de estuario. Restaurar refugios y observar a distancia. No capturar fauna silvestre por un objeto ni alimentar con basura.
+
+Conservación silvestre, sin captura ni crianza forzada.

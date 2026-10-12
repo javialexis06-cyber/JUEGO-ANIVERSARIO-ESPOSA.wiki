@@ -48,3 +48,14 @@ El siguiente documento conserva la planificación original; el contrato anterior
 ## Recursos y motivos para regresar
 
 - [Vigilia de Ceniza](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Recursos-vigilia)
+
+
+## Actividades y conservación disponibles
+
+[Trabajo, costes, módulos y cuidados](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Regiones)
+
+Trabajo: cuentas. Renovación: 3 jornadas dormidas. Reserva un mineral y una madera locales para su pieza de mantenimiento.
+
+Fauna: Búhos de campanario. Restaurar nidales fuera del humo y mantener rutas de descanso; no convertir sus plumas en impuesto ritual.
+
+Conservación silvestre, sin captura ni crianza forzada.

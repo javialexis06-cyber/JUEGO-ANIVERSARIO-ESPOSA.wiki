@@ -48,3 +48,14 @@ El siguiente documento conserva la planificación original; el contrato anterior
 ## Recursos y motivos para regresar
 
 - [Jardines del Eco](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Recursos-jardines_eco)
+
+
+## Actividades y conservación disponibles
+
+[Trabajo, costes, módulos y cuidados](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Regiones)
+
+Trabajo: canales. Renovación: 4 jornadas dormidas. Reserva un mineral y una madera locales para su pieza de mantenimiento.
+
+Fauna: Abejas de jardín. Colmenas voluntariamente atendidas, cupo de miel con reserva para la colonia; ninguna alma paga en productos.
+
+Colonia con permiso P12, ocho plazas, genotipos y cuidados reales dentro del módulo.

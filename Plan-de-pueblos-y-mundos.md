@@ -11,7 +11,7 @@ El 10 de octubre de 2026 se conectan 17 viviendas para los 24 vecinos: siete int
 
 Actualizado: 10 de octubre de 2026. Propuesta de **19 núcleos habitados, 142 interlocutores y 76 unidades de alojamiento**, además de cinco figuras narrativas. Una unidad puede ser casa, habitaciones de posada o módulo de base; no representa necesariamente una familia. Se trabaja sobre granja-v3 y guardado V5.
 
-[Listado completo con todos los nombres y oficios](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Catalogo-tecnico-del-reparto) · [Datos e IDs](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/5915a7f8d667f300ac845a6b32a64fbeb1017c76/juego/web/src/granja-v3/REPARTO-MUNDOS.json)
+[Listado completo con todos los nombres y oficios](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Catalogo-tecnico-del-reparto) · [Datos e IDs](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/28b9b3a97caa9c6cdbde18098789a2f72ac1ab35/juego/web/src/granja-v3/REPARTO-MUNDOS.json)
 
 ## Núcleos y población
 
@@ -544,4 +544,4 @@ Evento propuesto `capitulo_granja_completado` con `eventoId`, `npcId`, `capitulo
 142 interlocutores sin IDs o nombres repetidos; cinco figuras separadas; 24 IDs actuales preservados; 142 plazas de alojamiento asignadas una vez; 19 núcleos alcanzables en el grafo propuesto; los diez destinos de aventura actuales referenciados. Esto valida coherencia de planeación, no implementación, campaña completa o rendimiento en teléfonos físicos.
 
 
-Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/5915a7f8d667f300ac845a6b32a64fbeb1017c76/juego/web/src/granja-v3/PLAN-PUEBLOS-MUNDOS.md). Esta página no certifica la versión de la APK instalada.
+Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/28b9b3a97caa9c6cdbde18098789a2f72ac1ab35/juego/web/src/granja-v3/PLAN-PUEBLOS-MUNDOS.md). Esta página no certifica la versión de la APK instalada.

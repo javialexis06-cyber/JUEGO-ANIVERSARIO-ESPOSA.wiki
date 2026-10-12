@@ -51,3 +51,14 @@ El siguiente documento conserva la planificación original; el contrato anterior
 ## Recursos y motivos para regresar
 
 - [Nieveclara](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Recursos-nieveclara)
+
+
+## Actividades y conservación disponibles
+
+[Trabajo, costes, módulos y cuidados](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Regiones)
+
+Trabajo: termica. Renovación: 4 jornadas dormidas. Reserva un mineral y una madera locales para su pieza de mantenimiento.
+
+Fauna: Liebres de nieve. Corredores de desplazamiento, refugios sin cercos y atención en rescates supervisados.
+
+Conservación silvestre, sin captura ni crianza forzada.

@@ -45,3 +45,14 @@ El siguiente documento conserva la planificación original; el contrato anterior
 ## Recursos y motivos para regresar
 
 - [Cantera de Esmeralda](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Recursos-cantera_esmeralda)
+
+
+## Actividades y conservación disponibles
+
+[Trabajo, costes, módulos y cuidados](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Regiones)
+
+Trabajo: canales. Renovación: 5 jornadas dormidas. Reserva un mineral y una madera locales para su pieza de mantenimiento.
+
+Fauna: Caracoles de cúpula húmeda. Humedad y reserva de alimento; conchas vacías naturales pueden estudiarse sin matar fauna.
+
+Conservación silvestre, sin captura ni crianza forzada.

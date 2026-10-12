@@ -112,4 +112,4 @@ comprueba los 142 recuerdos posteriores, y verifica descubrimiento, fabricación
 Usa recursos, ubicaciones y capacidad preparados, y no certifica balance ni descubrimiento ordinarios.
 
 
-Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/5915a7f8d667f300ac845a6b32a64fbeb1017c76/juego/web/src/granja-v3/HISTORIA-INTEGRACION.md). Esta página no certifica la versión de la APK instalada.
+Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/28b9b3a97caa9c6cdbde18098789a2f72ac1ab35/juego/web/src/granja-v3/HISTORIA-INTEGRACION.md). Esta página no certifica la versión de la APK instalada.

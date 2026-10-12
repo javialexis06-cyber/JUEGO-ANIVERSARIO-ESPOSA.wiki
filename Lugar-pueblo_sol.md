@@ -78,3 +78,14 @@ El siguiente documento conserva la planificación original; el contrato anterior
 ## Recursos y motivos para regresar
 
 - [Pueblo del Sol](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Recursos-pueblo_sol)
+
+
+## Actividades y conservación disponibles
+
+[Trabajo, costes, módulos y cuidados](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Regiones)
+
+Trabajo: cuentas. Renovación: 2 jornadas dormidas. Reserva un mineral y una madera locales para su pieza de mantenimiento.
+
+Fauna: Gallinas de ribera. Cuidados de las especies existentes y observación en el canal; variantes futuras conservan las reglas de genética y bienestar.
+
+Conservación silvestre, sin captura ni crianza forzada.

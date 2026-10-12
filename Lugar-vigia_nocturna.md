@@ -45,3 +45,14 @@ El siguiente documento conserva la planificación original; el contrato anterior
 ## Recursos y motivos para regresar
 
 - [Vigía de Nocturna](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Recursos-vigia_nocturna)
+
+
+## Actividades y conservación disponibles
+
+[Trabajo, costes, módulos y cuidados](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Regiones)
+
+Trabajo: presion. Renovación: 4 jornadas dormidas. Reserva un mineral y una madera locales para su pieza de mantenimiento.
+
+Fauna: Zorros de módulo nocturno. Refugio con atención; observar rutas sin empujar animales a túneles para abrir el mapa.
+
+Conservación silvestre, sin captura ni crianza forzada.

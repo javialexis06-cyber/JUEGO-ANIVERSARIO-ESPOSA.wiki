@@ -17,7 +17,7 @@ Abre el menú y selecciona **Campaña**. Leer el expediente antiguo no completa 
 
 4. Cerrar el retorno falseado y conservar el retorno autorizado. Lugar: `confluencia_fuego`, puesto 0, -9.6.
 
-   Una solución de giros absolutos, de celda 1 a 9: 1, 1, 2, 0, 0, 0, 0, 0, 0. La celda 5 es el núcleo y permanece aislada.
+   Alternativa opcional: desactivar dos constructos en `confluencia_fuego` después de aceptar; regreso y solución técnica conservados. Una solución de giros absolutos, de celda 1 a 9: 1, 1, 2, 0, 0, 0, 0, 0, 0. La celda 5 es el núcleo y permanece aislada.
 
 
 Después de los objetivos, escuchar el giro, elegir el cierre y completar su escena. Reintentar conserva las reservas pagadas.

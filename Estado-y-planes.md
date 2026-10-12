@@ -15,7 +15,7 @@ La documentación distingue el juego existente de los diseños. El estado de una
 | Sala de Juegos | Seis familias de juegos para amigos | Mantener economías y contenido separados |
 | Granja | Motor V5 y módulos integrados parcialmente | Capacidades pendientes del plan del motor |
 | Cuadernos de mina K07 | Integrados: tres cuadernos, prospección y recetas alternativas | Ampliaciones del plan del motor |
-| Armas de granja | Espada, arco, bastón, cuatro invocaciones y cuatro arenas elementales de práctica; 14 destinos | Actividades regionales y jefes elementales propios |
+| Armas de granja | Espada, arco, bastón, cuatro invocaciones y cuatro arenas elementales con jefe propio en su tercer piso; 14 destinos | Museo, obras y balance |
 | Astra ampliada | 28 lugares, 27 rutas, 178 habitantes, 93 domicilios, recursos, 36 contratos principales y encargos de pueblos | vida social ampliada, actividades regionales adicionales y jefes propios |
 | Producción Astra | Catálogo de modelos, 2.750 líneas, 152 guiones y 23 briefs musicales; medios vacíos | Claude puede integrar arte, animaciones, voces y música usando Granja Astra Integracion |
 | Sótano de terror y teléfono de crímenes | Ideas iniciales | Diseñar; no existen campañas completas jugables ni guiones cerrados |

@@ -57,3 +57,14 @@ El siguiente documento conserva la planificación original; el contrato anterior
 ## Recursos y motivos para regresar
 
 - [Rosal Eterno](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Recursos-rosal_eterno)
+
+
+## Actividades y conservación disponibles
+
+[Trabajo, costes, módulos y cuidados](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Regiones)
+
+Trabajo: senderos. Renovación: 4 jornadas dormidas. Reserva un mineral y una madera locales para su pieza de mantenimiento.
+
+Fauna: Mariposas del recuerdo. Jardinería consentida y observación; sus habitantes no trabajan obligados ni se recolectan sus recuerdos.
+
+Conservación silvestre, sin captura ni crianza forzada.

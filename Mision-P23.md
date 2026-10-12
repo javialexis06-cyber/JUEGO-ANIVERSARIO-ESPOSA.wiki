@@ -20,7 +20,7 @@ Abre el menú y selecciona **Campaña**. Leer el expediente antiguo no completa 
 
 4. Sostener el relevo de presión y cerrar el conducto. Lugar: `borde_astra`, puesto 12, 22.
 
-   Orden: Mantener presión → Abrir retorno → Retirar operarios → Cerrar conducto.
+   Registro real después de aceptar: `jefe`, cantidad 1. Orden: Mantener presión → Abrir retorno → Retirar operarios → Cerrar conducto. Alternativa opcional: desactivar un mecanismo propio en `proyeccion_nath` después de aceptar; regreso y solución técnica conservados.
 
 
 Después de los objetivos, escuchar el giro, elegir el cierre y completar su escena. Reintentar conserva las reservas pagadas.

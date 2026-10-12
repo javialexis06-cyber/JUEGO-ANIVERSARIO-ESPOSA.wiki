@@ -213,4 +213,4 @@ cd juego/web && node scripts/optimizar-sangre.mjs        # SOLO='enemigos' o SOL
 los demás (a diferencia de `optimizar-modelos.mjs`).
 
 
-Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/5915a7f8d667f300ac845a6b32a64fbeb1017c76/docs/sistemas/sangre-figuras.md). Esta página no certifica la versión de la APK instalada.
+Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/28b9b3a97caa9c6cdbde18098789a2f72ac1ab35/docs/sistemas/sangre-figuras.md). Esta página no certifica la versión de la APK instalada.

@@ -45,3 +45,14 @@ El siguiente documento conserva la planificación original; el contrato anterior
 ## Recursos y motivos para regresar
 
 - [Refugio de los Hilos](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Recursos-refugio_hilos)
+
+
+## Actividades y conservación disponibles
+
+[Trabajo, costes, módulos y cuidados](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Regiones)
+
+Trabajo: cuentas. Renovación: 3 jornadas dormidas. Reserva un mineral y una madera locales para su pieza de mantenimiento.
+
+Fauna: Polillas de telar. Reducir lámparas dañinas y mantener plantas hospederas; seda solo de prácticas aceptadas, no extracción de criaturas.
+
+Conservación silvestre, sin captura ni crianza forzada.

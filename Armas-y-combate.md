@@ -1,4 +1,4 @@
-**Estado: armas integradas y cuatro arenas elementales de práctica; actividades regionales y jefes finales pendientes.**
+**Estado: armas integradas y cuatro arenas elementales con jefe propio en su tercer piso; actividades regionales y jefes finales pendientes.**
 
 # Armas, dominio y combate
 

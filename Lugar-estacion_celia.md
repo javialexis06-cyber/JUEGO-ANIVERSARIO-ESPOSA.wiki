@@ -51,3 +51,14 @@ El siguiente documento conserva la planificación original; el contrato anterior
 ## Recursos y motivos para regresar
 
 - [Estación sobre Celia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Recursos-estacion_celia)
+
+
+## Actividades y conservación disponibles
+
+[Trabajo, costes, módulos y cuidados](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Regiones)
+
+Trabajo: presion. Renovación: 4 jornadas dormidas. Reserva un mineral y una madera locales para su pieza de mantenimiento.
+
+Fauna: Geckos del módulo botánico. Hábitat cerrado supervisado, cupos de aire y agua; no soltar fauna al vacío ni crear comida de la nada.
+
+Colonia con permiso P16, ocho plazas, genotipos y cuidados reales dentro del módulo.
