@@ -162,7 +162,7 @@ no jefes finales ni pruebas de que la historia esté concluida.
 
 ## Verificación y revisión del arte
 
-Resultados y límites de esta entrega: [ASTRA-VERIFICACION.json](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/d1c16f05d668686a8edd04a833fe36fbc6d619da/juego/web/src/granja-v3/ASTRA-VERIFICACION.json).
+Resultados y límites de esta entrega: [ASTRA-VERIFICACION.json](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/0ed6b09fad3ba7b3ca476cb700fb8ec83face585/juego/web/src/granja-v3/ASTRA-VERIFICACION.json).
 
 ```sh
 cd juego/web
@@ -188,4 +188,4 @@ Las pruebas del motor ahora comparten un grafo ESM por suite, sin URI base64 ani
 los catálogos. Se conservan las comprobaciones de los módulos anteriores.
 
 
-Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/d1c16f05d668686a8edd04a833fe36fbc6d619da/juego/web/src/granja-v3/ASTRA-INTEGRACION.md). Esta página no certifica la versión de la APK instalada.
+Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/0ed6b09fad3ba7b3ca476cb700fb8ec83face585/juego/web/src/granja-v3/ASTRA-INTEGRACION.md). Esta página no certifica la versión de la APK instalada.

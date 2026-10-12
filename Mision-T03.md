@@ -1,6 +1,27 @@
 # T03 · La cría que no quiere hablar
 
-**Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
+**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+
+## Objetivos disponibles en el motor
+
+Abre el menú y selecciona **Campaña**. Leer el expediente antiguo no completa esta misión. [Guardado, pruebas y límites](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Campana-Integracion)
+
+1. Pedir permiso y escuchar la respuesta de cada participante. Lugar: `pueblo_sol`.
+
+   Escuchar: cuidadora (acepta), veterinaria (acepta); aplazar conserva una alternativa.
+
+2. Observar descanso ordinario con Mara Lugar: `pueblo_sol`, puesto 75.5, 23.4.
+3. Alimentar y acompañar a animales ordinarios distintos después de aceptar. Lugar: `granja`.
+4. Retirar visitantes y acordar una aparición discreta, sin comprar ni cruzar animales Lugar: `pueblo_sol`, puesto 75.5, 23.4.
+
+   Orden: Despejar visitantes → Mantener refugio y alimento → Ofrecer un contacto voluntario → Conservar descanso del animal.
+
+5. Comparar bienestar por reglas existentes y dejar contacto voluntario Lugar: `pueblo_sol`, puesto 75.5, 23.4.
+
+   Orden: Declarar la reserva y su uso → Conservar límites y derecho a disentir → Confirmar regreso y responsable de revisión → Registrar el acuerdo revisable.
+
+
+Después de los objetivos, escuchar el giro, elegir el cierre y completar su escena. Reintentar conserva las reservas pagadas.
 
 ## Cómo iniciar
 

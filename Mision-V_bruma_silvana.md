@@ -1,6 +1,19 @@
 # V_bruma_silvana · Las raíces de la discusión
 
-**Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
+**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+
+## Objetivos disponibles en el motor
+
+Conoce al personaje y escucha su primer recuerdo completo. Abre el menú y selecciona **Campaña**. Leer el expediente antiguo no completa esta misión. [Guardado, pruebas y límites](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Campana-Integracion)
+
+1. Leer actas de tala Lugar: `brumaverde`, puesto 0, -9.6.
+2. Medir ribera con Dalia Lugar: `brumaverde`, puesto 0, -9.6.
+3. Autorizar recuperación y madera de obra con límites Lugar: `brumaverde`, puesto 0, -9.6.
+
+   Orden: Leer la copia autorizada → Marcar discrepancia sin borrar original → Consultar atribución y permiso → Añadir corrección con fecha → Conservar versión anterior.
+
+
+Después de los objetivos, escuchar el giro, elegir el cierre y completar su escena. Reintentar conserva las reservas pagadas.
 
 ## Cómo iniciar
 

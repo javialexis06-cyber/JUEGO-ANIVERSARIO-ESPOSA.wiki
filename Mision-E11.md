@@ -1,6 +1,29 @@
 # E11 · Nudos que no atan
 
-**Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
+**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+
+## Objetivos disponibles en el motor
+
+Abre el menú y selecciona **Campaña**. Leer el expediente antiguo no completa esta misión. [Guardado, pruebas y límites](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Campana-Integracion)
+
+1. Pedir permiso y escuchar la respuesta de cada participante. Lugar: `refugio_hilos`.
+
+   Escuchar: hilos_asha (acepta), hilos_hector (acepta), hilos_tecla (acepta); aplazar conserva una alternativa.
+
+2. Usar cuerda de práctica distinta de anclas activas Los materiales se usan en el puesto del encuentro. Lugar: `refugio_hilos`, puesto 0, -9.6.
+
+   Preparar una vez: 1 `cuerda`.
+
+3. Dibujar figuras abiertas Lugar: `refugio_hilos`, puesto 0, -9.6.
+
+   Orden: Consultar alcance del encuentro → Preparar entrada segura → Ensayar primera parte → Ofrecer pausa o retiro → Confirmar regreso.
+
+4. Guardar juego sin confundirlo con equipo de retorno Lugar: `refugio_hilos`, puesto 0, -9.6.
+
+   Orden: Confirmar permisos vigentes → Ofrecer participación sin obligación → Recoger piezas de visita → Conservar paso y salida.
+
+
+Después de los objetivos, escuchar el giro, elegir el cierre y completar su escena. Reintentar conserva las reservas pagadas.
 
 ## Cómo iniciar
 

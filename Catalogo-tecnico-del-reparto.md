@@ -13,7 +13,7 @@ Actualizado: 10 de octubre de 2026. **142 habitantes y aliados + cinco figuras d
 
 Este listado cierra el reparto propuesto de la campaña de granja, reinos y Astra. Los nombres nuevos son revisables; ampliar el reparto en el futuro requiere actualizar este registro y sus totales. Los minijuegos independientes de Claude quedan fuera de este cómputo.
 
-[Plan de todos los pueblos y rutas](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Plan-de-pueblos-y-mundos) · [Registro para integración](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/d1c16f05d668686a8edd04a833fe36fbc6d619da/juego/web/src/granja-v3/REPARTO-MUNDOS.json) · [Estado del pueblo jugable](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Pueblo)
+[Plan de todos los pueblos y rutas](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Plan-de-pueblos-y-mundos) · [Registro para integración](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/0ed6b09fad3ba7b3ca476cb700fb8ec83face585/juego/web/src/granja-v3/REPARTO-MUNDOS.json) · [Estado del pueblo jugable](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Pueblo)
 
 ## Distribución
 
@@ -358,4 +358,4 @@ Los alojamientos compartidos son una propuesta de organización. No afirman matr
 Los logros de crianza necesitan nacimiento y registro de genes, hábitat y cuidado; comprar un adulto no completa esas cadenas. Los objetos especiales de la casa los decide Claude: se emite un evento único por capítulo, sin escoger aquí muebles o poderes concretos.
 
 
-Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/d1c16f05d668686a8edd04a833fe36fbc6d619da/juego/web/src/granja-v3/REPARTO-COMPLETO.md). Esta página no certifica la versión de la APK instalada.
+Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/0ed6b09fad3ba7b3ca476cb700fb8ec83face585/juego/web/src/granja-v3/REPARTO-COMPLETO.md). Esta página no certifica la versión de la APK instalada.

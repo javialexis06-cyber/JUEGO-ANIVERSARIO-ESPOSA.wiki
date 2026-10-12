@@ -1,6 +1,27 @@
 # T06 · La lluvia que no nos deben
 
-**Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
+**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+
+## Objetivos disponibles en el motor
+
+Abre el menú y selecciona **Campaña**. Leer el expediente antiguo no completa esta misión. [Guardado, pruebas y límites](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Campana-Integracion)
+
+1. Pedir permiso y escuchar la respuesta de cada participante. Lugar: `ambarina`.
+
+   Escuchar: ambar_zora (acepta), ambar_alina (acepta); aplazar conserva una alternativa.
+
+2. Medir reserva de cultivo con una prueba local autorizada Lugar: `ambarina`, puesto 0, -9.6.
+3. Sembrar, regar y cosechar cultivos ordinarios propios, conservando especie y procedencia. Lugar: `granja`.
+4. Comparar intervención enorme de agua con ajuste viable y sus compensaciones Lugar: `ambarina`, puesto 0, -9.6.
+
+   Conclusión comprobada: Ajustar riego con demanda y reserva explícitas.
+
+5. Acordar riego limitado o cultivo adaptado con necesidades reales Lugar: `ambarina`, puesto 0, -9.6.
+
+   Orden: Declarar la reserva y su uso → Conservar límites y derecho a disentir → Confirmar regreso y responsable de revisión → Registrar el acuerdo revisable.
+
+
+Después de los objetivos, escuchar el giro, elegir el cierre y completar su escena. Reintentar conserva las reservas pagadas.
 
 ## Cómo iniciar
 

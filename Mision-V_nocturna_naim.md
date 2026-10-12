@@ -1,6 +1,26 @@
 # V_nocturna_naim · Lo que no debo anotar
 
-**Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
+**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+
+## Objetivos disponibles en el motor
+
+Conoce al personaje y escucha su primer recuerdo completo. Abre el menú y selecciona **Campaña**. Leer el expediente antiguo no completa esta misión. [Guardado, pruebas y límites](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Campana-Integracion)
+
+1. Revisar permisos de observación Lugar: `vigia_nocturna`, puesto 0, -9.6.
+2. Pedir permiso y escuchar la respuesta de cada participante. Lugar: `vigia_nocturna`.
+
+   Escuchar: nocturna_naim (acepta); aplazar conserva una alternativa.
+
+3. Separar medición territorial de relato personal Lugar: `vigia_nocturna`, puesto 0, -9.6.
+
+   Orden: Consultar el alcance: Separar medición territorial de relato personal → Separar lo comprobado de lo supuesto → Confirmar permiso y alternativa de retirada → Registrar origen y límite del trabajo.
+
+4. Destruir copia no autorizada y conservar solo dato permitido Lugar: `vigia_nocturna`, puesto 0, -9.6.
+
+   Orden: Leer la copia autorizada → Marcar discrepancia sin borrar original → Consultar atribución y permiso → Añadir corrección con fecha → Conservar versión anterior.
+
+
+Después de los objetivos, escuchar el giro, elegir el cierre y completar su escena. Reintentar conserva las reservas pagadas.
 
 ## Cómo iniciar
 

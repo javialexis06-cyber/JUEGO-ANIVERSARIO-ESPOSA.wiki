@@ -1,6 +1,6 @@
 # Personajes de Astra
 
-142 habitantes presentes con domicilio y biografía: 24 originales y 118 residentes nuevos. Los 142 recuerdos iniciales se pueden escuchar; las misiones personales y sus conversaciones posteriores siguen pendientes. Seis figuras cósmicas y tres protagonistas/antagonistas adicionales conservan sus guiones.
+142 habitantes presentes con domicilio y biografía: 24 originales y 118 residentes nuevos. Las 142 misiones personales y sus recuerdos posteriores se conectan al diario Campaña; los efectos especializados de premios y las consecuencias sociales ampliadas siguen en desarrollo. Seis figuras cósmicas y tres protagonistas/antagonistas adicionales conservan sus guiones.
 
 ## [Pueblo del Sol](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Lugar-pueblo_sol)
 

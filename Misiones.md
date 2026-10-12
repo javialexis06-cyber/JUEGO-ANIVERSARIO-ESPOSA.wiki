@@ -8,7 +8,7 @@
 
 ## Astra: adaptación parcial
 
-La pestaña Campaña ofrece 36 contratos jugables y 110 objetivos de P01–P24 y F01–F12. Incluye cultivos y cuidados reales, circuitos, laberinto, reservas y consentimientos. Los expedientes antiguos conservan su propio progreso y no completan el diario nuevo. F12 tiene solución técnica; su alternativa final de combate se desarrolla en el bloque regional. Quedan 181 historias adicionales por activar: 142 personales, 12 secretos originales, 19 encuentros y 8 arcos secundarios elementales. Los efectos de los 217 premios narrativos también siguen pendientes. T08 añade un secreto contado dentro de los ocho arcos.
+La pestaña Campaña ofrece 36 contratos jugables y 110 objetivos de P01–P24 y F01–F12. Incluye cultivos y cuidados reales, circuitos, laberinto, reservas y consentimientos. Los expedientes antiguos conservan su propio progreso y no completan el diario nuevo. F12 tiene solución técnica; su alternativa final de combate se desarrolla en el bloque regional. Las 181 historias adicionales tienen contratos jugables: 142 personales, 12 secretos originales, 19 encuentros y 8 arcos secundarios elementales. Hay 13 historias con pistas públicas, incluyendo T08. Completar una personal abre su recuerdo posterior. Los efectos de los 217 premios narrativos también siguen pendientes. T08 añade un secreto contado dentro de los ocho arcos.
 
 - [Misiones-Principales](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Misiones-Principales)
 - [Misiones-Personales](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Misiones-Personales)

@@ -1,6 +1,29 @@
 # V_lirios_belen · La red que deja pasar
 
-**Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
+**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+
+## Objetivos disponibles en el motor
+
+Conoce al personaje y escucha su primer recuerdo completo. Abre el menú y selecciona **Campaña**. Leer el expediente antiguo no completa esta misión. [Guardado, pruebas y límites](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Campana-Integracion)
+
+1. Reparar una red sin consumir peces Los materiales se incorporan al trabajo local una sola vez. Lugar: `puerto_lirios`, puesto 0, -9.6.
+
+   Preparar una vez: 2 `fibra`, 1 `madera`.
+
+2. Comparar tamaño con fichas de especies Lugar: `puerto_lirios`, puesto 0, -9.6.
+
+   Conclusión comprobada: Conservar origen, permiso y discrepancias sin agregar una certeza que las fuentes no prueban.
+
+3. Probar en captura reglamentaria y documentar devolución Obtén una captura con la acción real de pesca; el juvenil se devuelve en el ensayo, sin venderlo. Lugar: `puerto_lirios`.
+
+   Registro real después de aceptar: `pescar`, cantidad 1.
+
+4. Devolver un ejemplar capturado en la actividad a su tramo autorizado del lago; no se vende. Lugar: `lago`.
+
+   Devuelve desde el lago un pez que capturaste durante esta misión y todavía conservas; la acción lo retira de la mochila.
+
+
+Después de los objetivos, escuchar el giro, elegir el cierre y completar su escena. Reintentar conserva las reservas pagadas.
 
 ## Cómo iniciar
 

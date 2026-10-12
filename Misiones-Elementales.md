@@ -1,6 +1,6 @@
 # Arcos secundarios de Fuatia
 
-**Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
+Contratos jugables en Campaña; efectos especializados de premios pendientes.
 
 8 misiones. Cada enlace contiene condiciones, recorrido, guion y recompensa.
 

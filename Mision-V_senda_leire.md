@@ -1,6 +1,25 @@
 # V_senda_leire · La silla antes de la prueba
 
-**Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
+**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+
+## Objetivos disponibles en el motor
+
+Conoce al personaje y escucha su primer recuerdo completo. Abre el menú y selecciona **Campaña**. Leer el expediente antiguo no completa esta misión. [Guardado, pruebas y límites](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Campana-Integracion)
+
+1. Preparar espacio de descanso Los materiales se incorporan al trabajo local una sola vez. Lugar: `travesia`, puesto 0, -9.6.
+
+   Preparar una vez: 2 `fibra`, 1 `madera`.
+
+2. Pedir permiso y escuchar la respuesta de cada participante. Lugar: `travesia`.
+
+   Escuchar: senda_leire (acepta); aplazar conserva una alternativa.
+
+3. Retirar instrucciones no solicitadas y ofrecer retorno Lugar: `travesia`, puesto 0, -9.6.
+
+   Orden: Consultar el alcance: Retirar instrucciones no solicitadas y ofrecer retorno → Separar lo comprobado de lo supuesto → Confirmar permiso y alternativa de retirada → Registrar origen y límite del trabajo.
+
+
+Después de los objetivos, escuchar el giro, elegir el cierre y completar su escena. Reintentar conserva las reservas pagadas.
 
 ## Cómo iniciar
 

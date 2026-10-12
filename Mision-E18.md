@@ -1,6 +1,33 @@
 # E18 · La sombra de una conversación
 
-**Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
+**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+
+## Objetivos disponibles en el motor
+
+Abre el menú y selecciona **Campaña**. Leer el expediente antiguo no completa esta misión. [Guardado, pruebas y límites](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Campana-Integracion)
+
+1. Pedir permiso y escuchar la respuesta de cada participante. Lugar: `ambarina`.
+
+   Escuchar: ambar_zora (acepta), ambar_alina (acepta), ambar_baltasar (acepta); aplazar conserva una alternativa.
+
+2. Contar agua y asientos de encuentro Prepara las raciones con una receta ordinaria de pan. Lugar: `ambarina`.
+
+   Registro real después de aceptar: `fabricar_pan`, cantidad 2.
+
+3. Contar agua y asientos de encuentro Los materiales se usan en el puesto del encuentro. Lugar: `ambarina`, puesto 0, -9.6.
+
+   Preparar una vez: 2 `pan`.
+
+4. Preparar té con ingredientes disponibles Lugar: `ambarina`, puesto 0, -9.6.
+
+   Orden: Consultar alcance del encuentro → Preparar entrada segura → Ensayar primera parte → Ofrecer pausa o retiro → Confirmar regreso.
+
+5. Conversar en sombra y registrar gasto sin auditoría de afectos Lugar: `ambarina`, puesto 0, -9.6.
+
+   Orden: Confirmar permisos vigentes → Ofrecer participación sin obligación → Recoger piezas de visita → Conservar paso y salida.
+
+
+Después de los objetivos, escuchar el giro, elegir el cierre y completar su escena. Reintentar conserva las reservas pagadas.
 
 ## Cómo iniciar
 

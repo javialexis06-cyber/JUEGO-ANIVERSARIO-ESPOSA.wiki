@@ -1,6 +1,30 @@
 # T07 · Un calor que puede compartirse
 
-**Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
+**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+
+## Objetivos disponibles en el motor
+
+Abre el menú y selecciona **Campaña**. Leer el expediente antiguo no completa esta misión. [Guardado, pruebas y límites](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Campana-Integracion)
+
+1. Pedir permiso y escuchar la respuesta de cada participante. Lugar: `confluencia_fuego`.
+
+   Escuchar: brasa_rufina (acepta), brasa_nadia (acepta); aplazar conserva una alternativa.
+
+2. Consultar usos de calor de baños, horno y refugio Lugar: `confluencia_fuego`, puesto 0, -9.6.
+3. Construir un intercambiador definido con componentes recuperables Lugar: `confluencia_fuego`, puesto 0, -9.6.
+
+   Preparar una vez: 2 `confluencia_fuego_mineral`, 1 `confluencia_fuego_madera`.
+
+4. Aislar el intercambiador y conservar retorno y parada. Lugar: `confluencia_fuego`, puesto 0, -9.6.
+
+   Una solución de giros absolutos, de celda 1 a 9: 1, 1, 2, 0, 0, 0, 0, 0, 0. La celda 5 es el núcleo y permanece aislada.
+
+5. Ensayar parada y turnos con una reserva que no use criaturas como combustible Lugar: `confluencia_fuego`, puesto 0, -9.6.
+
+   Orden: Declarar la reserva y su uso → Conservar límites y derecho a disentir → Confirmar regreso y responsable de revisión → Registrar el acuerdo revisable.
+
+
+Después de los objetivos, escuchar el giro, elegir el cierre y completar su escena. Reintentar conserva las reservas pagadas.
 
 ## Cómo iniciar
 

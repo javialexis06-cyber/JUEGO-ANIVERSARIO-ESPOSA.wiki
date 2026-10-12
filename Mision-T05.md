@@ -1,6 +1,26 @@
 # T05 · La cuenta de los días castigados
 
-**Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
+**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+
+## Objetivos disponibles en el motor
+
+Abre el menú y selecciona **Campaña**. Leer el expediente antiguo no completa esta misión. [Guardado, pruebas y límites](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Campana-Integracion)
+
+1. Pedir permiso y escuchar la respuesta de cada participante. Lugar: `brasaviva`.
+
+   Escuchar: brasa_ramiro (acepta), brasa_sol (acepta); aplazar conserva una alternativa.
+
+2. Consultar retirada segura de un lote y obligaciones confirmadas Lugar: `brasaviva`, puesto 0, -9.6.
+3. Identificar qué pérdida protege todavía el entorno y cuál prolonga la sanción Lugar: `brasaviva`, puesto 0, -9.6.
+
+   Conclusión comprobada: La responsabilidad y el suministro pueden revisarse sin exigir perdón.
+
+4. Proponer revisión con responsable y derecho a mantener disenso Lugar: `brasaviva`, puesto 0, -9.6.
+
+   Orden: Declarar la reserva y su uso → Conservar límites y derecho a disentir → Confirmar regreso y responsable de revisión → Registrar el acuerdo revisable.
+
+
+Después de los objetivos, escuchar el giro, elegir el cierre y completar su escena. Reintentar conserva las reservas pagadas.
 
 ## Cómo iniciar
 

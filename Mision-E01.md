@@ -1,6 +1,33 @@
 # E01 · La olla y el baile
 
-**Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
+**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+
+## Objetivos disponibles en el motor
+
+Abre el menú y selecciona **Campaña**. Leer el expediente antiguo no completa esta misión. [Guardado, pruebas y límites](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Campana-Integracion)
+
+1. Pedir permiso y escuchar la respuesta de cada participante. Lugar: `pueblo_sol`.
+
+   Escuchar: cocinero (acepta), posadera (acepta), musica (acepta); aplazar conserva una alternativa.
+
+2. Preparar cuatro porciones con receta normal y cupos Prepara las raciones con una receta ordinaria de pan. Lugar: `pueblo_sol`.
+
+   Registro real después de aceptar: `fabricar_pan`, cantidad 4.
+
+3. Preparar cuatro porciones con receta normal y cupos Los materiales se usan en el puesto del encuentro. Lugar: `pueblo_sol`, puesto 75.5, 23.4.
+
+   Preparar una vez: 4 `pan`.
+
+4. Ensayar música y paso sentado o de pie Lugar: `pueblo_sol`, puesto 75.5, 23.4.
+
+   Orden: Consultar alcance del encuentro → Preparar entrada segura → Ensayar primera parte → Ofrecer pausa o retiro → Confirmar regreso.
+
+5. Reunir vecinos en cena breve sin obligar a actuar Lugar: `pueblo_sol`, puesto 75.5, 23.4.
+
+   Orden: Confirmar permisos vigentes → Ofrecer participación sin obligación → Recoger piezas de visita → Conservar paso y salida.
+
+
+Después de los objetivos, escuchar el giro, elegir el cierre y completar su escena. Reintentar conserva las reservas pagadas.
 
 ## Cómo iniciar
 

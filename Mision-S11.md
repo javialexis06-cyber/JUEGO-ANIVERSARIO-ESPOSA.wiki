@@ -1,6 +1,26 @@
 # S11 · La parcela que nadie compró
 
-**Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
+**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+
+## Objetivos disponibles en el motor
+
+Encuentra dos pistas públicas antes de iniciar; el archivo no concede ese descubrimiento. Abre el menú y selecciona **Campaña**. Leer el expediente antiguo no completa esta misión. [Guardado, pruebas y límites](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Campana-Integracion)
+
+1. Comparar tres decisiones de no cultivar Lugar: `brumaverde`, puesto 0, -9.6.
+2. Pedir permiso y escuchar la respuesta de cada participante. Lugar: `brumaverde`.
+
+   Escuchar: bruma_ada (acepta), iris_yuna (acepta), esmeralda_duna (acepta); aplazar conserva una alternativa.
+
+3. Restituir el material de ensayo contabilizado. Lugar: `brumaverde`, puesto 0, -9.6.
+
+   Preparar una vez: 2 `madera`, 1 `piedra`.
+
+4. Reservar parcela de observación sin convertirla en fuente automática Lugar: `brumaverde`, puesto 0, -9.6.
+
+   Orden: Revisar qué parte fue autorizada → Mantener datos privados fuera del acta → Conservar origen y responsabilidad → Aceptar conversación o privacidad.
+
+
+Después de los objetivos, escuchar el giro, elegir el cierre y completar su escena. Reintentar conserva las reservas pagadas.
 
 ## Cómo iniciar
 

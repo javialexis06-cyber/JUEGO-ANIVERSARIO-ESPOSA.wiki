@@ -1,6 +1,22 @@
 # S05 · La caja que evitó un duelo
 
-**Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
+**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+
+## Objetivos disponibles en el motor
+
+Encuentra dos pistas públicas antes de iniciar; el archivo no concede ese descubrimiento. Abre el menú y selecciona **Campaña**. Leer el expediente antiguo no completa esta misión. [Guardado, pruebas y límites](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Campana-Integracion)
+
+1. Reconstruir cronología sin decidir causa por una sola pista Lugar: `pueblo_sol`, puesto 75.5, 23.4.
+2. Pedir permiso y escuchar la respuesta de cada participante. Lugar: `pueblo_sol`.
+
+   Escuchar: herrero (acepta), piedra_gonzalo (acepta), veterano (acepta); aplazar conserva una alternativa.
+
+3. Adjuntar prueba a investigación y rectificar acusación Lugar: `pueblo_sol`, puesto 75.5, 23.4.
+
+   Orden: Revisar qué parte fue autorizada → Mantener datos privados fuera del acta → Conservar origen y responsabilidad → Aceptar conversación o privacidad.
+
+
+Después de los objetivos, escuchar el giro, elegir el cierre y completar su escena. Reintentar conserva las reservas pagadas.
 
 ## Cómo iniciar
 

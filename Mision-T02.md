@@ -1,6 +1,30 @@
 # T02 · El pez no es una ofrenda
 
-**Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
+**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+
+## Objetivos disponibles en el motor
+
+Abre el menú y selecciona **Campaña**. Leer el expediente antiguo no completa esta misión. [Guardado, pruebas y límites](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Campana-Integracion)
+
+1. Pedir permiso y escuchar la respuesta de cada participante. Lugar: `puerto_lirios`.
+
+   Escuchar: pescadora (acepta), lirios_maite (acepta); aplazar conserva una alternativa.
+
+2. Observar altar público y reserva de juveniles Lugar: `puerto_lirios`, puesto 0, -9.6.
+3. Ofrecer un gesto de limpieza con materiales reales en vez de capturar crías Lugar: `puerto_lirios`, puesto 0, -9.6.
+
+   Preparar una vez: 2 `fibra`, 1 `madera`.
+
+4. Observar la reserva de fauna del muelle sin capturar juveniles. Lugar: `puerto_lirios`.
+
+   Registro real después de aceptar: `observacion:puerto_lirios_fauna`, cantidad 1.
+
+5. Registrar cuota de acceso y devolución sin decidir devoción de otros Lugar: `puerto_lirios`, puesto 0, -9.6.
+
+   Orden: Declarar la reserva y su uso → Conservar límites y derecho a disentir → Confirmar regreso y responsable de revisión → Registrar el acuerdo revisable.
+
+
+Después de los objetivos, escuchar el giro, elegir el cierre y completar su escena. Reintentar conserva las reservas pagadas.
 
 ## Cómo iniciar
 

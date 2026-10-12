@@ -1,6 +1,25 @@
 # V_veterano · La firma debajo de la orden
 
-**Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
+**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+
+## Objetivos disponibles en el motor
+
+Conoce al personaje y escucha su primer recuerdo completo. Abre el menú y selecciona **Campaña**. Leer el expediente antiguo no completa esta misión. [Guardado, pruebas y límites](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Campana-Integracion)
+
+1. Reconstruir secuencia de tres documentos Lugar: `pueblo_sol`, puesto 75.5, 23.4.
+
+   Conclusión comprobada: Conservar origen, permiso y discrepancias sin agregar una certeza que las fuentes no prueban.
+
+2. Pedir permiso y escuchar la respuesta de cada participante. Lugar: `pueblo_sol`.
+
+   Escuchar: piedra_gonzalo (acepta); aplazar conserva una alternativa.
+
+3. Publicar informe con medidas, compensación y relevo Lugar: `pueblo_sol`, puesto 75.5, 23.4.
+
+   Orden: Declarar cobertura del puesto → Preparar reserva y salida → Confirmar relevo autorizado → Retirar al operario con el puesto cubierto → Conservar informe de seguridad.
+
+
+Después de los objetivos, escuchar el giro, elegir el cierre y completar su escena. Reintentar conserva las reservas pagadas.
 
 ## Cómo iniciar
 

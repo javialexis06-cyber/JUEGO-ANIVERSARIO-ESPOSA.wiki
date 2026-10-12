@@ -1,6 +1,25 @@
 # V_verdia_sarai · La capa que no borra
 
-**Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
+**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+
+## Objetivos disponibles en el motor
+
+Conoce al personaje y escucha su primer recuerdo completo. Abre el menú y selecciona **Campaña**. Leer el expediente antiguo no completa esta misión. [Guardado, pruebas y límites](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Campana-Integracion)
+
+1. Pedir permiso y escuchar la respuesta de cada participante. Lugar: `rosal_eterno`.
+
+   Escuchar: verdia_sarai (acepta); aplazar conserva una alternativa.
+
+2. Preparar pigmento autorizado sin extraer memoria Los materiales se incorporan al trabajo local una sola vez. Lugar: `rosal_eterno`, puesto 0, -9.6.
+
+   Preparar una vez: 2 `fibra`, 1 `madera`.
+
+3. Pintar corrección visible y registrar quién puede retirarla Lugar: `rosal_eterno`, puesto 0, -9.6.
+
+   Orden: Leer la copia autorizada → Marcar discrepancia sin borrar original → Consultar atribución y permiso → Añadir corrección con fecha → Conservar versión anterior.
+
+
+Después de los objetivos, escuchar el giro, elegir el cierre y completar su escena. Reintentar conserva las reservas pagadas.
 
 ## Cómo iniciar
 

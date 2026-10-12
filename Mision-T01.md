@@ -1,6 +1,30 @@
 # T01 · Un árbol también sostiene una casa
 
-**Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
+**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+
+## Objetivos disponibles en el motor
+
+Abre el menú y selecciona **Campaña**. Leer el expediente antiguo no completa esta misión. [Guardado, pruebas y límites](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Campana-Integracion)
+
+1. Pedir permiso y escuchar la respuesta de cada participante. Lugar: `brumaverde`.
+
+   Escuchar: guardabosques (acepta), bruma_roque (acepta); aplazar conserva una alternativa.
+
+2. Consultar permiso de madera y necesidad de rampa Lugar: `brumaverde`, puesto 0, -9.6.
+3. Preparar el soporte de la rampa sin retirar un núcleo. Lugar: `brumaverde`, puesto 0, -9.6.
+
+   Preparar una vez: 2 `madera`, 2 `piedra`.
+
+4. Probar el retorno del soporte y su reserva de reparación. Lugar: `brumaverde`, puesto 0, -9.6.
+
+   Una solución de giros absolutos, de celda 1 a 9: 1, 1, 2, 0, 0, 0, 0, 0, 0. La celda 5 es el núcleo y permanece aislada.
+
+5. Acordar extracción o reutilización con costo y recuperación visibles Lugar: `brumaverde`, puesto 0, -9.6.
+
+   Orden: Declarar la reserva y su uso → Conservar límites y derecho a disentir → Confirmar regreso y responsable de revisión → Registrar el acuerdo revisable.
+
+
+Después de los objetivos, escuchar el giro, elegir el cierre y completar su escena. Reintentar conserva las reservas pagadas.
 
 ## Cómo iniciar
 

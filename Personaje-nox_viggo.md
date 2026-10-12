@@ -1,6 +1,6 @@
 # Viggo
 
-**Estado: presencia, domicilio y recuerdo inicial integrados; misión personal, conversación posterior y consecuencias pendientes.**
+**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; los efectos especializados del premio y las consecuencias ampliadas siguen en desarrollo.**
 
 ID estable: `nox_viggo`. Naturaleza: `persona_viva`.
 

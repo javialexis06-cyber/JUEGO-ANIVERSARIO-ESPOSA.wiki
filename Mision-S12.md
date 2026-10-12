@@ -1,6 +1,18 @@
 # S12 · El margen de la última página
 
-**Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
+**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+
+## Objetivos disponibles en el motor
+
+Encuentra dos pistas públicas antes de iniciar; el archivo no concede ese descubrimiento. Abre el menú y selecciona **Campaña**. Leer el expediente antiguo no completa esta misión. [Guardado, pruebas y límites](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Campana-Integracion)
+
+1. Releer final sin repetir sus premios Lugar: `pueblo_sol`, puesto 75.5, 23.4.
+2. Escoger una pregunta del mundo o escribir una nota local. No se publica el texto. Lugar: `pueblo_sol`, puesto 75.5, 23.4.
+
+   Escribe hasta 500 caracteres o elige la frase preescrita; el contenido queda solo en tu partida.
+
+
+Después de los objetivos, escuchar el giro, elegir el cierre y completar su escena. Reintentar conserva las reservas pagadas.
 
 ## Cómo iniciar
 

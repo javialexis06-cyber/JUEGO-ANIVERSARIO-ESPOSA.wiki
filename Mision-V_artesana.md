@@ -1,6 +1,25 @@
 # V_artesana · La costura que se puede abrir
 
-**Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
+**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+
+## Objetivos disponibles en el motor
+
+Conoce al personaje y escucha su primer recuerdo completo. Abre el menú y selecciona **Campaña**. Leer el expediente antiguo no completa esta misión. [Guardado, pruebas y límites](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Campana-Integracion)
+
+1. Reunir tela ya producida y revisar prenda con permiso Lugar: `pueblo_sol`, puesto 75.5, 23.4.
+
+   Orden: Consultar el alcance: Reunir tela ya producida y revisar prenda con permiso → Separar lo comprobado de lo supuesto → Confirmar permiso y alternativa de retirada → Registrar origen y límite del trabajo.
+
+2. Probar dos cierres accesibles sin fabricar duplicados Lugar: `pueblo_sol`, puesto 75.5, 23.4.
+
+   Orden: Consultar el alcance: Probar dos cierres accesibles sin fabricar duplicados → Separar lo comprobado de lo supuesto → Confirmar permiso y alternativa de retirada → Registrar origen y límite del trabajo.
+
+3. Entregar patrón y tarifa de reparación transparente Lugar: `pueblo_sol`, puesto 75.5, 23.4.
+
+   Orden: Consultar el alcance: Entregar patrón y tarifa de reparación transparente → Separar lo comprobado de lo supuesto → Confirmar permiso y alternativa de retirada → Registrar origen y límite del trabajo.
+
+
+Después de los objetivos, escuchar el giro, elegir el cierre y completar su escena. Reintentar conserva las reservas pagadas.
 
 ## Cómo iniciar
 

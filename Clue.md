@@ -143,4 +143,4 @@ Difícil: también saca lo que implica que el otro no pueda desmentir.
   `scripts/probar-mesa-linea.mjs clue` (en línea, los dos celulares llegan al mismo estado).
 
 
-Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/d1c16f05d668686a8edd04a833fe36fbc6d619da/docs/sistemas/clue.md). Esta página no certifica la versión de la APK instalada.
+Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/0ed6b09fad3ba7b3ca476cb700fb8ec83face585/docs/sistemas/clue.md). Esta página no certifica la versión de la APK instalada.

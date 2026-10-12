@@ -1,6 +1,22 @@
 # V_exploradora · Dos caminos que sirven
 
-**Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
+**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+
+## Objetivos disponibles en el motor
+
+Conoce al personaje y escucha su primer recuerdo completo. Abre el menú y selecciona **Campaña**. Leer el expediente antiguo no completa esta misión. [Guardado, pruebas y límites](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Campana-Integracion)
+
+1. Recorrer dos rutas autorizadas y anotar obstáculos Lugar: `pueblo_sol`, puesto 75.5, 23.4.
+
+   Orden: Leer la copia autorizada → Marcar discrepancia sin borrar original → Consultar atribución y permiso → Añadir corrección con fecha → Conservar versión anterior.
+
+2. Consultar a residente y contrastar desgaste Lugar: `pueblo_sol`, puesto 75.5, 23.4.
+3. Publicar opción rápida y opción protegida sin declarar una universal Lugar: `pueblo_sol`, puesto 75.5, 23.4.
+
+   Orden: Consultar el alcance: Publicar opción rápida y opción protegida sin declarar una universal → Separar lo comprobado de lo supuesto → Confirmar permiso y alternativa de retirada → Registrar origen y límite del trabajo.
+
+
+Después de los objetivos, escuchar el giro, elegir el cierre y completar su escena. Reintentar conserva las reservas pagadas.
 
 ## Cómo iniciar
 

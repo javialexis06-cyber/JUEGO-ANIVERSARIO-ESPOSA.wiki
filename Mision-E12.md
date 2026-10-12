@@ -1,6 +1,29 @@
 # E12 · El relevo y la comedia
 
-**Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
+**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+
+## Objetivos disponibles en el motor
+
+Abre el menú y selecciona **Campaña**. Leer el expediente antiguo no completa esta misión. [Guardado, pruebas y límites](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Campana-Integracion)
+
+1. Pedir permiso y escuchar la respuesta de cada participante. Lugar: `bastion_velo`.
+
+   Escuchar: nox_dorian (acepta), nox_salma (acepta), nox_viggo (acepta); aplazar conserva una alternativa.
+
+2. Confirmar cobertura de guardia sin abandonar protocolo Los materiales se usan en el puesto del encuentro. Lugar: `bastion_velo`, puesto 0, -9.6.
+
+   Preparar una vez: 2 `madera`, 1 `fibra`.
+
+3. Preparar sala del perímetro con capacidad Lugar: `bastion_velo`, puesto 0, -9.6.
+
+   Orden: Consultar alcance del encuentro → Preparar entrada segura → Ensayar primera parte → Ofrecer pausa o retiro → Confirmar regreso.
+
+4. Leer comedia autorizada sin acercarse a celdas Lugar: `bastion_velo`, puesto 0, -9.6.
+
+   Orden: Confirmar permisos vigentes → Ofrecer participación sin obligación → Recoger piezas de visita → Conservar paso y salida.
+
+
+Después de los objetivos, escuchar el giro, elegir el cierre y completar su escena. Reintentar conserva las reservas pagadas.
 
 ## Cómo iniciar
 

@@ -42,7 +42,7 @@ El monte que rodea cada zona (robles, pinos, helechos, matas, hongos y troncos c
 
 El cargador `src/granja-v2/biblioteca.ts` y los modelos de `public/modelos/granja-v2/` son dependencias visuales. Los antiguos motores y demos no se publican. No hay nuevas dependencias runtime. Las pruebas se ejecutan con `npm run probar:granja`; al integrar también se revisan `npm run build` y `npm run build:amigos` y el flujo de casa/retorno.
 
-El reparto de trabajo solicitado por Él está en [`../en-obra/granja-coordinacion.md`](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/d1c16f05d668686a8edd04a833fe36fbc6d619da/docs/en-obra/granja-coordinacion.md): motor, historia y sistemas en el frente de granja; gráficos, personajes y presentación a cargo de Claude. Cada avance probado se sube al repositorio.
+El reparto de trabajo solicitado por Él está en [`../en-obra/granja-coordinacion.md`](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/0ed6b09fad3ba7b3ca476cb700fb8ec83face585/docs/en-obra/granja-coordinacion.md): motor, historia y sistemas en el frente de granja; gráficos, personajes y presentación a cargo de Claude. Cada avance probado se sube al repositorio.
 
 
-Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/d1c16f05d668686a8edd04a833fe36fbc6d619da/docs/sistemas/granja.md). Esta página no certifica la versión de la APK instalada.
+Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/0ed6b09fad3ba7b3ca476cb700fb8ec83face585/docs/sistemas/granja.md). Esta página no certifica la versión de la APK instalada.

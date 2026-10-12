@@ -1,6 +1,25 @@
 # V_senda_mateo · El puente que siempre vuelve
 
-**Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
+**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+
+## Objetivos disponibles en el motor
+
+Conoce al personaje y escucha su primer recuerdo completo. Abre el menú y selecciona **Campaña**. Leer el expediente antiguo no completa esta misión. [Guardado, pruebas y límites](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Campana-Integracion)
+
+1. Comparar referencias físicas de dos extremos Lugar: `travesia`, puesto 0, -9.6.
+
+   Conclusión comprobada: Conservar origen, permiso y discrepancias sin agregar una certeza que las fuentes no prueban.
+
+2. Recorrer prueba con ancla y salida segura Lugar: `travesia`, puesto 0, -9.6.
+
+   Orden: Declarar cobertura del puesto → Preparar reserva y salida → Confirmar relevo autorizado → Retirar al operario con el puesto cubierto → Conservar informe de seguridad.
+
+3. Desmontar tramo ilusorio y publicar evidencia Lugar: `travesia`, puesto 0, -9.6.
+
+   Orden: Consultar el alcance: Desmontar tramo ilusorio y publicar evidencia → Separar lo comprobado de lo supuesto → Confirmar permiso y alternativa de retirada → Registrar origen y límite del trabajo.
+
+
+Después de los objetivos, escuchar el giro, elegir el cierre y completar su escena. Reintentar conserva las reservas pagadas.
 
 ## Cómo iniciar
 

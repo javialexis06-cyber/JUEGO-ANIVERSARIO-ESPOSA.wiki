@@ -1,6 +1,26 @@
 # T08 · Quien guardó una piedra sin altar
 
-**Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
+**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+
+## Objetivos disponibles en el motor
+
+Encuentra dos pistas públicas antes de iniciar; el archivo no concede ese descubrimiento. Abre el menú y selecciona **Campaña**. Leer el expediente antiguo no completa esta misión. [Guardado, pruebas y límites](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Campana-Integracion)
+
+1. Pedir permiso y escuchar la respuesta de cada participante. Lugar: `pueblo_sol`.
+
+   Escuchar: archivero (acepta), bruma_benicio (acepta); aplazar conserva una alternativa.
+
+2. Reunir dos pistas públicas autorizadas de una tradición familiar Lugar: `pueblo_sol`, puesto 75.5, 23.4.
+3. Contrastar nota completa sin invadir una vivienda Lugar: `pueblo_sol`, puesto 75.5, 23.4.
+
+   Conclusión comprobada: Consultar solo la versión autorizada.
+
+4. Escuchar una variante del relato con permiso o conservar privacidad con cierre equivalente Lugar: `pueblo_sol`, puesto 75.5, 23.4.
+
+   Orden: Declarar la reserva y su uso → Conservar límites y derecho a disentir → Confirmar regreso y responsable de revisión → Registrar el acuerdo revisable.
+
+
+Después de los objetivos, escuchar el giro, elegir el cierre y completar su escena. Reintentar conserva las reservas pagadas.
 
 ## Cómo iniciar
 

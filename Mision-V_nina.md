@@ -1,6 +1,27 @@
 # V_nina · La maceta de los intentos
 
-**Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
+**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+
+## Objetivos disponibles en el motor
+
+Conoce al personaje y escucha su primer recuerdo completo. Abre el menú y selecciona **Campaña**. Leer el expediente antiguo no completa esta misión. [Guardado, pruebas y límites](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Campana-Integracion)
+
+1. Pedir permiso y escuchar la respuesta de cada participante. Lugar: `pueblo_sol`.
+
+   Escuchar: maestra (acepta); aplazar conserva una alternativa.
+
+2. Con Alma, comparar maceta seca y sana Lugar: `pueblo_sol`, puesto 75.5, 23.4.
+3. Preparar sustrato seguro sin herramientas peligrosas Lugar: `pueblo_sol`, puesto 75.5, 23.4.
+
+   Preparar una vez: 1 `fertilizante`.
+
+4. Sembrar, regar y cosechar cultivos ordinarios propios, conservando especie y procedencia. Lugar: `granja`.
+5. Dibujar crecimiento tras dormir y anotar una pregunta Lugar: `pueblo_sol`, puesto 75.5, 23.4.
+
+   Orden: Leer el recibo del cultivo → Dibujar sin arrancar la planta → Anotar una pregunta → Conservar el cuaderno con Alma.
+
+
+Después de los objetivos, escuchar el giro, elegir el cierre y completar su escena. Reintentar conserva las reservas pagadas.
 
 ## Cómo iniciar
 

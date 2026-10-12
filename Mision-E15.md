@@ -1,6 +1,29 @@
 # E15 · Cuentos del lado oscuro
 
-**Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
+**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+
+## Objetivos disponibles en el motor
+
+Abre el menú y selecciona **Campaña**. Leer el expediente antiguo no completa esta misión. [Guardado, pruebas y límites](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Campana-Integracion)
+
+1. Pedir permiso y escuchar la respuesta de cada participante. Lugar: `vigia_nocturna`.
+
+   Escuchar: nocturna_matea (acepta), nocturna_elvira (acepta), nocturna_gaspar (acepta); aplazar conserva una alternativa.
+
+2. Reunir relatos declarados como ficción Los materiales se usan en el puesto del encuentro. Lugar: `vigia_nocturna`, puesto 0, -9.6.
+
+   Preparar una vez: 1 `antorcha`.
+
+3. Preparar luz de lectura sin afectar plantas Lugar: `vigia_nocturna`, puesto 0, -9.6.
+
+   Orden: Consultar alcance del encuentro → Preparar entrada segura → Ensayar primera parte → Ofrecer pausa o retiro → Confirmar regreso.
+
+4. Leer dos historias y guardar instrumentos Lugar: `vigia_nocturna`, puesto 0, -9.6.
+
+   Orden: Confirmar permisos vigentes → Ofrecer participación sin obligación → Recoger piezas de visita → Conservar paso y salida.
+
+
+Después de los objetivos, escuchar el giro, elegir el cierre y completar su escena. Reintentar conserva las reservas pagadas.
 
 ## Cómo iniciar
 

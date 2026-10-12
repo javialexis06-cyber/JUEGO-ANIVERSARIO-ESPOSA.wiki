@@ -1,6 +1,25 @@
 # V_hilos_hector · El ancla que otra mano entiende
 
-**Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
+**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+
+## Objetivos disponibles en el motor
+
+Conoce al personaje y escucha su primer recuerdo completo. Abre el menú y selecciona **Campaña**. Leer el expediente antiguo no completa esta misión. [Guardado, pruebas y límites](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Campana-Integracion)
+
+1. Desmontar ancla de prueba no activa Lugar: `refugio_hilos`, puesto 0, -9.6.
+
+   Orden: Consultar el alcance: Desmontar ancla de prueba no activa → Separar lo comprobado de lo supuesto → Confirmar permiso y alternativa de retirada → Registrar origen y límite del trabajo.
+
+2. Reemplazar pieza con costo estándar Los materiales se incorporan al trabajo local una sola vez. Lugar: `refugio_hilos`, puesto 0, -9.6.
+
+   Preparar una vez: 2 `madera`, 1 `piedra`.
+
+3. Enseñar armado a segundo adulto y verificar salida Lugar: `refugio_hilos`, puesto 0, -9.6.
+
+   Orden: Consultar el alcance: Enseñar armado a segundo adulto y verificar salida → Separar lo comprobado de lo supuesto → Confirmar permiso y alternativa de retirada → Registrar origen y límite del trabajo.
+
+
+Después de los objetivos, escuchar el giro, elegir el cierre y completar su escena. Reintentar conserva las reservas pagadas.
 
 ## Cómo iniciar
 

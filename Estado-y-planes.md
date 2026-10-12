@@ -16,7 +16,7 @@ La documentación distingue el juego existente de los diseños. El estado de una
 | Granja | Motor V5 y módulos integrados parcialmente | Capacidades pendientes del plan del motor |
 | Cuadernos de mina K07 | Integrados: tres cuadernos, prospección y recetas alternativas | Ampliaciones del plan del motor |
 | Armas de granja | Espada, arco, bastón, cuatro invocaciones y cuatro arenas elementales de práctica; 14 destinos | Actividades regionales y jefes elementales propios |
-| Astra ampliada | 28 lugares, 27 rutas, 178 habitantes, 93 domicilios, recursos, 36 contratos principales y encargos de pueblos | 181 historias originales adicionales, efectos de 217 premios, vida social ampliada y jefes propios |
+| Astra ampliada | 28 lugares, 27 rutas, 178 habitantes, 93 domicilios, recursos, 36 contratos principales y encargos de pueblos | efectos de 217 premios, vida social ampliada y jefes propios |
 | Producción Astra | Catálogo de modelos, 2.750 líneas, 152 guiones y 23 briefs musicales; medios vacíos | Claude puede integrar arte, animaciones, voces y música usando Granja Astra Integracion |
 | Sótano de terror y teléfono de crímenes | Ideas iniciales | Diseñar; no existen campañas completas jugables ni guiones cerrados |
 

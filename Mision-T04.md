@@ -1,6 +1,30 @@
 # T04 · Una marca no es una orden
 
-**Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
+**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+
+## Objetivos disponibles en el motor
+
+Abre el menú y selecciona **Campaña**. Leer el expediente antiguo no completa esta misión. [Guardado, pruebas y límites](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Campana-Integracion)
+
+1. Pedir permiso y escuchar la respuesta de cada participante. Lugar: `confluencia_aire`.
+
+   Escuchar: piedra_hugo (acepta), nox_tamara (acepta); aplazar conserva una alternativa.
+
+2. Comparar tres señales de retorno por texto y forma Lugar: `confluencia_aire`, puesto 0, -9.6.
+3. Ajustar aviso redundante con componentes autorizados Lugar: `confluencia_aire`, puesto 0, -9.6.
+
+   Preparar una vez: 1 `confluencia_aire_mineral`, 1 `confluencia_aire_madera`.
+
+4. Probar lectura sin sonido y sin dependencia exclusiva de color Lugar: `confluencia_aire`, puesto 0, -9.6.
+
+   Conclusión comprobada: A y C conservan texto y forma concordantes.
+
+5. Probar lectura sin sonido y sin dependencia exclusiva de color Lugar: `confluencia_aire`, puesto 0, -9.6.
+
+   Orden: Declarar la reserva y su uso → Conservar límites y derecho a disentir → Confirmar regreso y responsable de revisión → Registrar el acuerdo revisable.
+
+
+Después de los objetivos, escuchar el giro, elegir el cierre y completar su escena. Reintentar conserva las reservas pagadas.
 
 ## Cómo iniciar
 

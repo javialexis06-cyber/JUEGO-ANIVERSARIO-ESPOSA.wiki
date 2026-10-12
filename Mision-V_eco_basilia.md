@@ -1,6 +1,25 @@
 # V_eco_basilia · La ofrenda que puede ser nada
 
-**Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
+**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+
+## Objetivos disponibles en el motor
+
+Conoce al personaje y escucha su primer recuerdo completo. Abre el menú y selecciona **Campaña**. Leer el expediente antiguo no completa esta misión. [Guardado, pruebas y límites](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Campana-Integracion)
+
+1. Comparar costos de rito Lugar: `jardines_eco`, puesto 0, -9.6.
+
+   Conclusión comprobada: El segundo cuenta la reserva como entrega.
+
+2. Preparar vela o símbolo sin consumo obligatorio Los materiales se incorporan al trabajo local una sola vez. Lugar: `jardines_eco`, puesto 0, -9.6.
+
+   Preparar una vez: 2 `fibra`, 1 `madera`.
+
+3. Publicar opciones con silencio y ausencia válidos Lugar: `jardines_eco`, puesto 0, -9.6.
+
+   Orden: Entrada autorizada → Pulso A → Pausa visible → Pulso B → Salida voluntaria.
+
+
+Después de los objetivos, escuchar el giro, elegir el cierre y completar su escena. Reintentar conserva las reservas pagadas.
 
 ## Cómo iniciar
 

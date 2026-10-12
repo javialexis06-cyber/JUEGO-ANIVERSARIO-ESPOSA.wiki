@@ -1,6 +1,29 @@
 # E19 · El cristal que desafina a propósito
 
-**Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
+**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+
+## Objetivos disponibles en el motor
+
+Abre el menú y selecciona **Campaña**. Leer el expediente antiguo no completa esta misión. [Guardado, pruebas y límites](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Campana-Integracion)
+
+1. Pedir permiso y escuchar la respuesta de cada participante. Lugar: `iridalia`.
+
+   Escuchar: iris_orin (acepta), iris_calista (acepta), iris_liora (acepta); aplazar conserva una alternativa.
+
+2. Usar instrumento existente sin retirar cristal Los materiales se usan en el puesto del encuentro. Lugar: `iridalia`, puesto 0, -9.6.
+
+   Preparar una vez: 1 `cuerda`.
+
+3. Ensayar ritmo con pausas y volumen autorizado Lugar: `iridalia`, puesto 0, -9.6.
+
+   Orden: Consultar alcance del encuentro → Preparar entrada segura → Ensayar primera parte → Ofrecer pausa o retiro → Confirmar regreso.
+
+4. Celebrar encuentro con salida de fauna y visitantes separada Lugar: `iridalia`, puesto 0, -9.6.
+
+   Orden: Confirmar permisos vigentes → Ofrecer participación sin obligación → Recoger piezas de visita → Conservar paso y salida.
+
+
+Después de los objetivos, escuchar el giro, elegir el cierre y completar su escena. Reintentar conserva las reservas pagadas.
 
 ## Cómo iniciar
 

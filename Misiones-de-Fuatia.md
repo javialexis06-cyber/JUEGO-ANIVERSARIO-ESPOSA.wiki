@@ -1,6 +1,6 @@
 **Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
 
-La pestaña Campaña ofrece 36 contratos con 110 objetivos; los efectos especializados de premios y la alternativa final de combate siguen en desarrollo. [Contrato y pendientes actuales](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Astra-Integracion)
+La pestaña Campaña ofrece 217 contratos con 727 objetivos; los efectos especializados de premios y la alternativa final de combate siguen en desarrollo. [Contrato y pendientes actuales](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Astra-Integracion)
 
 # Misiones secundarias de Fuatia
 

@@ -1,6 +1,26 @@
 # V_pescadora · La captura que vuelve
 
-**Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
+**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+
+## Objetivos disponibles en el motor
+
+Conoce al personaje y escucha su primer recuerdo completo. Abre el menú y selecciona **Campaña**. Leer el expediente antiguo no completa esta misión. [Guardado, pruebas y límites](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Campana-Integracion)
+
+1. Observar dos puntos en horas agrícolas válidas Lugar: `pueblo_sol`, puesto 75.5, 23.4.
+2. Capturar con acción real y devolver ejemplar juvenil Obtén una captura con la acción real de pesca; el juvenil se devuelve en el ensayo, sin venderlo. Lugar: `pueblo_sol`.
+
+   Registro real después de aceptar: `pescar`, cantidad 1.
+
+3. Devolver un ejemplar capturado en la actividad a su tramo autorizado del lago; no se vende. Lugar: `lago`.
+
+   Devuelve desde el lago un pez que capturaste durante esta misión y todavía conservas; la acción lo retira de la mochila.
+
+4. Publicar calendario de presión y rutas alternativas Lugar: `pueblo_sol`, puesto 75.5, 23.4.
+
+   Orden: Declarar cobertura del puesto → Preparar reserva y salida → Confirmar relevo autorizado → Retirar al operario con el puesto cubierto → Conservar informe de seguridad.
+
+
+Después de los objetivos, escuchar el giro, elegir el cierre y completar su escena. Reintentar conserva las reservas pagadas.
 
 ## Cómo iniciar
 

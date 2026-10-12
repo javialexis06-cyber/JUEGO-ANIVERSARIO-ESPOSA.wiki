@@ -1,6 +1,22 @@
 # V_esmeralda_duna · El verde que no pertenece aquí
 
-**Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
+**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+
+## Objetivos disponibles en el motor
+
+Conoce al personaje y escucha su primer recuerdo completo. Abre el menú y selecciona **Campaña**. Leer el expediente antiguo no completa esta misión. [Guardado, pruebas y límites](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Campana-Integracion)
+
+1. Examinar recinto cerrado Lugar: `cantera_esmeralda`, puesto 0, -9.6.
+2. Retirar muestra incompatible con protocolo Lugar: `cantera_esmeralda`, puesto 0, -9.6.
+
+   Orden: Consultar el alcance: Retirar muestra incompatible con protocolo → Separar lo comprobado de lo supuesto → Confirmar permiso y alternativa de retirada → Registrar origen y límite del trabajo.
+
+3. Ensayar restauración local y publicar límite Lugar: `cantera_esmeralda`, puesto 0, -9.6.
+
+   Orden: Consultar el alcance: Ensayar restauración local y publicar límite → Separar lo comprobado de lo supuesto → Confirmar permiso y alternativa de retirada → Registrar origen y límite del trabajo.
+
+
+Después de los objetivos, escuchar el giro, elegir el cierre y completar su escena. Reintentar conserva las reservas pagadas.
 
 ## Cómo iniciar
 

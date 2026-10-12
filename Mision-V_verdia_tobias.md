@@ -1,6 +1,22 @@
 # V_verdia_tobias · La colección que sigue nadando
 
-**Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
+**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
+
+## Objetivos disponibles en el motor
+
+Conoce al personaje y escucha su primer recuerdo completo. Abre el menú y selecciona **Campaña**. Leer el expediente antiguo no completa esta misión. [Guardado, pruebas y límites](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Campana-Integracion)
+
+1. Observar tres sombras acuáticas Lugar: `rosal_eterno`, puesto 0, -9.6.
+2. Dibujar sin capturar Lugar: `rosal_eterno`, puesto 0, -9.6.
+
+   Orden: Consultar el alcance: Dibujar sin capturar → Separar lo comprobado de lo supuesto → Confirmar permiso y alternativa de retirada → Registrar origen y límite del trabajo.
+
+3. Publicar registro con ubicación general y protección Lugar: `rosal_eterno`, puesto 0, -9.6.
+
+   Orden: Consultar el alcance: Publicar registro con ubicación general y protección → Separar lo comprobado de lo supuesto → Confirmar permiso y alternativa de retirada → Registrar origen y límite del trabajo.
+
+
+Después de los objetivos, escuchar el giro, elegir el cierre y completar su escena. Reintentar conserva las reservas pagadas.
 
 ## Cómo iniciar
 
