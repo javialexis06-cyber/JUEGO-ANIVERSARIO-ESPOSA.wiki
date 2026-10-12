@@ -9,6 +9,9 @@ Incorpora los planos y voces recientes de Claude, 178 residentes y 93 domicilios
 pueblos y el diario de 36 contratos principales con 110 objetivos. Las cifras y ubicaciones de la
 base descrita más abajo son históricas: consultar los planos y el contrato vigente para producción.
 El motor completo sigue en desarrollo; los siete bloques autorizados se comprueban por separado.
+El bloque comunitario está en [COMUNIDAD-INTEGRACION.md](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Comunidad): ocho pesquerías,
+seis artefactos, 26 colecciones, conectores físicos, exportación opcional, terminales con carga pagada,
+cuatro obras, pedidos semanales y cuadernos. Queda el recorrido ordinario y el balance del bloque 7.
 
 Actualización: 11 de octubre de 2026. Fuente activa: esta carpeta. Se conserva el guardado V5; `astra`
 es un bloque aditivo versionado, sin sustituir inventario, calendario, relaciones anteriores ni genomas.
@@ -158,7 +161,7 @@ en el tercero. Confluencia y el Borde permiten alternativas de combate, conserva
 
 ## Verificación y revisión del arte
 
-Resultados y límites de esta entrega: [ASTRA-VERIFICACION.json](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/28b9b3a97caa9c6cdbde18098789a2f72ac1ab35/juego/web/src/granja-v3/ASTRA-VERIFICACION.json).
+Resultados y límites de esta entrega: [ASTRA-VERIFICACION.json](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/b60c39ccf20ecf383c921b2be7c067a40d06fb3c/juego/web/src/granja-v3/ASTRA-VERIFICACION.json).
 
 ```sh
 cd juego/web
@@ -184,4 +187,4 @@ Las pruebas del motor ahora comparten un grafo ESM por suite, sin URI base64 ani
 los catálogos. Se conservan las comprobaciones de los módulos anteriores.
 
 
-Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/28b9b3a97caa9c6cdbde18098789a2f72ac1ab35/juego/web/src/granja-v3/ASTRA-INTEGRACION.md). Esta página no certifica la versión de la APK instalada.
+Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/b60c39ccf20ecf383c921b2be7c067a40d06fb3c/juego/web/src/granja-v3/ASTRA-INTEGRACION.md). Esta página no certifica la versión de la APK instalada.

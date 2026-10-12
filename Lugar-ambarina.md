@@ -59,3 +59,10 @@ Trabajo: canales. Renovación: 5 jornadas dormidas. Reserva un mineral y una mad
 Fauna: Antílopes de sal. Restaurar bebederos y rutas; el rendimiento no se paga cazando a los guardianes del agua.
 
 Conservación silvestre, sin captura ni crianza forzada.
+
+
+## Pesca y pedidos
+
+[Caña, trampas, museo y carga](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Comunidad)
+
+Puesto acuícola en −24, 22: Gobio de Ámbar. Cebo: `pez_cebo`. Horario: 5–20 h. El pedido local se renueva cada siete jornadas dormidas.

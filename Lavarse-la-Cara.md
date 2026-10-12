@@ -368,4 +368,4 @@ mouse); en el navegador, `?botlavado` pone el bot a jugar y `window.__lavado.act
 
 
 
-Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/28b9b3a97caa9c6cdbde18098789a2f72ac1ab35/docs/sistemas/nuestro-hogar.md). Esta página no certifica la versión de la APK instalada.
+Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/b60c39ccf20ecf383c921b2be7c067a40d06fb3c/docs/sistemas/nuestro-hogar.md). Esta página no certifica la versión de la APK instalada.

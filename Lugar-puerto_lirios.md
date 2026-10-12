@@ -62,3 +62,10 @@ Trabajo: canales. Renovación: 3 jornadas dormidas. Reserva un mineral y una mad
 Fauna: Nutrias de estuario. Restaurar refugios y observar a distancia. No capturar fauna silvestre por un objeto ni alimentar con basura.
 
 Conservación silvestre, sin captura ni crianza forzada.
+
+
+## Pesca y pedidos
+
+[Caña, trampas, museo y carga](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Comunidad)
+
+Puesto acuícola en −24, 22: Lisa de los lirios. Cebo: `lombriz`. Horario: 6–20 h. El pedido local se renueva cada siete jornadas dormidas.

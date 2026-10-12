@@ -628,4 +628,4 @@ blancas para teñirlas.
 La guía de las figuras (piezas, materiales, alias y cómo regenerarlas) está en [`sangre-figuras.md`](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Sangre-Figuras).
 
 
-Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/28b9b3a97caa9c6cdbde18098789a2f72ac1ab35/docs/sistemas/sangre-y-ceniza.md). Esta página no certifica la versión de la APK instalada.
+Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/b60c39ccf20ecf383c921b2be7c067a40d06fb3c/docs/sistemas/sangre-y-ceniza.md). Esta página no certifica la versión de la APK instalada.

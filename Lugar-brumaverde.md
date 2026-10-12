@@ -62,3 +62,10 @@ Trabajo: senderos. Renovación: 3 jornadas dormidas. Reserva un mineral y una ma
 Fauna: Ciervos de bruma. Pasillos de paso y registro de crías; el beneficio es información de senderos, no domesticar todo el bosque.
 
 Conservación silvestre, sin captura ni crianza forzada.
+
+
+## Pesca y pedidos
+
+[Caña, trampas, museo y carga](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Comunidad)
+
+Puesto acuícola en −24, 22: Barbo de la bruma. Cebo: `lombriz`. Horario: 5–18 h. El pedido local se renueva cada siete jornadas dormidas.

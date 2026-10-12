@@ -56,3 +56,10 @@ Trabajo: presion. Renovación: 4 jornadas dormidas. Reserva un mineral y una mad
 Fauna: Escarabajos polinizadores de cápsula. Cúpula con refugios y cupo de polinización; productos permanecen ligados a cuidados, no a esperar fuera del juego.
 
 Colonia con permiso P17, ocho plazas, genotipos y cuidados reales dentro del módulo.
+
+
+## Pesca y pedidos
+
+[Caña, trampas, museo y carga](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Comunidad)
+
+Puesto acuícola en −24, 22: Carpín del vivero cerrado. Cebo: `lombriz`. Horario: 0–24 h. El pedido local se renueva cada siete jornadas dormidas.

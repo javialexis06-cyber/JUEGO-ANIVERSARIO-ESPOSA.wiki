@@ -126,4 +126,4 @@ Parchís clásico adaptado a dos: cada uno juega un color (esquinas opuestas) co
 - IA: igual que con un color; «Sin piedad» juega como «Normal» (ya piensa la jugada de sus dos dados).
 
 
-Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/28b9b3a97caa9c6cdbde18098789a2f72ac1ab35/docs/sistemas/juegos-mesa.md). Esta página no certifica la versión de la APK instalada.
+Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/b60c39ccf20ecf383c921b2be7c067a40d06fb3c/docs/sistemas/juegos-mesa.md). Esta página no certifica la versión de la APK instalada.

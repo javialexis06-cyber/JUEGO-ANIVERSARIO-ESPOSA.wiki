@@ -62,3 +62,10 @@ Trabajo: soportes. Renovación: 2 jornadas dormidas. Reserva un mineral y una ma
 Fauna: Topillos de piedra. Abrir pasos seguros lejos de las vetas; no usar animales como alarma desechable de derrumbes.
 
 Conservación silvestre, sin captura ni crianza forzada.
+
+
+## Pesca y pedidos
+
+[Caña, trampas, museo y carga](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Comunidad)
+
+Puesto acuícola en −24, 22: Locha del estanque tibio. Cebo: `lombriz`. Horario: 6–22 h. El pedido local se renueva cada siete jornadas dormidas.

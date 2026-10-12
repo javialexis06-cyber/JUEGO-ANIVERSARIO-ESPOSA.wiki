@@ -62,3 +62,10 @@ Trabajo: presion. Renovación: 4 jornadas dormidas. Reserva un mineral y una mad
 Fauna: Geckos del módulo botánico. Hábitat cerrado supervisado, cupos de aire y agua; no soltar fauna al vacío ni crear comida de la nada.
 
 Colonia con permiso P16, ocho plazas, genotipos y cuidados reales dentro del módulo.
+
+
+## Pesca y pedidos
+
+[Caña, trampas, museo y carga](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Comunidad)
+
+Puesto acuícola en −24, 22: Siluro del módulo acuícola. Cebo: `pez_cebo`. Horario: 0–24 h. El pedido local se renueva cada siete jornadas dormidas.

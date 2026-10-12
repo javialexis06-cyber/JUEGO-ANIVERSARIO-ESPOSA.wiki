@@ -112,4 +112,4 @@ voces en los globitos y sin videos con IA.
 En total son 50 escenas; todas juntas cuestan 1555 monedas.
 
 
-Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/28b9b3a97caa9c6cdbde18098789a2f72ac1ab35/docs/en-obra/escenas-premium.md). Esta página no certifica la versión de la APK instalada.
+Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/b60c39ccf20ecf383c921b2be7c067a40d06fb3c/docs/en-obra/escenas-premium.md). Esta página no certifica la versión de la APK instalada.
