@@ -1,6 +1,6 @@
 # Ramiro
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `brasa_ramiro`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ La Custodia se presentaba como refugio. Los primeros recibos eran correctos; des
 ## Lo que cambia y lo que todavía pesa
 
 Entregar facturas en su misión arriesga al negocio y a la confianza de trabajadores. No puede resarcirlo fabricando una pieza bella ni exigir absolución por confesar. Participa en retirada segura, documenta compradores y propone contratos diferentes. El vidrio no es corrupto por naturaleza; el uso y el encubrimiento requieren respuesta. Sol le recuerda que ambos admiran cosas útiles sin deberles fidelidad a quienes las compran.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 

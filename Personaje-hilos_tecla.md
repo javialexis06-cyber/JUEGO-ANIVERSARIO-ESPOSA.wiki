@@ -1,6 +1,6 @@
 # Tecla
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `hilos_tecla`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Rechazó un testimonio que no encajaba. Elián seguía atrapado y Tecla medía v
 ## Lo que cambia y lo que todavía pesa
 
 Su misión reconoce al testigo como fuente, prueba regreso independiente y deja incertidumbre legible. La crítica a Vael no funciona como excusa para esconder cuánto se parecían sus métodos en una decisión concreta. Tecla es analista viva y no el alma que debe reparar la falta de Elián. Puede acompañar salida sin conceder perdón ni diseñar cómo tendría que sentirse al conseguirla. Su trabajo resulta más difícil y más abierto, no sencillamente menos preciso.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 
@@ -82,6 +84,7 @@ Ayuda a Fuatia a leer las compensaciones falsas de Vael y no le propone medir al
 - [P22 · La vasija abierta](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-P22)
 - [S07 · Una llave para volver tarde](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-S07)
 - [E11 · Nudos que no atan](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E11)
+- [E_refugio_hilos_2 · La canción que se repite](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_refugio_hilos_2)
 
 ## Relaciones y secretos
 

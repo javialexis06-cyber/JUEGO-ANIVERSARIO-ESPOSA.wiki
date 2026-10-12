@@ -1,6 +1,6 @@
 # Héctor
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `hilos_hector`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Un equipo quedó esperando su vuelta con el objeto intacto. Héctor defendió qu
 ## Lo que cambia y lo que todavía pesa
 
 La misión ofrece módulos, prueba y manual legible con insumos equivalentes. Héctor no regala todo trabajo ni fabrica retornos ilimitados: comparte conocimiento necesario y puede cobrar mantenimiento real. Sigue vivo y sus anclas requieren permisos, reservas y equipo; una copia de plano no abre todo Senda por sí misma.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 
@@ -79,6 +81,7 @@ Fuatia puede sostener balance y Héctor teme que un sistema dependa de invocarla
 ## Otras historias en las que participa
 
 - [E11 · Nudos que no atan](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E11)
+- [E_refugio_hilos_1 · La lupa de todos](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_refugio_hilos_1)
 
 ## Relaciones y secretos
 

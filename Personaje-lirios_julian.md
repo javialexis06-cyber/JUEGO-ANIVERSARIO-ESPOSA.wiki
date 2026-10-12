@@ -1,6 +1,6 @@
 # Julián
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `lirios_julian`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Durante décadas memorizó horarios y convirtió experiencia en costumbre. Una t
 ## Lo que cambia y lo que todavía pesa
 
 Desde entonces duerme junto a la escalera y revisa controles que ya comprobó. Rechazar relevo le parece responsabilidad, aunque hace más vulnerable el servicio al concentrarlo todo. Hugo propuso alertas redundantes y Julián oyó jubilación impuesta. La misión distingue ajustar el puesto de expulsar al cuidador. Puede formar suplentes, conservar trabajo y salir una tarde sin supervisar desde una esquina.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 
@@ -79,6 +81,7 @@ Sabe que Fuatia es aire y agua del horizonte, pero no quiere que el puerto aband
 ## Otras historias en las que participa
 
 - [E02 · Una regata sin carrera](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E02)
+- [E_puerto_lirios_1 · Sal para la Fiesta de las Barcas](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_puerto_lirios_1)
 
 ## Relaciones y secretos
 

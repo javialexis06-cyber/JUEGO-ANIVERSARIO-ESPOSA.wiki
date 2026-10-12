@@ -41,6 +41,8 @@ El siguiente documento conserva la planificación original; el contrato anterior
 - [Zaira](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-bruma_zaira) — [V_bruma_zaira · La medida de una memoria](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_bruma_zaira)
 - [Ada](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-bruma_ada) — [V_bruma_ada · El nombre bajo el musgo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_bruma_ada)
 - [Benicio](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-bruma_benicio) — [V_bruma_benicio · Un cuento no es un acta](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_bruma_benicio)
+- [Jacinta](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-bruma_jacinta) — encargos de su pueblo
+- [Fausto](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-bruma_fausto) — encargos de su pueblo
 
 ## Encuentro comunitario
 

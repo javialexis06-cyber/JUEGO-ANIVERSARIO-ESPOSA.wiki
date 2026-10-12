@@ -1,6 +1,6 @@
 # Damián
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `archivero`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Aprendió a corregir copias sin humillar a quien las había escrito. Sin embargo
 ## Lo que cambia y lo que todavía pesa
 
 Aurelio le pidió reservar un reverso en AV 305 para organizar evacuaciones. Damián preguntó cuánto y aceptó una respuesta vaga. Al pasar la emergencia pudo preguntar de nuevo; prefirió elaborar un índice de documentos seguros. Llamó prudencia a cada día adicional. Paloma llevaba paquetes cuya procedencia registraba sin abrirlos y él se tranquilizaba pensando que nadie estaba mintiendo de forma expresa. Cuando encuentra la hoja otra vez recuerda un detalle vergonzoso: durante esos años había recomendado a estudiantes contrastar siempre las fuentes.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 

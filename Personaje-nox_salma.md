@@ -1,6 +1,6 @@
 # Salma
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `nox_salma`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Describió un pulmón como corrupto y un guardia leyó juicio sobre la persona. 
 ## Lo que cambia y lo que todavía pesa
 
 La misión separa lesión, exposición y entidad. Tratar a un operario vivo no convierte a Nox en refugio de inocentes ni permite abrir sus celdas. Salma mantiene diagnóstico y solicita una revisión del trato concreto. No inventa una recuperación mágica porque la contaminación resulte incómoda para el relato del puesto.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 
@@ -80,6 +82,7 @@ Si Fuatia desea que un responsable sufra, Salma no convierte tratamiento en desa
 
 - [P16 · El límite de Nox](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-P16)
 - [E12 · El relevo y la comedia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E12)
+- [E_bastion_velo_2 · Un relevo completo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_bastion_velo_2)
 
 ## Relaciones y secretos
 

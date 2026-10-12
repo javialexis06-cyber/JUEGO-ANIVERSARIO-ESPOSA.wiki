@@ -1,6 +1,6 @@
 # Tobías
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `verdia_tobias`. Naturaleza: `cuidador_de_verdia`.
 
@@ -39,6 +39,8 @@ Un ave aprendió a acercarse mientras él se quedaba quieto. Tobías quiso lleva
 ## Lo que cambia y lo que todavía pesa
 
 Murió con sesenta y dos años en AV 280 y eligió Verdia para observar sin obligación productiva. La misión compara relatos, devuelve hallazgos donde corresponde y permite un cuaderno que no se vende como propiedad del río. No condena a quienes viven de pesca; admite que su retiro tiene condiciones distintas y que una cuota justa debe escuchar necesidades reales.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 
@@ -79,6 +81,7 @@ Fuatia puede defender agua y Tobías comparte el deseo sin confundirlo con prohi
 ## Otras historias en las que participa
 
 - [E08 · La receta de estar juntos](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E08)
+- [E_rosal_eterno_2 · Rayuela sin cuenta](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_rosal_eterno_2)
 
 ## Relaciones y secretos
 

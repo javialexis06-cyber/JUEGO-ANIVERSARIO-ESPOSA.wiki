@@ -1,6 +1,6 @@
 # Néstor
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `ambar_nestor`. Naturaleza: `persona_viva`.
 
@@ -40,6 +40,8 @@ El precio ocultaba extracción de una terraza ancestral. Néstor no preguntó y 
 
 La misión conserva muestras, compara recuperación y acuerda suministro con comunidad. Néstor puede seguir usando metal importado que acredite permiso; no necesita expulsar todo intercambio para responder por uno. Las armas de la ampliación tendrán componentes útiles de su mundo, no un rango global que vuelva todos los minerales anteriores basura.
 
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
+
 ## Vida cotidiana fuera de la misión
 
 Le gusta reparar una sartén doméstica y cocinar para alguien que no quiera hablar de aleación. Tras el arco pide trazabilidad antes de precio final. Puede ofrecer una pieza cara explicando por qué, sin usar respeto territorial como adorno comercial vacío.
@@ -78,7 +80,7 @@ Fuatia siente cada extracción y Néstor no confunde eso con permiso para cualqu
 
 ## Otras historias en las que participa
 
-Su arco personal sostiene por ahora su participación escrita.
+- [E_ambarina_1 · La ruta del carro de agua](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_ambarina_1)
 
 ## Relaciones y secretos
 

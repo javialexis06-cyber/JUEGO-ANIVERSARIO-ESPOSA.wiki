@@ -1,6 +1,6 @@
 # Pía
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `fragmentos_pia`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Gaspar instaló una pieza que cambiaba con temperatura. Pía había comprobado u
 ## Lo que cambia y lo que todavía pesa
 
 La misión calibra, deja rango y distingue pieza de colección de componente funcional. Un prisma sirve a instrumentos o armas según condiciones probadas, no por rareza estética sola. Pía conserva gusto por estudiar y puede publicar un resultado limitado sin sentir que vuelve a ser una aprendiz sin valor.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 

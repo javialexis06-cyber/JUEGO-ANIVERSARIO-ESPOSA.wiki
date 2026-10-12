@@ -1,6 +1,6 @@
 # Sarai
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `verdia_sarai`. Naturaleza: `cuidador_de_verdia`.
 
@@ -39,6 +39,8 @@ Los encargos borraban trabajadores de una escena para mostrar únicamente al fun
 ## Lo que cambia y lo que todavía pesa
 
 Murió con cuarenta años en AV 287 y eligió murales participativos. En Verdia quiso invitar a cada visitante y una persona pidió no ser pintada. Sarai pensó que incluir era siempre hacer visible. La misión aprende que reconocer no obliga a exponer. Puede conservar una figura anónima autorizada sin convertirla en pista que revele después una intimidad.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 

@@ -1,6 +1,6 @@
 # Anselmo
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `nieve_anselmo`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Cedió derechos pensando que una empresa llevaría las canciones más lejos. Las
 ## Lo que cambia y lo que todavía pesa
 
 Sora conserva en Verdia una interpretación anterior. Recuperarla exige permiso y no resucita a la compañera ni declara auténtica una sola grabación. La misión identifica créditos y deja versiones distintas con procedencia. Anselmo puede crear otra canción sin hablar por una persona que ya no está. Con Eira aprende a rechazar un pedido sin usar recuerdos como autoridad indiscutible.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 
@@ -80,6 +82,7 @@ Querría cantar a Fuatia sin prometer una pureza que sus castigos no tienen. Le 
 
 - [S06 · El compás que faltaba](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-S06)
 - [E06 · Una merienda bajo techo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E06)
+- [E_nieveclara_2 · Los patines de Quirina](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_nieveclara_2)
 
 ## Relaciones y secretos
 

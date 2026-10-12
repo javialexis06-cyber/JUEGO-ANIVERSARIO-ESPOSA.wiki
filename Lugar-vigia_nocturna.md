@@ -35,6 +35,8 @@ El siguiente documento conserva la planificación original; el contrato anterior
 - [Elvira](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nocturna_elvira) — [V_nocturna_elvira · La belleza que necesita sombra](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_nocturna_elvira)
 - [Gaspar](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nocturna_gaspar) — [V_nocturna_gaspar · Lo nítido y lo verdadero](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_nocturna_gaspar)
 - [Naim](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nocturna_naim) — [V_nocturna_naim · Lo que no debo anotar](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_nocturna_naim)
+- [Celestina](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nocturna_celestina) — encargos de su pueblo
+- [Bernardo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nocturna_bernardo) — encargos de su pueblo
 
 ## Encuentro comunitario
 

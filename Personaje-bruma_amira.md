@@ -1,6 +1,6 @@
 # Amira
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `bruma_amira`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Introdujo más colmenas y durante una temporada vio ingreso suficiente. Los poli
 ## Lo que cambia y lo que todavía pesa
 
 Reducir el primer lote le dio miedo económico real. No quería pedir a su hermana que abandonara estudios ni tratar la ayuda anterior como deuda. La misión acuerda transición con Olga, diversidad y procedencia. Amira puede reconocer cariño detrás de una promesa y abuso en la manera de cumplirla. Sus conversaciones con Félix le recuerdan cuánto tarda una corrección en reconstruir confianza.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 
@@ -79,6 +81,7 @@ Se siente vista por Fuatia y le preocupa que esa mirada solo registre la densida
 ## Otras historias en las que participa
 
 - [E03 · El club de los sombreros feos](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E03)
+- [E_brumaverde_2 · Pan para el consejo de talas](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_brumaverde_2)
 
 ## Relaciones y secretos
 

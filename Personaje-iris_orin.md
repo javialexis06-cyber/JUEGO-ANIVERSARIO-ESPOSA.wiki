@@ -1,6 +1,6 @@
 # Orin
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `iris_orin`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Una interpretación suya justificó extracción dañina como si hubiera aprobaci
 ## Lo que cambia y lo que todavía pesa
 
 La misión separa señal, interpretación y consentimiento de comunidad. Iridalia conserva músicas distintas y no se reduce a un instrumento del protagonista. Orin puede componer una respuesta a Fuatia sin fingir que oye cada intención elemental. Las resonancias útiles a bastones tendrán medición y límites, no autoridad moral inherente.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 
@@ -80,6 +82,7 @@ El lenguaje de Fuatia le parece poderoso, pero no reclamará traducirlo sin escu
 
 - [P20 · Una voz no representa a todos](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-P20)
 - [E19 · El cristal que desafina a propósito](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E19)
+- [E_iridalia_1 · Un concierto que se vea](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_iridalia_1)
 
 ## Relaciones y secretos
 

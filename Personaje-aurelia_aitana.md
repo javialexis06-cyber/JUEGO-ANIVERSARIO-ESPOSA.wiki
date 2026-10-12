@@ -1,6 +1,6 @@
 # Aitana
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `aurelia_aitana`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Aplicó intensidad como estándar y otras plantas sufrieron daño. Flora reprodu
 ## Lo que cambia y lo que todavía pesa
 
 La misión compara especies y descanso, publica límite y mantiene costos de instalación. Aurelia no ofrece crecimiento gratuito ni altera el calendario agrícola al leer una ficha lunar. Aitana conserva una técnica útil donde corresponde y reconoce que no es mejor para todo. Puede disfrutar que un cultivo crezca de forma corriente sin ponerlo a competir con su nombre.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 
@@ -80,6 +82,7 @@ Fuatia podría cambiar luz y calor a escala enorme, pero Aitana le pide balance 
 
 - [P18 · Las tres lunas distintas](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-P18)
 - [E14 · El picnic con sombra](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E14)
+- [E_huerto_aurelia_2 · La primera harina de la luna](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_huerto_aurelia_2)
 
 ## Relaciones y secretos
 

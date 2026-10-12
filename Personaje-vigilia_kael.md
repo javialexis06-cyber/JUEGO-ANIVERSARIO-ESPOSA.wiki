@@ -1,6 +1,6 @@
 # Kael
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `vigilia_kael`. Naturaleza: `persona_viva`.
 
@@ -40,6 +40,8 @@ Respondió revisando movimientos cada vez más pequeños. Quiso registrar conver
 
 Ulises pidió distinguir un indicio material de una intimidad que no correspondía inspeccionar. La misión revisa permisos, rutas y límites. Kael no abandona vigilancia ni declara que no exista amenaza. Aprende a rechazar una petición abusiva incluso cuando una superioridad invoca seguridad. Puede volver a ser vecino sin exigir acceso a toda historia para merecer confianza.
 
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
+
 ## Vida cotidiana fuera de la misión
 
 Disfruta juegos de precisión, recoge piedras de formas extrañas y quiere aprender música sin evaluar cada ensayo como señal. Tras el arco puede saludar a una persona y no convertir la respuesta en dato. Todavía siente miedo y usa protocolos en vez de improvisar nuevas invasiones.
@@ -78,7 +80,7 @@ La omnipresencia de Fuatia le resulta tentadora como vigilancia perfecta. Debe a
 
 ## Otras historias en las que participa
 
-Su arco personal sostiene por ahora su participación escrita.
+- [E_vigilia_1 · La campana que no grita](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_vigilia_1)
 
 ## Relaciones y secretos
 

@@ -38,6 +38,8 @@ El siguiente documento conserva la planificación original; el contrato anterior
 - [Edda](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-iris_edda) — [V_iris_edda · Lo que no necesita dueño](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_iris_edda)
 - [Mauro](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-iris_mauro) — [V_iris_mauro · La huella que no perseguimos](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_iris_mauro)
 - [Yuna](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-iris_yuna) — [V_iris_yuna · La lista que dejó una semilla fuera](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_iris_yuna)
+- [Nahuel](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-iris_nahuel) — encargos de su pueblo
+- [Maia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-iris_maia) — encargos de su pueblo
 
 ## Encuentro comunitario
 

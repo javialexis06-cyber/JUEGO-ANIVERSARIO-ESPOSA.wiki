@@ -1,6 +1,6 @@
 # Duna
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `esmeralda_duna`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ El musgo era incompatible y lo mantuvo en un recinto al detectarlo. Esa parada f
 ## Lo que cambia y lo que todavía pesa
 
 La misión publica recinto, prueba y condiciones, busca recuperación local sin reemplazar todo por verde terrestre. Duna no tiene que liberar la muestra para demostrar confianza ni eliminarla por vergüenza. Puede mantener investigación consentida con resultados negativos. Restaurar no es convertir cada mundo en un jardín familiar al visitante.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 
@@ -80,6 +82,8 @@ Fuatia controla tierra sin decidir que toda tierra desea el mismo ecosistema. Du
 
 - [S11 · La parcela que nadie compró](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-S11)
 - [E16 · Un dibujo de lo pequeño](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E16)
+- [E_cantera_esmeralda_2 · La fiesta del cupo cumplido](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_cantera_esmeralda_2)
+- [EP_5 · Musgo para los escarabajos](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-EP_5)
 
 ## Relaciones y secretos
 

@@ -1,6 +1,6 @@
 # Luz
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `nieve_luz`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Prolongó luz para aumentar actividad y describió el movimiento como bienestar.
 ## Lo que cambia y lo que todavía pesa
 
 Corregirlo exigió bajar rendimiento y cambiar un resumen que ya circulaba. La misión incluye oscuridad suficiente, observación y retiro de la práctica sin inventar adaptación inmediata. Luz puede seguir estudiando seres fantásticos sin tratarlos como emisores para una escena. La belleza no necesita producirse continuamente para ser relevante.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 

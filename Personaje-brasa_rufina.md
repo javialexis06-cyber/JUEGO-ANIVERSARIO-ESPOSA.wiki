@@ -1,6 +1,6 @@
 # Rufina
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `brasa_rufina`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Los baños se hicieron indispensables y Rufina empezó a decidir horarios ajenos
 ## Lo que cambia y lo que todavía pesa
 
 Cuidar de Yago durante viajes estacionales de sus padres requiere acuerdos, cartas y visitas. Rufina quiere que tenga juego y supervisión; a veces aplica al niño un horario tan rígido como al baño. Su misión forma relevo real y permite otros usos de calor con reserva. La abuela no tiene que volverse una figura sin necesidades para ser querida, ni el aprendiz compensar con trabajo que ella esté cansada.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 
@@ -80,6 +82,9 @@ Ve en Fuatia el calor compartido y una tentación de castigar para enseñar. Ruf
 
 - [E05 · El mapa de las tazas](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E05)
 - [T07 · Un calor que puede compartirse](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-T07)
+- [E_brasaviva_1 · El horno grande no se arregla solo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_brasaviva_1)
+- [E_brasaviva_2 · La torta de la Noche de las Brasas](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_brasaviva_2)
+- [EP_1 · Sal de espejo para los baños de Brasaviva](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-EP_1)
 
 ## Relaciones y secretos
 

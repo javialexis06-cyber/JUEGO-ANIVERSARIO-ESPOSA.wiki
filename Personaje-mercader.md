@@ -1,6 +1,6 @@
 # Inés
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `mercader`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ A los diecisiete llevó un pedido al puerto y descubrió que la misma semilla te
 ## Lo que cambia y lo que todavía pesa
 
 En AV 294 heredó la administración y quiso demostrar que podía sostenerla. El agua escaseaba y la libreta de su madre mezclaba ventas, préstamos y ayuda. Tomás pagó antes y consiguió reserva; Mara llegó con recipientes para varios corrales y pidió esperar. Inés convirtió los nombres en saldos porque una regla parecía menos humillante que escoger personas. Duplicó una deuda al copiarla y defendió el nuevo total incluso cuando reconoció una letra suya bajo otra fecha. Su peor recuerdo no es equivocarse: es haber visto que Mara dejaba de discutir y haber interpretado ese silencio como aceptación.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 

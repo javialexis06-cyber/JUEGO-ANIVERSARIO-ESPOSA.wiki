@@ -1,6 +1,6 @@
 # Nerea
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `astronoma`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Al estudiar observaciones ajenas descubrió errores mucho mayores que el suyo, p
 ## Lo que cambia y lo que todavía pesa
 
 Hace dos años Ivo viajó a la estación. Una carta hablaba de lo bien que se veía el planeta y Nerea la leyó como reproche a quien no se atrevía a ir. Él recibió una lista de protocolos y la interpretó como falta de alegría por su trabajo. Ambos seguían escribiendo, empeorando una discusión que creían evitar. En la campaña la señal de Nath exige formular una hipótesis pública. Su misión con Ivo no le pide abandonar protocolos ni viajar para probar afecto: puede decir que tiene miedo, estar orgullosa y conservar razones para exigir reserva.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 

@@ -1,6 +1,6 @@
 # Tamara
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `nox_tamara`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Silenció una repetición y era una falla de retorno que habían aprendido a ign
 ## Lo que cambia y lo que todavía pesa
 
 La misión separa alerta, confirmación y silenciamiento temporal con retorno visible. Tamara conserva oficio sin volverse una vigía incapaz de descansar. Los recursos del perímetro se recuperan en sectores autorizados y no abren celdas. No gana permiso de desconectar una contención para obtener una muestra de campaña.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 
@@ -81,6 +83,7 @@ Fuatia percibe todo fenómeno elemental y Tamara pregunta cómo vuelve accionabl
 - [S09 · La alarma en la canción](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-S09)
 - [E12 · El relevo y la comedia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E12)
 - [T04 · Una marca no es una orden](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-T04)
+- [E_bastion_velo_1 · Los cuervos no son alarma](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_bastion_velo_1)
 
 ## Relaciones y secretos
 

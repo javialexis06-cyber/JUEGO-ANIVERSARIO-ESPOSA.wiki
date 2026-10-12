@@ -1,6 +1,6 @@
 # Calista
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `iris_calista`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Lo anunció antes de votar. Parte del comercio funcionó y eso facilitaba defend
 ## Lo que cambia y lo que todavía pesa
 
 La misión conserva propuesta, disenso y votación, con la posibilidad de perder. En campaña los protagonistas llegan como invitados; no obtienen títulos sobre Iridalia por ayudar. Calista puede seguir como portavoz si la asamblea lo permite y dejar el cargo sin que el mundo se convierta en enemigo. La legitimidad requiere decisiones repetidas, no un gesto dramático único.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 
@@ -83,6 +85,8 @@ Fuatia puede proteger elementos de Iridalia y Calista no la declara portavoz aut
 - [F12 · Confluencia puede cambiar](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-F12)
 - [S10 · Las cartas de dos negativas](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-S10)
 - [E19 · El cristal que desafina a propósito](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E19)
+- [E_iridalia_1 · Un concierto que se vea](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_iridalia_1)
+- [E_iridalia_2 · La votación de la madrugada](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_iridalia_2)
 
 ## Relaciones y secretos
 

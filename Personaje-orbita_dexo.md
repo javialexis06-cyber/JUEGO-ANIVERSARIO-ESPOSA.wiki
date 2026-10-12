@@ -1,6 +1,6 @@
 # Dexo
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `orbita_dexo`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Una salida sin alternativa lo llevó a pedir a Uma un rescate fuera de capacidad
 ## Lo que cambia y lo que todavía pesa
 
 La misión exige plan, destino alternativo y consumo legible. No lo convierte en mal piloto por querer una trayectoria elegante ni le regala combustible para repetirla. Uma tiene derecho a rechazar futuras peticiones imposibles. Dexo aprende a incluir el margen en el orgullo de una maniobra bien hecha, aunque el público lo encuentre menos interesante.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 

@@ -1,6 +1,6 @@
 # Naim
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `nocturna_naim`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Registró detalles privados de despedidas porque le parecían importantes. Seren
 ## Lo que cambia y lo que todavía pesa
 
 La misión distingue observación funcional, contenido consentido y retirada. Naim está vivo y no procesa almas como recurso lunar. El tránsito pertenece a Lara; Nocturna permite orientación y estudio autorizado, no acceso ilimitado a toda historia. Puede aprender de un patrón sin necesitar identificar cada vida que pasó.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 

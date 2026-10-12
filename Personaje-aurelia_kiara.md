@@ -1,6 +1,6 @@
 # Kiara
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `aurelia_kiara`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Los promedios mostraban mejora mientras un ecosistema local perdía espacio. Ami
 ## Lo que cambia y lo que todavía pesa
 
 La misión compara diversidad, condiciones y densidad, propone recuperación sin obligar a una especie a ser útil comercialmente. Kiara no abandona investigación ni convierte la tradición local en infalible. Puede admitir un beneficio parcial y un perjuicio igualmente real. El coste de corregir se planifica en vez de esconderlo tras una consigna de cuidado sin precio.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 
@@ -79,6 +81,8 @@ Fuatia habla con animales y Kiara quiere escuchar también a los que no integran
 ## Otras historias en las que participa
 
 - [E14 · El picnic con sombra](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E14)
+- [E_huerto_aurelia_1 · El ventilador que suspira](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_huerto_aurelia_1)
+- [EP_5 · Musgo para los escarabajos](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-EP_5)
 
 ## Relaciones y secretos
 

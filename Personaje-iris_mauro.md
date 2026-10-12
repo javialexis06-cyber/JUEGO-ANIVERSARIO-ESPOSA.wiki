@@ -1,6 +1,6 @@
 # Mauro
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `iris_mauro`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Organizó una batida innecesaria. Edda la detuvo mostrando conducta que la marca
 ## Lo que cambia y lo que todavía pesa
 
 La misión revisa indicios, devuelve recursos no consumidos y publica corrección a clientes. No obliga a Mauro a exponerse a daño para demostrar confianza en fauna. Puede seguir siendo guía seguro con límites de conocimiento visibles. Sus rutas ofrecen variaciones reales sin vender una amenaza inventada cada vez.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 

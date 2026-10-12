@@ -1,6 +1,6 @@
 # Quirina
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `nieve_quirina`. Naturaleza: `persona_viva`.
 
@@ -40,6 +40,8 @@ Usó ese punto como referencia fija cuando las condiciones ya habían cambiado. 
 
 Alma pidió una descripción con fecha y Quirina empezó a justificar la excepción de entonces. La misión compara marcas actuales, reconoce límites y publica alternativa. No transforma a Otto en garante de todas sus excursiones futuras. Puede llevar otra visita con orgullo si conserva derecho a no prometer una pesca que el lugar no ofrece.
 
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
+
 ## Vida cotidiana fuera de la misión
 
 Prepara comida caliente que comparte incluso en jornadas sin captura. Tras el arco anota una salida cancelada como resultado, no como vacío vergonzoso. Puede pasar una tarde de pueblo sin sentir que perdió oportunidad de estar en el hielo.
@@ -78,7 +80,7 @@ Fuatia podría transformar un hielo en agua y ese poder no equivale a conocer el
 
 ## Otras historias en las que participa
 
-Su arco personal sostiene por ahora su participación escrita.
+- [E_nieveclara_2 · Los patines de Quirina](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_nieveclara_2)
 
 ## Relaciones y secretos
 

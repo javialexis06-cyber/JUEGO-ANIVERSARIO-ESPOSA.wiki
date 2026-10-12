@@ -1,6 +1,6 @@
 # Mirta
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `nox_mirta`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Un inventario omitió traslados internos y parecía señalar a un operario como 
 ## Lo que cambia y lo que todavía pesa
 
 La misión conserva transferencias, corrige acusación y separa evidencia de resumen. La anotación no desaparece para volver limpio el historial. Mirta sigue en perímetro vivo autorizado; no conoce por archivo cada esencia contenida. En campaña participa después del permiso previsto, sin duplicarse en otro pueblo para entregar una pista antes de tiempo.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 
@@ -81,6 +83,7 @@ Le pediría a Fuatia que el registro de una sentencia incluya revisión y repara
 - [P16 · El límite de Nox](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-P16)
 - [S04 · Los recibos de una cama](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-S04)
 - [E12 · El relevo y la comedia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E12)
+- [E_bastion_velo_1 · Los cuervos no son alarma](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_bastion_velo_1)
 
 ## Relaciones y secretos
 

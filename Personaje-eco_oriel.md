@@ -1,6 +1,6 @@
 # Oriel
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `eco_oriel`. Naturaleza: `cuidador_de_verdia`.
 
@@ -39,6 +39,8 @@ Forzó una reconciliación pública entre amistades que habían pedido tiempo. P
 ## Lo que cambia y lo que todavía pesa
 
 Murió con treinta y nueve años en AV 297 y eligió estudiar límites en Verdia. La misión permite acuerdos de distancia, no solo volver a tratarse. En S01 respeta relación privada de Lía y Renata sin convertir permiso de escuchar en autorización de difundir. No gana una historia mejor si obliga a personajes a revelar más.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 

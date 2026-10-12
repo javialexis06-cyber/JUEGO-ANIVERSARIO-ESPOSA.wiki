@@ -1,6 +1,6 @@
 # Ulises
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `vigilia_ulises`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ La Noche desplazó referencias y Ulises ocultó una vuelta equivocada porque nec
 ## Lo que cambia y lo que todavía pesa
 
 La misión publica revisión y reservas, admite fallos antiguos y permite compartir decisiones. Ulises no tiene que renunciar a ser guía ni demostrar imperfección haciendo un recorrido peligroso. Puede apoyar a Vera sin tratarla como alumna permanente. Una relación de oficio madura cuando ambos pueden discutir y conservar información distinta del mismo terreno.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 

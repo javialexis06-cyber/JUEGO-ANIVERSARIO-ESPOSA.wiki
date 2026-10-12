@@ -1,6 +1,6 @@
 # Gaspar
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `nocturna_gaspar`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Entregó un instrumento sin calibración completa. La vista hermosa hizo fácil 
 ## Lo que cambia y lo que todavía pesa
 
 La misión compara patrones, calibra y conserva límites térmicos descubiertos por Pía. No hace que todo prisma encontrado sirva para cualquier arma o nave. Gaspar puede ofrecer lentes bellos para mirar y otros adecuados para medir sin confundir la expectativa. Retirar una promesa falsa no destruye una habilidad óptica real.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 

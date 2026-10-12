@@ -1,6 +1,6 @@
 # Lucio
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `verdia_lucio`. Naturaleza: `cuidador_de_verdia`.
 
@@ -39,6 +39,8 @@ Su relación con Rosa incluía humor, afecto y desacuerdos repetidos. Él prefer
 ## Lo que cambia y lo que todavía pesa
 
 Enseñar a Simón le devolvió gusto por recetas que ya preparaba sin mirar. También pudo esconder detrás de enseñar otra conversación pendiente con Rosa. Al morir con cincuenta y nueve años en AV 306 eligió Verdia porque aún disfruta hospitalidad, no para vigilar desde lejos a su esposa. La carta autorizada no pide conservar una mesa intacta ni le dicta si amar otra vez. Lucio puede reconocer lo que dejó a cargo de ella sin inventar una vida matrimonial perfecta ni usar la muerte para evitar toda responsabilidad.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 

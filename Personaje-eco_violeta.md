@@ -1,6 +1,6 @@
 # Violeta
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `eco_violeta`. Naturaleza: `cuidador_de_verdia`.
 
@@ -39,6 +39,8 @@ Las señales también indicaban dónde aún había riesgo. Una familia pidió mo
 ## Lo que cambia y lo que todavía pesa
 
 Murió con cincuenta y ocho años en AV 278 y eligió jardines del Eco. La misión recupera memoria sin recrear peligro ni obligar a cada visitante a escuchar el desastre. Puede restaurar belleza y dejar señal legible. Ninguna de las dos cosas requiere transformar el lugar en museo obligatorio.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 

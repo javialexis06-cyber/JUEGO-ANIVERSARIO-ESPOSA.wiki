@@ -1,6 +1,6 @@
 # Isadora
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `verdia_isadora`. Naturaleza: `cuidador_de_verdia`.
 
@@ -39,6 +39,8 @@ La evacuación mezcló órdenes, cambios de ruta y personas decidiendo qué pod�
 ## Lo que cambia y lo que todavía pesa
 
 Murió con cincuenta y un años antes de AV 0 y eligió cuidar huertos en Verdia. Continúa siglos después sin envejecimiento mortal ni una obligación eterna de trabajar. Su misión autoriza dos relatos distintos y conserva el derecho a no contar una parte. Los protagonistas no se llevan su alma para demostrar verdad. Cuando narra una mañana corriente del plano perdido, recupera una vida que la campaña necesita respetar además de utilizar.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 

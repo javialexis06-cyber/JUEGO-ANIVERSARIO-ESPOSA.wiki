@@ -1,6 +1,6 @@
 # Mateo
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `senda_mateo`. Naturaleza: `persona_viva`.
 
@@ -40,6 +40,8 @@ El puente parecía estable y superó una prueba parcial. Devolvía a su entrada 
 
 Retirarlo costó autoridad y una promesa profesional. La misión ensaya retorno además de resistencia y mantiene ancla independiente. Mateo aprende a ofrecer una obra incompleta con límite explícito, en vez de una perfecta que no puede inspeccionar. Sigue vivo, trabaja con permiso y vuelve al Santuario; no debe quedarse atrapado en Senda para demostrar responsabilidad.
 
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
+
 ## Vida cotidiana fuera de la misión
 
 Hace juegos de equilibrio sin función espiritual y después del arco prueba puentes con recorridos reversibles. Puede apreciar un plano bonito preguntando qué permite hacer, no solo si parece correcto. Prefiere un almuerzo donde no deba explicar otra vez el ascenso perdido.
@@ -78,7 +80,7 @@ A Fuatia le mostraría cómo un intercambio puede parecer equilibrado y devolver
 
 ## Otras historias en las que participa
 
-Su arco personal sostiene por ahora su participación escrita.
+- [E_travesia_1 · Cuerda a la vista](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_travesia_1)
 
 ## Relaciones y secretos
 

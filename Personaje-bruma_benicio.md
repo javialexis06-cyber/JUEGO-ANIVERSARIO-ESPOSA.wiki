@@ -1,6 +1,6 @@
 # Benicio
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `bruma_benicio`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ En fiestas combinó versiones para hacer una pieza más emocionante. La anunció
 ## Lo que cambia y lo que todavía pesa
 
 Alma usó una frase en escuela y preguntó procedencia. Benicio podía nombrar tres narradoras cuyas voces había mezclado, pero nunca aparecían en el programa. La misión separa testimonio e invención, devuelve crédito y le permite seguir contando. No necesita hablar como un archivo para ser honesto: debe avisar qué tipo de historia ofrece y dejar que otra persona recuerde distinto.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 
@@ -81,6 +83,7 @@ El nacimiento de Fuatia le parece una historia que el público quiere volver per
 - [S12 · El margen de la última página](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-S12)
 - [E03 · El club de los sombreros feos](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E03)
 - [T08 · Quien guardó una piedra sin altar](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-T08)
+- [E_brumaverde_1 · La casa bajo el aliso viejo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_brumaverde_1)
 
 ## Relaciones y secretos
 

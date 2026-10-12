@@ -1,6 +1,6 @@
 # Leire
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `senda_leire`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ En Senda preparó respuestas para almas agotadas. Escogía un lugar, una duraci�
 ## Lo que cambia y lo que todavía pesa
 
 La misión diferencia ayuda material, escucha y decisión. Puede ofrecer un vaso antes de una conversación sin seleccionar después toda reparación. Leire sigue viva y mantiene descanso fuera del plano. No se exige que una alma narre dolor para justificar el cuidado recibido ni que ella produzca alivio visible para acreditar una buena jornada.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 

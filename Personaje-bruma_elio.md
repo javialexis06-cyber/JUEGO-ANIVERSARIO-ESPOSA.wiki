@@ -1,6 +1,6 @@
 # Elio
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `bruma_elio`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ El unicornio recuperó parte de una pradera dañada sin dejarla idéntica a la a
 ## Lo que cambia y lo que todavía pesa
 
 Decidir facilitar una copia autorizada del manuscrito le quitó protagonismo: otros estudiarían la historia sin depender de su presencia. Sintió miedo de volverse prescindible y primero pidió demasiadas condiciones. La misión devuelve el valor al hábitat y permite que el cuidador siga teniendo oficio sin ser dueño de la revelación. No necesita renunciar al asombro, solo dejar de cobrarlo a una criatura.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 

@@ -1,6 +1,6 @@
 # Yara
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `verdia_yara`. Naturaleza: `cuidador_de_verdia`.
 
@@ -39,6 +39,8 @@ Una ceremonia pedía a asistentes expresar alegría. Yara miró una persona cans
 ## Lo que cambia y lo que todavía pesa
 
 Murió con treinta y tres años en AV 298 y eligió un espacio de escucha. La misión pregunta quién quiere cantar, oír o retirarse. Yara reconoce que puede utilizar incluso una invitación suave para buscar aprobación. El silencio no tiene que contener una tragedia por interpretar: algunas personas solo prefieren estar tranquilas. Su oficio puede dar lugar a esa preferencia y conservar canciones alegres.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 
@@ -79,6 +81,7 @@ La voz de Fuatia puede asombrar y Yara no la convertirá en aprobación automát
 ## Otras historias en las que participa
 
 - [E08 · La receta de estar juntos](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E08)
+- [E_rosal_eterno_2 · Rayuela sin cuenta](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_rosal_eterno_2)
 
 ## Relaciones y secretos
 

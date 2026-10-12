@@ -1,6 +1,6 @@
 # Tarek
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `brasa_tarek`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ La técnica de enfriamiento funcionó en el establo y consumió agua prevista pa
 ## Lo que cambia y lo que todavía pesa
 
 Cancelar una entrega costó prestigio y dinero. La misión registra temperatura, suministro y descanso sin usar vacas como máquinas térmicas. Tarek conserva autoridad ganadera, pero acepta relevo y consumo acordado. La protección de Fuatia no convertirá un animal volcánico en combustible ni permitirá que una bendición reemplace alimentación y espacio.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 
@@ -79,6 +81,7 @@ Fuatia ama a los animales y Tarek espera entenderse con ella; por eso le cuesta 
 ## Otras historias en las que participa
 
 - [E05 · El mapa de las tazas](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E05)
+- [E_brasaviva_2 · La torta de la Noche de las Brasas](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_brasaviva_2)
 
 ## Relaciones y secretos
 

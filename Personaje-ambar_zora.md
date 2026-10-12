@@ -1,6 +1,6 @@
 # Zora
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `ambar_zora`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Firmó lluvia tecnológica con verificaciones insuficientes. Los proveedores se 
 ## Lo que cambia y lo que todavía pesa
 
 La misión revisa capacidad, entregas y voto, permite una alianza limitada sin prometer lluvia inexistente. El tratado de campaña no convierte Ambarina en finca de Él y Ella. Zora sigue coordinando si la comunidad lo decide y puede perder una votación. No necesita que extranjeros la salven para recuperar todo prestigio anterior.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 
@@ -82,6 +84,7 @@ Fuatia puede hacer océano donde hay desierto y Zora no acepta que la capacidad 
 - [S10 · Las cartas de dos negativas](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-S10)
 - [E18 · La sombra de una conversación](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E18)
 - [T06 · La lluvia que no nos deben](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-T06)
+- [E_ambarina_1 · La ruta del carro de agua](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_ambarina_1)
 
 ## Relaciones y secretos
 

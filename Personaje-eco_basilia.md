@@ -1,6 +1,6 @@
 # Basilia
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `eco_basilia`. Naturaleza: `cuidador_de_verdia`.
 
@@ -39,6 +39,8 @@ Una familia pobre dejó de asistir y le explicó que no quería exhibir una ofre
 ## Lo que cambia y lo que todavía pesa
 
 Murió con setenta y nueve años en AV 300 y eligió espacios de luz en Verdia. La misión separa presencia, tributo y consentimiento. Puede enseñar oficio y no vender una jerarquía de recuerdos. La ausencia de vela no indica falta de amor; un altar sin objeto también puede estar completo para quien lo visita.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 
@@ -79,6 +81,7 @@ En altares de Fuatia le preocupa que cuatro elementos terminen convertidos en cu
 ## Otras historias en las que participa
 
 - [E09 · El ensayo que se detiene](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E09)
+- [E_jardines_eco_1 · Contarles a las abejas](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_jardines_eco_1)
 
 ## Relaciones y secretos
 

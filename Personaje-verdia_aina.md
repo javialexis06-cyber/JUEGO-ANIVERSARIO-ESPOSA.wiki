@@ -1,6 +1,6 @@
 # Aina
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `verdia_aina`. Naturaleza: `cuidador_de_verdia`.
 
@@ -39,6 +39,8 @@ También llegó a pensar que toda cosa usada debía salvarse. Una propietaria le
 ## Lo que cambia y lo que todavía pesa
 
 Murió con ochenta y cuatro años en AV 295 y eligió objetos cotidianos en Verdia. La misión conserva procedencia y permiso sin convertir la exposición en identidad obligatoria. Puede reparar una pieza y reconocer que alguien prefiera no mostrarla. No determina qué persona fue importante por el valor comercial de lo que dejó.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 

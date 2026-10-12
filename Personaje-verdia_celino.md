@@ -1,6 +1,6 @@
 # Celino
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `verdia_celino`. Naturaleza: `cuidador_de_verdia`.
 
@@ -40,6 +40,8 @@ Una reparación apresurada conservó ancho y cierre que aislaban a un barrio. El
 
 En Verdia quiso conectar todos los jardines y descubrió que alguna comunidad prefería una visita anunciada. La misión distingue acceso seguro de derecho a entrar sin permiso. Celino puede ofrecer puente y dejar un límite respetuoso sin declararlo fracaso. Tampoco usa privacidad como excusa para conservar un trayecto físicamente excluyente.
 
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
+
 ## Vida cotidiana fuera de la misión
 
 Diseña juguetes de equilibrio y disfruta caminar por un paso que otro construyó. Tras el arco pide conocer usos y consentimiento antes de dibujar conexión. No tiene que verificar cada puente que cruza para demostrar experiencia.
@@ -78,7 +80,9 @@ A Fuatia le preocupa extracción y Celino le muestra qué desplazamiento evita u
 
 ## Otras historias en las que participa
 
-Su arco personal sostiene por ahora su participación escrita.
+- [E_rosal_eterno_1 · La primera noche](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_rosal_eterno_1)
+- [E_rosal_eterno_2 · Rayuela sin cuenta](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_rosal_eterno_2)
+- [EP_3 · Campanas en el sendero de los jardines](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-EP_3)
 
 ## Relaciones y secretos
 

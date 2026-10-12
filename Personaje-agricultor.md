@@ -1,6 +1,6 @@
 # Tomás
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `agricultor`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Durante AV 294 reservó agua con una norma que lo favorecía. Sabía que la parc
 ## Lo que cambia y lo que todavía pesa
 
 El nacimiento de Leo y luego la organización de su residencia escolar le dieron alegrías que no quería mezclar con aquel conflicto. Le enseñaba rutas y hablaba del huerto como fruto de esfuerzo exclusivamente propio. Una pregunta de Alma sobre el canal encontró a Leo repitiendo su versión. Tomás se vio transmitiendo comodidad como si fuera una historia inocente. En su misión reconoce el beneficio recibido y aporta recursos reales; no exige que una familia que perdió cosecha le admire por corregirlo. Puede conservar orgullo por su trabajo sin negar la parte sostenida por otros.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 

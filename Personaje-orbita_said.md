@@ -1,6 +1,6 @@
 # Said
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `orbita_said`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Detectó fatiga propia y continuó. Un error de transcripción de dosis fue corr
 ## Lo que cambia y lo que todavía pesa
 
 La misión organiza turnos, segunda revisión y pausa con reserva clínica. No abandona a una estación desprovista de atención ni convierte su cuerpo en fuente infinita. Said puede reconocer talento de quien lo corrigió sin tratarla como asistente de una autoridad intacta. Se atiende a sí mismo con las mismas condiciones que recomendaría a un compañero.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 
@@ -79,6 +81,7 @@ No confunde la presencia elemental de Fuatia con atención clínica garantizada.
 ## Otras historias en las que participa
 
 - [E13 · La comida que no flota](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E13)
+- [EP_6 · La ronda de Teodoro](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-EP_6)
 
 ## Relaciones y secretos
 

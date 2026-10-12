@@ -1,6 +1,6 @@
 # Yuna
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `iris_yuna`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Decidió sola qué debía preservarse. Cuando otro sector pidió reservar una va
 ## Lo que cambia y lo que todavía pesa
 
 La misión abre prioridades, participación y suministro finito. No se conserva todo mediante espacio ilimitado ni se obliga a cultivar una especie para acreditar virtud. Yuna sigue aportando conocimiento y acepta que una votación no elija su propuesta completa. El tratado de Iridalia protege acceso comunitario y no entrega control al protagonista visitante.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 
@@ -80,6 +82,7 @@ Quiere que Fuatia premie cuidado sin escoger únicamente al interlocutor que con
 
 - [S11 · La parcela que nadie compró](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-S11)
 - [E19 · El cristal que desafina a propósito](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E19)
+- [E_iridalia_2 · La votación de la madrugada](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_iridalia_2)
 
 ## Relaciones y secretos
 

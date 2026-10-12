@@ -1,6 +1,6 @@
 # Flora
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `botanica`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Una publicación usó datos que ella había reunido y borró los nombres de cola
 ## Lo que cambia y lo que todavía pesa
 
 Aceptar la tutela escolar de Nina durante la formación de su madre en el puerto cambió el ritmo de su casa. Flora preparó explicaciones precisas para cada duda y descubrió que una niña podía querer compañía al regar, no otra lección. Cuando se secó la fresa de Nina, intentó encontrar la causa antes de atender su vergüenza. La misión recoge esa diferencia: conserva observación y no deja que un resultado defina cuánto cuidó alguien. Su rigor mejora al escuchar; no desaparece en favor de que todos los relatos sean equivalentes.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 

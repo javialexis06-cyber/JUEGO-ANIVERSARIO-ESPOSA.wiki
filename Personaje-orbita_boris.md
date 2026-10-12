@@ -1,6 +1,6 @@
 # Boris
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `orbita_boris`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Durante el viaje de Helena lo acusaron de frenar ambición y después su reserva
 ## Lo que cambia y lo que todavía pesa
 
 La misión compara reservas con criterios visibles, en vez de confianza en el prudente por reputación. Boris puede conservar un límite fuerte cuando está justificado y reducir otro sin sentirse traidor al vuelo salvado. La estación no respira por una fuente infinita lunar. La evidencia pasada informa; no aprueba por sí sola cualquier decisión presente.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 
@@ -80,6 +82,7 @@ Fuatia es el aire que conserva y Boris no supone que invocarla elimine reservas.
 
 - [P17 · Una órbita con reservas](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-P17)
 - [F10 · El aire no firma obediencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-F10)
+- [E_estacion_celia_1 · Pan dulce para Boris](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_estacion_celia_1)
 
 ## Relaciones y secretos
 

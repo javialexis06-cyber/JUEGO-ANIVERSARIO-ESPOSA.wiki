@@ -1,6 +1,6 @@
 # Nora
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `senda_nora`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Un resumen convirtió una posibilidad en confesión. Nora había escogido una fr
 ## Lo que cambia y lo que todavía pesa
 
 Su misión conserva borrador identificado, versión autorizada y corrección. Las almas pueden negarse a ampliar una historia; una reparación no entrega toda intimidad al investigador. Nora es una acompañante viva autorizada, no una juez de Senda. No puede resolver responsabilidad por elegancia de texto ni dejar que su propia angustia exija a un testigo consolarla.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 
@@ -79,6 +81,7 @@ Querría entrevistar a Fuatia sin convertir su ira en intención que la diosa nu
 ## Otras historias en las que participa
 
 - [S07 · Una llave para volver tarde](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-S07)
+- [E_travesia_2 · El cuaderno de recetas](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_travesia_2)
 
 ## Relaciones y secretos
 

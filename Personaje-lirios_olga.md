@@ -1,6 +1,6 @@
 # Olga
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `lirios_olga`. Naturaleza: `persona_viva`.
 
@@ -40,6 +40,8 @@ Una temporada escasa la obligó a repartir compras y soportó críticas de prove
 
 Rechazar la captura de Cora la convirtió en guardiana para unos y monopolista para otros. Defendió una inspección que también decidía cuánto compraría su propio puesto. Maite le pidió separar ambas funciones; Olga respondió que nadie más tenía experiencia suficiente. La misión obliga a formar representación y aceptar resultados que no aumentan su margen. Con Bastián comparte gastos, discusiones de cocina y descanso, sin parentesco o romance deducido.
 
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
+
 ## Vida cotidiana fuera de la misión
 
 Tiene un cajón de recetas que nunca prepara porque llega cansada. Le gustan visitas donde nadie pida el precio de algo. Después de su arco aprende a preguntar qué dejó fuera un criterio sin repesar como única respuesta. No pierde gusto por vender bien.
@@ -78,7 +80,7 @@ Puede agradecer el agua protegida por Fuatia y negarse a financiar un altar cuyo
 
 ## Otras historias en las que participa
 
-Su arco personal sostiene por ahora su participación escrita.
+- [E_puerto_lirios_1 · Sal para la Fiesta de las Barcas](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_puerto_lirios_1)
 
 ## Relaciones y secretos
 

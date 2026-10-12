@@ -1,6 +1,6 @@
 # Saúl
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `aurelia_saul`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Mezcló cosechas terrestres y vendió néctar como enteramente lunar. No era pel
 ## Lo que cambia y lo que todavía pesa
 
 La misión corrige etiqueta, precio y recibo sin tirar alimento seguro. Puede conservar la receta y celebrar una combinación auténtica. Saúl tiene que explicar a compradores qué pagaron, no únicamente presentar un envase nuevo. El comercio entre mundos necesita información que permita decidir, no una distancia convertida en prestigio vacío.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 
@@ -79,6 +81,7 @@ No venderá bendición de Fuatia como ingrediente. La diosa puede proteger una c
 ## Otras historias en las que participa
 
 - [E14 · El picnic con sombra](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E14)
+- [E_huerto_aurelia_2 · La primera harina de la luna](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_huerto_aurelia_2)
 
 ## Relaciones y secretos
 

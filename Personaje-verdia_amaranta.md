@@ -1,6 +1,6 @@
 # Amaranta
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `verdia_amaranta`. Naturaleza: `cuidador_de_verdia`.
 
@@ -39,6 +39,8 @@ Los homenajes daban trabajo a varias familias y Amaranta no deseaba despreciarlo
 ## Lo que cambia y lo que todavía pesa
 
 Murió en AV 274 con sesenta y tres años y eligió permanecer. El jardín sin monumentos parecía una solución clara hasta que un visitante pidió un pequeño símbolo propio. Amaranta intentó prohibirlo en nombre de libertad. La misión distingue evitar imposición de dictar silencio. Conserva un espacio tranquilo y permite usos consentidos; no se vuelve funcionaria de duelo por quedarse en Verdia.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 

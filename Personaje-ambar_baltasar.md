@@ -1,6 +1,6 @@
 # Baltasar
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `ambar_baltasar`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Selló demasiado un domo y redujo ventilación. La presión cumplía la cifra el
 ## Lo que cambia y lo que todavía pesa
 
 La misión ensaya renovación de aire, descanso y mantenimiento, conserva materiales con salida reparable. No ofrece un domo ideal para toda comunidad ni convierte a residentes en probadores sin permiso. Puede mantener experiencia técnica y aceptar que otro evalúe uso antes de cerrar factura. Una residencia segura no exige que quien la habita deje de expresar necesidades.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 
@@ -79,6 +81,7 @@ Fuatia es aire dentro del domo y Baltasar no cree que presencia divina excuse fa
 ## Otras historias en las que participa
 
 - [E18 · La sombra de una conversación](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E18)
+- [E_ambarina_2 · Cometas sobre la terraza](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_ambarina_2)
 
 ## Relaciones y secretos
 

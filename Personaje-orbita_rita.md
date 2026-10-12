@@ -1,6 +1,6 @@
 # Rita
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `orbita_rita`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Encontró recibos duplicados y los arregló en silencio. El inventario resultó 
 ## Lo que cambia y lo que todavía pesa
 
 La misión conserva original, corrección y transferencia confirmada. No contar dos veces un hallazgo ni una reserva es parte de cuidar. Rita puede comunicar retraso sin culpar a un documento como si nadie hubiera decidido cómo interpretarlo. La Liga de Rutas Abiertas requiere agua, aire y manifiestos reales; no libre paso ficticio sin capacidad.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 
@@ -81,6 +83,7 @@ La intervención de Fuatia será un aporte registrado, no una reserva duplicable
 - [P17 · Una órbita con reservas](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-P17)
 - [F11 · Cuatro cuentas y ninguna deuda oculta](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-F11)
 - [E13 · La comida que no flota](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E13)
+- [EP_6 · La ronda de Teodoro](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-EP_6)
 
 ## Relaciones y secretos
 

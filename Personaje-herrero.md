@@ -1,6 +1,6 @@
 # Bruno
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `herrero`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ En AV 281, con dieciocho años, iba a llevar una pieza de unión cuando le pidie
 ## Lo que cambia y lo que todavía pesa
 
 Un encargo de herramienta de rescate le devolvió prestigio y empezó a aceptar todos los siguientes. Una clienta descubrió una unión mal enfriada antes de usarla. Bruno intentó quedarse con la pieza en silencio; Olivia pidió registrar por qué había salido así. Se enfadó con ella porque el informe haría visible algo que prefería presentar como mala suerte. Después comprendió que había empezado a ocultar riesgos para conservar la imagen del sobreviviente útil. Su cansancio podía poner a otros en el mismo peligro que juraba evitar.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 

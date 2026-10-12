@@ -38,6 +38,8 @@ El siguiente documento conserva la planificación original; el contrato anterior
 - [Mirta](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nox_mirta) — [V_nox_mirta · La pieza que nunca salió](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_nox_mirta)
 - [Íñigo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nox_inigo) — [V_nox_inigo · El refugio sin letra pequeña](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_nox_inigo)
 - [Tamara](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nox_tamara) — [V_nox_tamara · La alarma que escuchamos tarde](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_nox_tamara)
+- [Griselda](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nox_griselda) — encargos de su pueblo
+- [Leandro](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-nox_leandro) — encargos de su pueblo
 
 ## Encuentro comunitario
 

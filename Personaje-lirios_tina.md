@@ -1,6 +1,6 @@
 # Tina
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `lirios_tina`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ La captura pequeña le pareció rara porque los trofeos que veía eran grandes. 
 ## Lo que cambia y lo que todavía pesa
 
 Cuando Leo prometió un atajo y encontró la puerta cerrada, Tina se enfadó por esperar una sorpresa que él no conocía. No dejó de querer jugar con él. Alma les ayudó a distinguir cuento y ruta, y Tina pidió que el siguiente mapa incluyera sitios donde se podía descansar. Su arco conserva curiosidad sin enviarla a peligros adultos ni usarla para que Bastián aprenda una lección a costa suya.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 
@@ -79,6 +81,7 @@ Querría preguntar a Fuatia si los peces la llaman de alguna manera distinta. No
 ## Otras historias en las que participa
 
 - [E02 · Una regata sin carrera](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E02)
+- [E_puerto_lirios_2 · El cuaderno de caldos](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_puerto_lirios_2)
 
 ## Relaciones y secretos
 

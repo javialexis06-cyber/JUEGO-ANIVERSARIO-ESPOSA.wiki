@@ -1,6 +1,6 @@
 # Eira
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `nieve_eira`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Los contratos exigían más lana de la que podía obtener respetando capacidad y
 ## Lo que cambia y lo que todavía pesa
 
 Al revisar reservas descubrió que había presupuestado trabajo propio también como ilimitado. La misión reduce entregas, registra bienestar y construye por etapas con insumos reales. Anselmo puede confiar otra vez sin recibir una disculpa grandiosa. El refugio tarda más y sigue siendo un deseo valioso; completarlo deja de exigir que todo el cuidado se considere secundario frente a su inauguración.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 
@@ -79,6 +81,7 @@ Fuatia protege animales y Eira quiere mostrarle el proyecto humano sin fingir qu
 ## Otras historias en las que participa
 
 - [E06 · Una merienda bajo techo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E06)
+- [E_nieveclara_1 · Camas antes de la ventisca](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_nieveclara_1)
 
 ## Relaciones y secretos
 

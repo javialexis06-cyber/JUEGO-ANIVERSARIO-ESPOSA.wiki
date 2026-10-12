@@ -1,6 +1,6 @@
 # Azucena
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `vigilia_azucena`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Un grupo demoró la llamada buscando botín. Al volver, Azucena habló de salida
 ## Lo que cambia y lo que todavía pesa
 
 Celeste soñaba rescates y recibió prohibiciones sobre riesgos que aún no había propuesto. Le mostró a Azucena que estaba negando incluso imaginación. La misión distingue entrenamiento, extracción real y deseo, sin prometer respuestas ilimitadas de un grifo. Puede exigir preparación y permitir que una persona decida retirarse. No obtiene un animal al inventario como agradecimiento.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 

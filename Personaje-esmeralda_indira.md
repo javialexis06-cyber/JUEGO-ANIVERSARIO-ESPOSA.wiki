@@ -1,6 +1,6 @@
 # Indira
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `esmeralda_indira`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Una lectura de maná saturó el sensor. La gráfica parecía estable y ocultó v
 ## Lo que cambia y lo que todavía pesa
 
 La misión conserva señal bruta, calibración y parada segura. Orin había usado una resonancia como aprobación moral y ella conoce lo distinto que significa presión. El maná lunar no es un suministro infinito para bastones; se recupera, procesa y limita. Indira puede lograr una demostración interesante sin convertir una variación en defecto que necesite esconder.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 
@@ -81,6 +83,7 @@ Fuatia ofrece balance elemental, no un sello automático de aprobación de cada 
 - [P18 · Las tres lunas distintas](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-P18)
 - [F11 · Cuatro cuentas y ninguna deuda oculta](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-F11)
 - [E16 · Un dibujo de lo pequeño](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E16)
+- [E_cantera_esmeralda_2 · La fiesta del cupo cumplido](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_cantera_esmeralda_2)
 
 ## Relaciones y secretos
 

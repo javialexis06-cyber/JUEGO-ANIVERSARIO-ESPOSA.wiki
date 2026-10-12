@@ -1,6 +1,6 @@
 # Yago
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `brasa_yago`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Rompió un cuenco frío al moverlo y escondió la pieza. Había recibido permiso
 ## Lo que cambia y lo que todavía pesa
 
 Sol explicó una reparación segura que adultos ejecutarían donde correspondiera. Yago podía dibujar, observar y admitir sin pagar una deuda con trabajo. Rufina escuchó su miedo sin presentar castigo elemental. La misión conserva permiso con nuevas instrucciones; aprender no vuelve al niño responsable del taller. Todavía puede querer un oficio distinto cuando crezca.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 
@@ -79,6 +81,7 @@ Fuatia le parece hermosa y un poco inquietante cuando otros hablan de castigos. 
 ## Otras historias en las que participa
 
 - [E05 · El mapa de las tazas](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E05)
+- [E_brasaviva_2 · La torta de la Noche de las Brasas](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_brasaviva_2)
 
 ## Relaciones y secretos
 

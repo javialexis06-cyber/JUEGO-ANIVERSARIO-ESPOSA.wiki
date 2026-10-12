@@ -1,6 +1,6 @@
 # Olmo
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `esmeralda_olmo`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Olmo aprendió minería con mapas gastados por manos que no firmaban tratados. L
 ## Lo que cambia y lo que todavía pesa
 
 La misión conserva mapa local, extracción real y transferencia. Olmo puede seguir produciendo material sin apropiarse de la historia del territorio. La luna no es un depósito disponible sin permiso y el regreso requiere aire. Una repetición de expedición entrega recursos reales, no un nuevo premio de descubrimiento por cada entrada.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 
@@ -79,6 +81,7 @@ Fuatia siente su extracción y Olmo propone límites de recuperación de terreno
 ## Otras historias en las que participa
 
 - [E16 · Un dibujo de lo pequeño](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E16)
+- [E_cantera_esmeralda_1 · La primera guardia de Quique](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_cantera_esmeralda_1)
 
 ## Relaciones y secretos
 

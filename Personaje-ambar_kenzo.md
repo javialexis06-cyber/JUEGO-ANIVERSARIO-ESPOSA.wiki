@@ -1,6 +1,6 @@
 # Kenzo
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `ambar_kenzo`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Firmó retiro de piezas sin dejar copias. La autorización administrativa era v�
 ## Lo que cambia y lo que todavía pesa
 
 La misión recupera piezas posibles, registra las que aún faltan y acuerda préstamos con retorno. No garantiza devolver todo por una escena. Kenzo mantiene oficio y colaboración externa si existe consentimiento real, copias autorizadas y custodia clara. El tratado principal respeta que un territorio no se vuelve propiedad de quien ayuda a recuperar una ruta.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 
@@ -80,6 +82,7 @@ La omnipresencia de Fuatia no equivale a representación política de Ambarina. 
 
 - [P19 · El precio de una terraza](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-P19)
 - [E18 · La sombra de una conversación](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E18)
+- [E_ambarina_2 · Cometas sobre la terraza](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_ambarina_2)
 
 ## Relaciones y secretos
 

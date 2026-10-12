@@ -1,6 +1,6 @@
 # Bastián
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `lirios_bastian`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ El diseño rápido nació de una demanda concreta: transportar productos antes d
 ## Lo que cambia y lo que todavía pesa
 
 Organizar el cuidado de Tina con Dalia le enseñó una continuidad que no podía garantizar durmiendo en el taller. Compartía vivienda con Olga por costos y sostenía visitas; aun así se avergonzaba cuando alguien preguntaba por qué la hija vivía en otra casa. Quiso demostrar amor regalando un bote pequeño. Tina prefería que llegara antes de la merienda. Su misión combina retirar un plano peligroso y aprender a no reemplazar presencia por objetos.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 

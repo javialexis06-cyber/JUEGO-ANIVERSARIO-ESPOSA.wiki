@@ -1,6 +1,6 @@
 # Tessa
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `orbita_tessa`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Los indicadores estaban correctos y una zona del refugio seguía dañada. Tessa 
 ## Lo que cambia y lo que todavía pesa
 
 La misión añade inspección accesible, parada y límites de aviso, sin simular cuidado real mediante un panel perfecto. Tessa puede fabricar herramientas mejores y conservar usuarios con decisión propia. Una estadística buena no permite negar a quien encuentra daño. Tampoco debe provocar una avería para probar que se toma en serio la crítica.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 

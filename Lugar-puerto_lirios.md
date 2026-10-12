@@ -41,6 +41,8 @@ El siguiente documento conserva la planificación original; el contrato anterior
 - [Teo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-lirios_teo) — [V_lirios_teo · El puerto también es un viaje](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_lirios_teo)
 - [Dalia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-lirios_dalia) — [V_lirios_dalia · El río que no firma fronteras](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_lirios_dalia)
 - [Tina](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-lirios_tina) — [V_lirios_tina · La libreta de lo que vi](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_lirios_tina)
+- [Genaro](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-lirios_genaro) — encargos de su pueblo
+- [Carmela](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-lirios_carmela) — encargos de su pueblo
 
 ## Encuentro comunitario
 

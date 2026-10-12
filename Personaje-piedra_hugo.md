@@ -1,6 +1,6 @@
 # Hugo
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `piedra_hugo`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ La pérdida auditiva parcial fue gradual y no una maldición ni resultado de un 
 ## Lo que cambia y lo que todavía pesa
 
 Julián solicitó señales redundantes para el puerto y Hugo encontró una tarea donde su ajuste servía a todos. La misión incorpora alertas visuales y sonoras, no una cura. Explicar lo que necesita puede despertar alivio y rabia por haber tenido que esconderlo. No se convierte en portavoz de toda discapacidad ni debe narrar intimidad para justificar una señal accesible.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 
@@ -82,6 +84,7 @@ Fuatia puede hablar mediante aire y Hugo le pedirá una aparición que no depend
 - [S09 · La alarma en la canción](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-S09)
 - [E04 · La sinfonía de herramientas quietas](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E04)
 - [T04 · Una marca no es una orden](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-T04)
+- [E_piedralumbre_1 · El botiquín de la cota tres](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_piedralumbre_1)
 
 ## Relaciones y secretos
 

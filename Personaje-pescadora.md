@@ -1,6 +1,6 @@
 # Cora
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `pescadora`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ El torneo le ofreció una respuesta fácil: captura grande, nombre en un cartel 
 ## Lo que cambia y lo que todavía pesa
 
 Olga rechazó comprarle el lote y Cora lo oyó como un ataque a su madre, cuyos ingresos habían sido variables. Empezó a defender a todos los pescadores para no hablar de sí misma. Maite mostró registros donde coincidían la caída de crías y las capturas del torneo. Cora reconoció su propia firma, quiso discutir el método y después dejó la hoja sobre la mesa. La reparación exige reducir ingreso una temporada y negociar el reparto; una disculpa no devuelve al agua lo que ya salió de ella.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 

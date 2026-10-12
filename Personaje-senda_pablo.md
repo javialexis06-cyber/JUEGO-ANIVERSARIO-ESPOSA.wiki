@@ -1,6 +1,6 @@
 # Pablo
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `senda_pablo`. Naturaleza: `alma_en_reparacion`.
 
@@ -39,6 +39,8 @@ La cuenta tenía un error que reconoció. Después respondió tarde a esa amiga,
 ## Lo que cambia y lo que todavía pesa
 
 Murió con treinta y seis años en AV 310 y llegó a Senda como alma en reparación. La misión distingue disculpa del derecho a recibir respuesta, sin usar a la amiga viva como herramienta obligatoria de cierre. Puede aceptar que el vínculo no vuelva a ser el mismo. No es intrínsecamente corrupto ni su silencio se cura pagando un recurso.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 

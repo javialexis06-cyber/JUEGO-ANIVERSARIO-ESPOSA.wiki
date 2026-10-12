@@ -1,6 +1,6 @@
 # Ofelia
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `senda_ofelia`. Naturaleza: `alma_en_reparacion`.
 
@@ -39,6 +39,8 @@ Aceptó el contrato más rentable y dejó una parte abierta. En mensajes hablaba
 ## Lo que cambia y lo que todavía pesa
 
 Murió con cuarenta y dos años en AV 311. Senda no es tortura ni permite que otro pague para comprarle absolución. En su misión identifica promesa, responde por la parte concreta y puede aplazar conversación. La campaña usa una prueba archivada equivalente si aún no quiere seguir; no la obliga a abrirse para que protagonistas avancen. La reparación no exige que una persona viva perdone ni que la casa se rehaga mágicamente por una escena.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 

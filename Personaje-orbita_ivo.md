@@ -1,6 +1,6 @@
 # Ivo
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `orbita_ivo`. Naturaleza: `persona_viva`.
 
@@ -40,6 +40,8 @@ Llegó a la estación hace dos años y leyó las listas de cuidado como orden de
 
 La misión conserva protocolos y abre cartas con emociones comprensibles. Ivo puede decir que quiere permanecer sin probarlo mediante una maniobra arriesgada. Nerea puede sentir miedo sin pedir control sobre toda decisión. No tienen que resolver la discusión en un abrazo orbital: acuerdan datos, frecuencia y lugar para noticias corrientes.
 
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
+
 ## Vida cotidiana fuera de la misión
 
 Dibuja vistas que no pretende publicar y disfruta merendar con Rita mientras alguien más revisa instrumentos. Tras el arco manda una duda antes de que desaparezca del informe. Puede pedir consejo a Nerea sin sentir que entregó nuevamente su edad adulta.
@@ -78,7 +80,7 @@ Fuatia puede sentir el aire que respira y Ivo quiere hablarle de lo que implica 
 
 ## Otras historias en las que participa
 
-Su arco personal sostiene por ahora su participación escrita.
+- [E_estacion_celia_2 · La carta que dio la vuelta](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_estacion_celia_2)
 
 ## Relaciones y secretos
 

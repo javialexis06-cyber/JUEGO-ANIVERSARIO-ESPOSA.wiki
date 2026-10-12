@@ -1,6 +1,6 @@
 # Milena
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `nieve_milena`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ La mejor alumna dejó de preguntar. Milena interpretó el silencio como autonom�
 ## Lo que cambia y lo que todavía pesa
 
 La misión permite comparar sin castigar preguntas y diferencia cultivo perdido de descuido probado. Milena conserva reglas de agua y reposo; no declara que toda práctica vale igual. Su trabajo con Luz exige esa misma claridad sin tono humillante. No puede pedir que la alumna vuelva inmediatamente a confiar para confirmar que ya enseña mejor.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 

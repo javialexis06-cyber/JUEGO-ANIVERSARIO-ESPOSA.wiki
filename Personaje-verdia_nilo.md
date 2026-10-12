@@ -1,6 +1,6 @@
 # Nilo
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `verdia_nilo`. Naturaleza: `cuidador_de_verdia`.
 
@@ -40,6 +40,8 @@ Prometió un destino tranquilo y hubo una dificultad que podía haber explicado.
 
 Murió con cuarenta y siete años en AV 291 y eligió rutas de Verdia sin ser juez de almas. Aquí volvió a prometer serenidad a quien aún sentía miedo. La misión aprende a describir opciones y aceptar pausa. Nadie tiene que atravesar una puerta para demostrar que agradece su servicio y él no transforma cuidado en autoridad sobre reincarnación.
 
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
+
 ## Vida cotidiana fuera de la misión
 
 Disfruta caminar sin destino encargado y volver por un camino diferente. Tras el arco puede decir que no conoce una sensación que el viajero aún no ha vivido. Conserva hospitalidad sin fingir que todas las transiciones serán cómodas.
@@ -78,7 +80,7 @@ Fuatia también quiere proteger y puede ofrecer seguridad mediante castigo. Nilo
 
 ## Otras historias en las que participa
 
-Su arco personal sostiene por ahora su participación escrita.
+- [E_rosal_eterno_1 · La primera noche](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_rosal_eterno_1)
 
 ## Relaciones y secretos
 

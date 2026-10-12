@@ -1,6 +1,6 @@
 # Eliana
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `canalizadora_aura`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Solicitó aprender el oficio de Santa creyendo que Aura la ayudaría a impedir s
 ## Lo que cambia y lo que todavía pesa
 
 Durante una helada ofreció un rito a una familia que llevaba jornadas protegiendo cultivos. Preparó música y flores, pidió que vinieran y tomó el silencio por timidez. Al llegar encontró al padre dormido junto a recipientes y a la madre intentando agradecer sin sostenerse de pie. Eliana empezó a recoger el altar con vergüenza; la mujer le pidió primero cargar agua. Pasaron la tarde trabajando casi sin hablar. Esa escena explica por qué en campaña puede renunciar a una aparición vistosa y organizar comida sin sentir que ha dejado de servir a Aura.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 

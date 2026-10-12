@@ -38,6 +38,8 @@ El siguiente documento conserva la planificación original; el contrato anterior
 - [Kael](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-vigilia_kael) — [V_vigilia_kael · Lo que una estrella no vigila](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_vigilia_kael)
 - [Azucena](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-vigilia_azucena) — [V_vigilia_azucena · La llamada que no se discute](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_vigilia_azucena)
 - [Telmo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-vigilia_telmo) — [V_vigilia_telmo · La copia no ocupa el lugar](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_vigilia_telmo)
+- [Brígida](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-vigilia_brigida) — encargos de su pueblo
+- [Evaristo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-vigilia_evaristo) — encargos de su pueblo
 
 ## Encuentro comunitario
 

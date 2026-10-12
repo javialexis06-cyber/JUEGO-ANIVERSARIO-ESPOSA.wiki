@@ -1,6 +1,6 @@
 # Gonzalo
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `piedra_gonzalo`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Tenía veintiséis años durante el cierre mal comunicado. Sobrevivió sin compr
 ## Lo que cambia y lo que todavía pesa
 
 Cada aniversario pensaba retirar una frase y lo posponía porque temía perder el derecho a reclamar por su brigada. Darío conservaba preguntas, Aurelio conservaba autoridad y el grupo no podía tener una sola memoria limpia. La misión contrasta actas, retira acusación falsa y mantiene exigencia de reparación. Perdonar a Aurelio no es condición de progreso; conservar enojo tampoco autoriza seguir señalando a Bruno. Gonzalo puede aprender una injusticia propia sin aceptar que toda responsabilidad quede diluida en una tragedia.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 
@@ -79,6 +81,7 @@ Comprende el rencor constitutivo de Fuatia y teme lo cómodo que resulta sostene
 ## Otras historias en las que participa
 
 - [S05 · La caja que evitó un duelo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-S05)
+- [E_piedralumbre_1 · El botiquín de la cota tres](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_piedralumbre_1)
 
 ## Relaciones y secretos
 

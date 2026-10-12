@@ -1,6 +1,6 @@
 # Iria
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `senda_iria`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Una persona siguió su plan por miedo a decepcionarla. Iria preguntó si estaba 
 ## Lo que cambia y lo que todavía pesa
 
 Aceptó servicio vivo autorizado en Senda y vuelve al Santuario durante descanso. La misión permite aplazar, negar y buscar una prueba archivada equivalente para que campaña continúe sin forzar almas. Iria puede quedarse disponible sin organizar cada reparación ajena. Aprender a aceptar un no no la convierte en acompañante indiferente ni retira permisos reales del plano.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 
@@ -80,6 +82,7 @@ Con Fuatia hablaría de ayuda que se vuelve deuda. La protección elemental pued
 
 - [P14 · La puerta que admite un no](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-P14)
 - [E10 · La tarde sin pruebas](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E10)
+- [E_travesia_1 · Cuerda a la vista](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_travesia_1)
 
 ## Relaciones y secretos
 

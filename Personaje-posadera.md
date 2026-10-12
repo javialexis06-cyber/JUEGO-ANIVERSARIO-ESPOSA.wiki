@@ -1,6 +1,6 @@
 # Rosa
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `posadera`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Lucio cocinaba más despacio de lo que ella habría elegido y decía que un nego
 ## Lo que cambia y lo que todavía pesa
 
 En AV 306, cuando murió Lucio, visitantes intentaron consolarla describiendo una vida perfecta. Rosa acabó contando una pelea por sal demasiado cara y alguien cambió de tema. Entendió que otros querían un recuerdo sin bordes. Guardó intacta una mesa, pero siguió cobrando habitaciones y encargando leña: la pena no suspendió las cuentas. Permitió que Simón cocinara, luego le corrigió un plato por parecerse poco y otro por parecerse demasiado. Le tomó tiempo reconocer que ninguno podía ocupar el lugar que ella no había decidido dejar libre.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 

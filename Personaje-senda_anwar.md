@@ -1,6 +1,6 @@
 # Anwar
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `senda_anwar`. Naturaleza: `persona_viva`.
 
@@ -40,6 +40,8 @@ Organizó una disculpa y obligó a una víctima a escuchar porque ya estaban reu
 
 La misión permite mediación rechazada, versiones separadas y reparación sin perdón. Anwar está vivo, trabaja con autorización y no representa la ley total de Lara. Debe responder ante procedimientos humanos de cuidado. Puede seguir teniendo talento negociador cuando acepta que un encuentro termine sin foto de ambas partes juntas.
 
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
+
 ## Vida cotidiana fuera de la misión
 
 Le gustan juegos donde el resultado sí es claro y aprende a no extender reglas competitivas a relaciones. Tras el arco pregunta por audiencia y permiso antes de organizar. Puede comer con alguien que no quiera contarle su problema más difícil.
@@ -78,7 +80,7 @@ Fuatia puede dar una sentencia precisa y exigir después reconocimiento. Anwar c
 
 ## Otras historias en las que participa
 
-Su arco personal sostiene por ahora su participación escrita.
+- [E_travesia_2 · El cuaderno de recetas](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_travesia_2)
 
 ## Relaciones y secretos
 

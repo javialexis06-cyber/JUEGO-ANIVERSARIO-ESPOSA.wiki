@@ -1,6 +1,6 @@
 # Zaira
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `bruma_zaira`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Estudiar con Adela amplió métodos y una relación adulta compartida. Podían d
 ## Lo que cambia y lo que todavía pesa
 
 Hubo pacientes que perdió por falta de recursos. Zaira rechazaba convertir esas pérdidas en evidencia contra todo su saber, pero también evitó revisar ocasiones donde sí podía mejorar. Su misión registra dosis, contraindicaciones y nombres de maestras. Reconocer un límite no declara inútil a su abuela. Mantener una memoria no exige aplicar hoy lo que entonces se hizo con herramientas diferentes.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 

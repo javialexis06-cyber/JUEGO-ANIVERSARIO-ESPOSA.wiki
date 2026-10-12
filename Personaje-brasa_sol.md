@@ -1,6 +1,6 @@
 # Sol
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `brasa_sol`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ La pieza ceremonial se rompió y Sol reparó con junta visible. El cliente dijo 
 ## Lo que cambia y lo que todavía pesa
 
 El fragmento de Vael mostró un acabado imposible y Sol lo admiró. La culpa posterior intenta hacerla afirmar que nunca habría querido su método, pero no es verdad: le sedujo la promesa de no fallar. Al descubrir esencias encerradas puede separar belleza y finalidad sin fingir que una marca visible vuelve moral cualquier objeto. Su vasija abierta ofrece un contraejemplo práctico; no hereda sangre divina, no fabrica magia ilimitada y no necesita dominar toda geometría para cuestionar la finalidad que vio.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 
@@ -83,6 +85,7 @@ Fuatia reúne fuego y tierra del proceso que Sol conoce. Le preocupa que la dios
 - [F12 · Confluencia puede cambiar](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-F12)
 - [E05 · El mapa de las tazas](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E05)
 - [T05 · La cuenta de los días castigados](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-T05)
+- [E_brasaviva_1 · El horno grande no se arregla solo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_brasaviva_1)
 
 ## Relaciones y secretos
 

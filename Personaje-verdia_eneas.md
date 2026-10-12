@@ -1,6 +1,6 @@
 # Eneas
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `verdia_eneas`. Naturaleza: `cuidador_de_verdia`.
 
@@ -39,6 +39,8 @@ Un relevo le ofreció tiempo y él lo rechazó porque sabía que otro haría cos
 ## Lo que cambia y lo que todavía pesa
 
 Décadas después sintió curiosidad por reincarnarse. La guardó como si fuera un anuncio de abandono a quienes aún lo visitaban. La misión permite considerar opciones sin obligarlo a decidir durante la escena. No se diseña el próximo bebé, no se garantiza una familia idéntica y el jugador no compra su paso. Eneas puede conservar afecto y desear otra vida; también puede permanecer sin que sea incapacidad de cambiar.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 
@@ -79,6 +81,7 @@ A Fuatia le preguntaría si ser todos los elementos le permite reconocer un dese
 ## Otras historias en las que participa
 
 - [P13 · Dos maneras de recordar](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-P13)
+- [E_rosal_eterno_2 · Rayuela sin cuenta](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_rosal_eterno_2)
 
 ## Relaciones y secretos
 

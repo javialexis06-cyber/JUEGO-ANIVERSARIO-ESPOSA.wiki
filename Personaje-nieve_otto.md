@@ -1,6 +1,6 @@
 # Otto
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `nieve_otto`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Canceló un ascenso para cuidarla y otra brigada tuvo una emergencia. No había 
 ## Lo que cambia y lo que todavía pesa
 
 Al rescatar al grupo de Quirina vio lo fácil que era para otros contar con su disponibilidad sin contratarla. La misión organiza relevos y límites sin prometer rescate seguro para toda imprudencia. Otto puede negarse a una salida y seguir siendo un profesional comprometido. No tiene que conseguir que nunca ocurra nada mientras descansa para conservar el derecho a hacerlo.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 
@@ -79,6 +81,8 @@ Fuatia parece capaz de sentir toda emergencia y Otto comprende cuánto cuesta co
 ## Otras historias en las que participa
 
 - [E06 · Una merienda bajo techo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E06)
+- [E_nieveclara_1 · Camas antes de la ventisca](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_nieveclara_1)
+- [EP_2 · Lo que sabe una casa vieja](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-EP_2)
 
 ## Relaciones y secretos
 

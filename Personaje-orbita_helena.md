@@ -1,6 +1,6 @@
 # Helena
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `orbita_helena`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ En AV 308 aceptó una carga extra para no perder apoyo. Boris había reservado m
 ## Lo que cambia y lo que todavía pesa
 
 La misión publica maniobra, consumo y reserva real. No vuelve inútil el proyecto ni declara que nadie debiera viajar; obliga a sostenerlo con condiciones que una comunidad pueda discutir. Helena tolera que Boris conserve un criterio diferente y también que se cuestionen márgenes suyos. La estación tiene aire, agua y transporte finitos; los protagonistas son visitantes, no nuevos propietarios del puesto.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 
@@ -81,6 +83,7 @@ Fuatia puede ser el aire de la estación y Helena no lo convierte en depósito i
 - [P17 · Una órbita con reservas](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-P17)
 - [F06 · Una alianza sin adoración](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-F06)
 - [S10 · Las cartas de dos negativas](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-S10)
+- [E_estacion_celia_1 · Pan dulce para Boris](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_estacion_celia_1)
 
 ## Relaciones y secretos
 

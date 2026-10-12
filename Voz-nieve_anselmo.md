@@ -1,4 +1,4 @@
-**Estado: guion escrito; no se ha generado ni contratado audio nuevo.**
+**Estado: guion escrito e integrado; las tomas producidas se verifican por ID y firma en medios.json.**
 
 # Anselmo
 

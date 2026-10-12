@@ -1,6 +1,6 @@
 # Alina
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `ambar_alina`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Otros huertos siguieron el anuncio y recibieron menos agua de la necesaria. Alin
 ## Lo que cambia y lo que todavía pesa
 
 La misión corrige necesidades, conserva diversidad y permite reposición acordada. La planta sigue siendo resistente y valiosa; no se vuelve falsa porque la promesa estuviera mal. El clima de Ambarina requiere agua real y calendario, sin cosechas gratis por visitar una ficha. Alina puede vender semilla con límites claros y dejar una variedad local sin convertirla en producto insignia.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 

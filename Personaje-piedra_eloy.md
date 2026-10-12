@@ -1,6 +1,6 @@
 # Eloy
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `piedra_eloy`. Naturaleza: `persona_viva`.
 
@@ -40,6 +40,8 @@ Una ruta que cerró evitó un desprendimiento y el reconocimiento reforzó su ce
 
 Mireya necesitó acceso para revisar una bomba y él rechazó explicar el umbral. Una reparación retrasada afectó a otra cuadrilla. Eloy no eligió ese daño, pero su procedimiento lo hizo más difícil de resolver. La misión introduce apelación y registro sin abrir cada ruta por simpatía. Puede soportar que la revisión confirme su cierre y también que otra evaluación lo modifique.
 
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
+
 ## Vida cotidiana fuera de la misión
 
 Colecciona pequeños modelos de ascensores y disfruta carreras lentas de piezas sobre una mesa. Después del arco no cobra un diálogo como peaje. Al salir del puesto puede pedir consejo sin fingir que conserva la última palabra sobre toda decisión ajena.
@@ -78,7 +80,7 @@ Fuatia le atrae porque siente riesgos que él solo estima. No quiere utilizar es
 
 ## Otras historias en las que participa
 
-Su arco personal sostiene por ahora su participación escrita.
+- [E_piedralumbre_1 · El botiquín de la cota tres](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_piedralumbre_1)
 
 ## Relaciones y secretos
 

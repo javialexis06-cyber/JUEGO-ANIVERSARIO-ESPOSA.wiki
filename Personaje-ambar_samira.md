@@ -1,6 +1,6 @@
 # Samira
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `ambar_samira`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Una tormenta demoró un envío y faltó agua reservada. La posibilidad estaba en
 ## Lo que cambia y lo que todavía pesa
 
 La misión publica intervalo, umbral y alternativa de ruta. No vende certeza de clima ni permite que todo riesgo tenga que resolverse como emergencia. Puede mantener talento y aceptar un reclamo legítimo. Caravanas siguen necesitando agua, además de una voz en la que confiar.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 
@@ -79,6 +81,7 @@ Fuatia puede cambiar aire y agua, pero Samira no atribuye cada tormenta a su ira
 ## Otras historias en las que participa
 
 - [E18 · La sombra de una conversación](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E18)
+- [E_ambarina_2 · Cometas sobre la terraza](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_ambarina_2)
 
 ## Relaciones y secretos
 

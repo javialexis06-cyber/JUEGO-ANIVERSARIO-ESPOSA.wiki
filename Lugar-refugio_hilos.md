@@ -35,6 +35,8 @@ El siguiente documento conserva la planificación original; el contrato anterior
 - [Héctor](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-hilos_hector) — [V_hilos_hector · El ancla que otra mano entiende](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_hilos_hector)
 - [Asha](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-hilos_asha) — [V_hilos_asha · La señal que no inventé](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_hilos_asha)
 - [Elián](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-hilos_elian) — [V_hilos_elian · El día después del día perfecto](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_hilos_elian)
+- [Hermelinda](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-hilos_hermelinda) — encargos de su pueblo
+- [Abel](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-hilos_abel) — encargos de su pueblo
 
 ## Encuentro comunitario
 

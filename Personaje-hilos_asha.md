@@ -1,6 +1,6 @@
 # Asha
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `hilos_asha`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Escapó de una ruta falsa siguiendo una señal cuyo autor desconocía. Al regres
 ## Lo que cambia y lo que todavía pesa
 
 La misión documenta señal, incertidumbre y aporte sin inventar autor. No exige que aparezca un salvador secreto para cerrar correctamente. Asha puede seguir guiando y decir encontrado gracias a un aviso desconocido. Trabaja viva con autorización y no cruza almas como carga sin elección. Con Fabián comparte oficio útil que ha llamado hazaña a ayudas ajenas.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 
@@ -80,6 +82,8 @@ Fuatia puede mandar una corriente y no anunciarse. Asha no le atribuirá cada ay
 
 - [P15 · Una casa que no cambia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-P15)
 - [E11 · Nudos que no atan](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E11)
+- [E_refugio_hilos_1 · La lupa de todos](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_refugio_hilos_1)
+- [EP_4 · La cuerda que vuelve](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-EP_4)
 
 ## Relaciones y secretos
 

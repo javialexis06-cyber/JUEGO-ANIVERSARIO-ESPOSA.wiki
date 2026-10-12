@@ -1,6 +1,6 @@
 # Santiago
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `piedra_santiago`. Naturaleza: `persona_viva`.
 
@@ -40,6 +40,8 @@ Una exploradora no se movía bien con su equipo. Santiago revisó cierres, encon
 
 La misión ofrece variantes de movilidad y reconoce a probadores como personas. La nueva ampliación RPG se limita a armas: sus viejos protectores conservan función de seguridad y relato, sin abrir por ello árboles de armadura o estadísticas globales. Santiago aprende a construir empuñaduras, apoyos y pesos para gustos diferentes. No tiene que abandonar el oficio anterior para dejar de convertir su cuerpo en estándar universal.
 
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
+
 ## Vida cotidiana fuera de la misión
 
 Hace ejercicios de agarre con piezas sin filo, comparte bromas con Petra y quiere una mesa de trabajo ajustable para sí mismo. Después del arco pregunta cómo se usará una espada antes de hablar de su acabado. No exige que todos quieran combate cuerpo a cuerpo.
@@ -78,7 +80,7 @@ Le mostraría a Fuatia una hoja destinada a defender una ruta y no fingiría que
 
 ## Otras historias en las que participa
 
-Su arco personal sostiene por ahora su participación escrita.
+- [E_piedralumbre_2 · Botas para el primer turno](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_piedralumbre_2)
 
 ## Relaciones y secretos
 

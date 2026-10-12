@@ -1,6 +1,6 @@
 # Simón
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `cocinero`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ La reseña elogiosa describió un menú caro y Simón intentó repetirlo incluso
 ## Lo que cambia y lo que todavía pesa
 
 Al morir Lucio, Simón temió que cualquier innovación pareciera falta de respeto. Conservó sabores que no le gustaban y llamó homenaje a la inmovilidad. Un huésped preguntó qué plato era suyo y no supo responder sin nombrar al maestro. Su arco permite cocinar con memoria y autoría propias. Puede agradecer a Rosa la ayuda mientras exige registrar qué ya pagó y qué aún debe. No necesita convertir a Lucio en un maestro equivocado para dejar de repetir todas sus elecciones.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 

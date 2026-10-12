@@ -1,6 +1,6 @@
 # Lía
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `musica`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Los actos oficiales le dieron pago y una audiencia que no tendría sola. Le indi
 ## Lo que cambia y lo que todavía pesa
 
 Renata reparó una correa y cobró menos horas de las trabajadas. Lía interpretó el gesto como cariño; Renata lo describió como una mala costumbre que no quería seguir. Esa conversación adulta ayudó a ambas a no intercambiar amor por disponibilidad. Decidieron una relación privada con acuerdos sobre ensayos, descansos y qué contar a vecinos. No guardan una falta ni preparan una revelación obligatoria. El secreto permite al jugador respetar su límite, y ninguna de las dos debe justificar quién es para ganar el premio.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 

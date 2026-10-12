@@ -1,6 +1,6 @@
 # Dorian
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `nox_dorian`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Clasificó permisos por origen territorial. La revisión era rápida y dejaba fu
 ## Lo que cambia y lo que todavía pesa
 
 La misión hace visibles condiciones y apelación con controles materiales. Los seis trabajadores del Bastión son vivos autorizados en perímetro, no almas inocentes encerradas. Dorian puede mantener límites fuertes y retirar una discriminación. No permite al jugador visitar una celda por amistad ni clasifica como entidad corrupta a un humano incómodo.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 
@@ -80,6 +82,7 @@ Fuatia castiga humanos y Dorian no equipara automáticamente esa sentencia con u
 
 - [P16 · El límite de Nox](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-P16)
 - [E12 · El relevo y la comedia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E12)
+- [E_bastion_velo_2 · Un relevo completo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_bastion_velo_2)
 
 ## Relaciones y secretos
 

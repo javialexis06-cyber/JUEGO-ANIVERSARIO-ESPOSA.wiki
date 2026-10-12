@@ -1,6 +1,6 @@
 # Esteban
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `eco_esteban`. Naturaleza: `cuidador_de_verdia`.
 
@@ -39,6 +39,8 @@ Sobrevivió a una primera evacuación y quiso dar un informe que permitiera actu
 ## Lo que cambia y lo que todavía pesa
 
 Murió con setenta y un años antes del Velo y eligió versiones completas en Verdia. Sigue siglos después, sin ser mortal testigo de eventos posteriores. La misión con Isadora conserva diferencias de puente y ruta sin obligar a que una memoria se borre. Su archivo admite fuente y duda; el jugador no gana derecho a recuerdos privados por necesitar una respuesta para campaña.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 
@@ -81,6 +83,7 @@ El nacimiento de Fuatia llega por registros posteriores, no por experiencia prop
 - [P13 · Dos maneras de recordar](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-P13)
 - [S08 · La ayuda que no llegó](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-S08)
 - [E09 · El ensayo que se detiene](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E09)
+- [E_jardines_eco_2 · La campana torcida](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_jardines_eco_2)
 
 ## Relaciones y secretos
 

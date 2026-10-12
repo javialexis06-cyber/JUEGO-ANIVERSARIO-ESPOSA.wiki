@@ -38,6 +38,8 @@ El siguiente documento conserva la planificación original; el contrato anterior
 - [Baltasar](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-ambar_baltasar) — [V_ambar_baltasar · La cúpula donde se puede respirar](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_ambar_baltasar)
 - [Samira](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-ambar_samira) — [V_ambar_samira · La arena entre dos cifras](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_ambar_samira)
 - [Kenzo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-ambar_kenzo) — [V_ambar_kenzo · El plano que no se arranca](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_ambar_kenzo)
+- [Ezequiel](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-ambar_ezequiel) — encargos de su pueblo
+- [Rocío](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-ambar_rocio) — encargos de su pueblo
 
 ## Encuentro comunitario
 

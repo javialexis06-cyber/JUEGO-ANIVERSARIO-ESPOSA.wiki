@@ -1,6 +1,6 @@
 # Uma
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `fragmentos_uma`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Dexo dijo que no había alternativa y ella aceptó fuera de capacidad. Regresaro
 ## Lo que cambia y lo que todavía pesa
 
 La misión prepara capacidad, alternativas y retorno verificable. Una petición urgente no le entrega oxígeno infinito ni obligación de resolver toda maniobra ajena. Puede ayudar de otro modo cuando salir es inadmisible. El apoyo de Fuatia puede tener lugar sin convertir rescate en recurso renovable garantizado.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 
@@ -79,6 +81,8 @@ Le pediría a Fuatia que explique el balance de un rescate enorme y no utilice d
 ## Otras historias en las que participa
 
 - [E17 · El museo de cosas inútiles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E17)
+- [E_campamento_fragmentos_1 · Las latas de Lázaro](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_campamento_fragmentos_1)
+- [E_campamento_fragmentos_2 · El compost que se enfrió](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_campamento_fragmentos_2)
 
 ## Relaciones y secretos
 

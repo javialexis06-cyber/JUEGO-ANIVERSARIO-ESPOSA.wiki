@@ -1,6 +1,6 @@
 # Roque
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `bruma_roque`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ La rampa era una necesidad real. Gael bloqueó el permiso y Roque sintió que de
 ## Lo que cambia y lo que todavía pesa
 
 Guardó un juguete hecho con retales de aquella rampa y durante un tiempo lo mostró como prueba de aprovechamiento. La misión requiere reparar daño, permisos revisables y módulos hechos con entradas existentes. Puede querer ese juguete sin usarlo para ganar cada disputa. Silvana conserva autoridad sobre suelo y él exige que su evaluación sea explicable. No hace falta que ambos se vuelvan íntimos para colaborar correctamente.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 
@@ -81,6 +83,7 @@ A Fuatia le preguntaría dónde duerme quien protege árboles y no tiene techo. 
 - [F09 · Lo que sostiene una raíz](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-F09)
 - [E03 · El club de los sombreros feos](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E03)
 - [T01 · Un árbol también sostiene una casa](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-T01)
+- [E_brumaverde_2 · Pan para el consejo de talas](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_brumaverde_2)
 
 ## Relaciones y secretos
 

@@ -1,6 +1,6 @@
 # Matea
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `nocturna_matea`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ La nube de ceniza alteró visibilidad y siguió la estrella cuando debía cruzar
 ## Lo que cambia y lo que todavía pesa
 
 La misión conserva dos referencias independientes, coste y aviso de degradación. No exige una persona incapaz de orientarse nunca mal ni acepta que un trayecto exitoso borre consumo adicional. Nocturna orienta tránsito; no convierte almas en combustible ni garantiza por un presagio que la nave esté segura.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 
@@ -80,6 +82,7 @@ La presencia de Fuatia en aire y polvo puede dar un aviso valioso, pero Matea no
 
 - [P18 · Las tres lunas distintas](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-P18)
 - [E15 · Cuentos del lado oscuro](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E15)
+- [E_vigia_nocturna_1 · Noche de mapas](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_vigia_nocturna_1)
 
 ## Relaciones y secretos
 

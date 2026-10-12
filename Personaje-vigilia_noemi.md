@@ -1,6 +1,6 @@
 # Noemí
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `vigilia_noemi`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Encontró ceniza en pacientes que no cruzaron y anunció una causa antes de cont
 ## Lo que cambia y lo que todavía pesa
 
 La misión vuelve a series de muestras, atención y procedencia. Noemí puede retirar una hipótesis y exigir que un síntoma siga siendo atendido. Aldán no queda habilitado a ignorar todo por un informe malo. Durante la reconstrucción pregunta dónde dormirán supervivientes antes de pedir recuerdos útiles para una investigación. No usa cada persona como prueba de que tenía razón.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 
@@ -81,6 +83,7 @@ Si Fuatia castiga a un explotador, Noemí sigue atendiendo necesidades concretas
 - [P10 · La mañana de los nombres](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-P10)
 - [F03 · El hambre detrás del altar](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-F03)
 - [E07 · La postal que no da noticias](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E07)
+- [E_vigilia_2 · Pan sin firma](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_vigilia_2)
 
 ## Relaciones y secretos
 

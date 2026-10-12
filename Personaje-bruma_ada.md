@@ -1,6 +1,6 @@
 # Ada
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `bruma_ada`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Un informe le atribuyó sola un hábitat que una cuadrilla conservaba desde ante
 ## Lo que cambia y lo que todavía pesa
 
 Amira necesitó una medición que contrariaba su plan y Ada supo explicarle por qué un beneficio familiar no borraba el desequilibrio. Oírse decirlo le hizo reconocer lo que aún evitaba en su propia carrera. La misión corrige crédito, comparte seguimiento y permite conservar su empleo ganado. No entrega todo mérito a otros por expiación; aprende a separar trabajo propio de apropiación.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 
@@ -80,6 +82,7 @@ Fuatia le ofrece una mirada material que ninguna muestra alcanza. Ada quiere esc
 
 - [S11 · La parcela que nadie compró](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-S11)
 - [E03 · El club de los sombreros feos](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E03)
+- [E_brumaverde_1 · La casa bajo el aliso viejo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_brumaverde_1)
 
 ## Relaciones y secretos
 

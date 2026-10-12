@@ -1,6 +1,6 @@
 # Mireya
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `piedra_mireya`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Una prioridad mal fijada dejó otra cuadrilla sin agua. Mireya encontró que el 
 ## Lo que cambia y lo que todavía pesa
 
 Eloy cerró acceso a revisión y Mireya necesitó reclamar un criterio legible. Reconoció su propio argumento en aquella negativa. La misión define reservas, parada y fallo comprensible sin generar entradas infinitas. Puede seguir automatizando cuidado mientras acepta que ahorrar tiempo para una familia no permite trasladar todo riesgo a otra. El padre no es una deuda narrativa que deba curarse al completar una bomba.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 
@@ -79,6 +81,7 @@ La omnipresencia de Fuatia le inspira un riesgo: diseñar suponiendo que siempre
 ## Otras historias en las que participa
 
 - [E04 · La sinfonía de herramientas quietas](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E04)
+- [E_piedralumbre_2 · Botas para el primer turno](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_piedralumbre_2)
 
 ## Relaciones y secretos
 

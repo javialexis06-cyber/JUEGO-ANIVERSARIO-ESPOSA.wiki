@@ -1,6 +1,6 @@
 # Sora
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `eco_sora`. Naturaleza: `cuidador_de_verdia`.
 
@@ -39,6 +39,8 @@ Conservó partituras anteriores a la cesión comercial y esperaba devolverlas si
 ## Lo que cambia y lo que todavía pesa
 
 En Verdia organizó un coro y confundió estar invitado con querer cantar. Algunas personas preferían escuchar y ella proponía roles menores en vez de aceptar silencio. La misión abre participación y pausas, preserva procedencia de partituras y permite varias versiones. No fija cuál relación musical representa mejor a una persona fallecida.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 
@@ -80,6 +82,7 @@ Fuatia tiene una voz elemental que no obliga a todo oyente a responder con oraci
 
 - [S06 · El compás que faltaba](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-S06)
 - [E09 · El ensayo que se detiene](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E09)
+- [E_jardines_eco_2 · La campana torcida](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_jardines_eco_2)
 
 ## Relaciones y secretos
 

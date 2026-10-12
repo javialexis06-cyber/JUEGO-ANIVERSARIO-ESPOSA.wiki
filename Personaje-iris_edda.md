@@ -1,6 +1,6 @@
 # Edda
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `iris_edda`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ El animal estaba sano. Edda aceptó captura y después presentó seguridad como 
 ## Lo que cambia y lo que todavía pesa
 
 La misión devuelve donde corresponde con seguimiento autorizado y propone observación sin posesión. No se libera algo en cualquier bioma por obtener un final feliz. Edda conserva ciencia y límite: una criatura útil no tiene obligación de hacerse doméstica. El jugador no recibe ese animal como premio de haberlo rescatado.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 

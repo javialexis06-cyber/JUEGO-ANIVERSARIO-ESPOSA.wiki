@@ -47,6 +47,8 @@ El siguiente documento conserva la planificación original; el contrato anterior
 - [Celino](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-verdia_celino) — [V_verdia_celino · Un puente con permiso en ambas orillas](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_verdia_celino)
 - [Aina](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-verdia_aina) — [V_verdia_aina · El botón que no es un tesoro](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_verdia_aina)
 - [Dimas](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-verdia_dimas) — [V_verdia_dimas · El lote que también enseñó](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_verdia_dimas)
+- [Eulalia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-verdia_eulalia) — encargos de su pueblo
+- [Aníbal](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-verdia_anibal) — encargos de su pueblo
 
 ## Encuentro comunitario
 

@@ -1,6 +1,6 @@
 # Darío
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `minero`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ En AV 281 tenía dieciocho años, la misma edad de Bruno. Entregó una orden cuy
 ## Lo que cambia y lo que todavía pesa
 
 Tiempo después encontró una veta rentable y entregó un plano como definitivo. Vera detectó una zona sin medir y él sostuvo que no cambiaba la ruta. Ambos regresaron a revisarla; una grieta nueva obligaba a cambiar el paso. Nada trágico ocurrió aquella vez y por eso el error fue fácil de esconder. Darío decide contarlo en su arco precisamente porque no quiere necesitar otra desgracia para reconocer límites. Con Bruno puede hablar del placer de encontrar roca, además de la tarde que siempre los vuelve mensajeros de dieciocho años.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 

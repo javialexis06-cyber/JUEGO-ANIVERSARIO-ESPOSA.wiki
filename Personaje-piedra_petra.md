@@ -1,6 +1,6 @@
 # Petra
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `piedra_petra`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Ocultó una inclusión que disminuía resistencia. La joya se quebró y devolvi�
 ## Lo que cambia y lo que todavía pesa
 
 Úrsula necesitó explicar un certificado incorrecto y Petra vio que la apariencia del papel podía ocultar tanto como un corte. Su misión ofrece clasificación legible y reparaciones con límites. Puede mantener piezas de lujo sin prometer invulnerabilidad. Al volver a una gema irregular distingue un gusto personal de un argumento comercial: no hará de cada marca una historia sagrada para justificar precio.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 

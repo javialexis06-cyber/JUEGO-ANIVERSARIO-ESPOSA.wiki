@@ -1,6 +1,6 @@
 # Severo
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `nieve_severo`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Su prudencia sonaba menos memorable que el gran acierto. Anunció un pronóstico
 ## Lo que cambia y lo que todavía pesa
 
 Otto necesitaba saber qué se había medido y Severo respondió con autoridad heredada. La misión distingue datos, intervalo y recomendación práctica. Puede avisar preparación sin predecir desastre y equivocarse sin convertir toda crítica en negación del oficio. Su edad y su archivo le dan experiencia, no derecho a que otros asuman riesgos para proteger su imagen.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 
@@ -79,6 +81,7 @@ La presencia de Fuatia en aire no la convierte en explicación de todo tiempo ad
 ## Otras historias en las que participa
 
 - [E06 · Una merienda bajo techo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E06)
+- [E_nieveclara_1 · Camas antes de la ventisca](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_nieveclara_1)
 
 ## Relaciones y secretos
 

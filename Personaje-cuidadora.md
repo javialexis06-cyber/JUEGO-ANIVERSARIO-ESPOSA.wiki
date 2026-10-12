@@ -1,6 +1,6 @@
 # Mara
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `cuidadora`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ En su primer invierno como responsable convirtió el corral en una demostración
 ## Lo que cambia y lo que todavía pesa
 
 Tenía diecisiete años durante la sequía de AV 294. Transportó agua a establos que no conocía y volvió tan cansada que dejó una sandalia junto al pozo. Una cría murió pese a recibir los cuidados disponibles. Mara sabía que no podía producir agua inexistente; aun así reconstruyó cada visita buscando cinco minutos que le permitieran culparse. Inés le exigió una deuda que consideraba ayuda compartida y ambas discutieron junto a recipientes vacíos. Mara dejó de pedir porque depender le parecía otra ocasión de decepcionar a alguien. Nunca consideró esa muerte un juicio de Fuatia.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 

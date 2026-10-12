@@ -1,6 +1,6 @@
 # Alma
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `maestra`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ La escuela de la sequía empezó con horarios que cambiaban para acompañar repa
 ## Lo que cambia y lo que todavía pesa
 
 Al encontrar registros contradictorios intentó resolverlo antes de hablar con el grupo. Pasaron semanas y estudiantes seguían copiando la lámina. Flora le señaló que enseñar a verificar exigía mostrar también una corrección propia. Su misión incluye revisar el material con adultos responsables; Nina y Leo no se convierten en investigadores enviados a una frontera. Alma distingue la curiosidad que debe recibir respuesta de una carga que no corresponde a niños. Puede ser querida por enseñar y cuestionada por lo que enseñó sin perder toda legitimidad.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 

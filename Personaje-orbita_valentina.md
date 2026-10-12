@@ -1,6 +1,6 @@
 # Valentina
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `orbita_valentina`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ El lote crecía por debajo de previsión. Compró reposición terrestre y dejó 
 ## Lo que cambia y lo que todavía pesa
 
 La misión separa producción, compra y prueba, conserva alimento y corrige promesa. Valentina no debe destruir reposición para hacer visible su culpa. Puede defender una estación dependiente de acuerdos claros mientras estudia reducir esa dependencia. La órbita no convierte plantas en fuentes sin agua ni habilita una cosecha más rápida por narración.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 

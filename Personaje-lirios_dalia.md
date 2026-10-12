@@ -1,6 +1,6 @@
 # Dalia
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `lirios_dalia`. Naturaleza: `persona_viva`.
 
@@ -40,6 +40,8 @@ Apoyó una rectificación del cauce porque prometía proteger su terreno. El diq
 
 Alojar a Tina durante la semana escolar exige horarios, visitas de Bastián y acuerdos que no siempre salen fluidos. Dalia quiere a su sobrina y a veces quiere una tarde sola. Le molesta que pedir relevo parezca rechazarla. Su misión restaura riberas con Silvana y corrige una acusación escrita; en casa aprende a nombrar necesidades sin convertir a la niña en prueba de sacrificio adulto.
 
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
+
 ## Vida cotidiana fuera de la misión
 
 Teje para vender y también una pieza lenta que no promete terminar a nadie. Después del arco conversa con Tina de plantas sin convertir cada paseo en lección. Mantiene coordinación familiar explícita; no se vuelve madre sustituta por compartir vivienda.
@@ -78,7 +80,7 @@ Desea protección de Fuatia para el cultivo, pero admite que ella respaldó una 
 
 ## Otras historias en las que participa
 
-Su arco personal sostiene por ahora su participación escrita.
+- [E_puerto_lirios_1 · Sal para la Fiesta de las Barcas](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_puerto_lirios_1)
 
 ## Relaciones y secretos
 

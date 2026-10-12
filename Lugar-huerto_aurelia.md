@@ -35,6 +35,8 @@ El siguiente documento conserva la planificación original; el contrato anterior
 - [Óscar](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-aurelia_oscar) — [V_aurelia_oscar · La reserva que todavía funciona](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_aurelia_oscar)
 - [Kiara](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-aurelia_kiara) — [V_aurelia_kiara · La visita que no invade](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_aurelia_kiara)
 - [Saúl](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-aurelia_saul) — [V_aurelia_saul · La etiqueta que sabe igual](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_aurelia_saul)
+- [Greta](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-aurelia_greta) — encargos de su pueblo
+- [Jacinto](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-aurelia_jacinto) — encargos de su pueblo
 
 ## Encuentro comunitario
 

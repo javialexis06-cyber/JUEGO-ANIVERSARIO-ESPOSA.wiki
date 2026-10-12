@@ -1,6 +1,6 @@
 # Idalia
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `brasa_idalia`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Durante una erupción un dragón conservó calor en vez de gastarlo todo defendi
 ## Lo que cambia y lo que todavía pesa
 
 El manuscrito de reserva se convirtió en pieza que visitantes querían ver a cualquier costo. Idalia organizó copias y recorridos con distancia, perdiendo atractivo para quienes esperaban un encuentro espectacular. Su misión conserva una alternativa de archivo para la campaña. No exige criar un dragón ni demostrar valentía ante fuego real. Puede defender a la criatura sin declarar inútil la curiosidad humana que la llevó hasta ella.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 

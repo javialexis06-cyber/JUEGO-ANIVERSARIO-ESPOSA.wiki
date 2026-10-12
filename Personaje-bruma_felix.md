@@ -1,6 +1,6 @@
 # Félix
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `bruma_felix`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Una temperatura errónea arruinó una entrega. Félix corrigió el registro para
 ## Lo que cambia y lo que todavía pesa
 
 Intentó aprovechar el lote para disminuir la pérdida, confundiendo recuperar dinero con evitar desperdicio. La prueba no cumplía seguridad y tuvo que descartarlo. Su arco acepta costo, retiro y explicación al afectado. Después puede presentar un resultado pequeño sin usar cada recipiente como demostración de que ya merece permanecer. Su familia sigue siendo una relación que puede retomar sin volver automáticamente al oficio que dejó.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 
@@ -79,6 +81,7 @@ Teme que Fuatia vea descarte como abuso y defiende distinguir una pérdida neces
 ## Otras historias en las que participa
 
 - [E03 · El club de los sombreros feos](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E03)
+- [E_brumaverde_2 · Pan para el consejo de talas](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_brumaverde_2)
 
 ## Relaciones y secretos
 

@@ -35,6 +35,8 @@ El siguiente documento conserva la planificación original; el contrato anterior
 - [Indira](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-esmeralda_indira) — [V_esmeralda_indira · El silencio del sensor lleno](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_esmeralda_indira)
 - [Duna](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-esmeralda_duna) — [V_esmeralda_duna · El verde que no pertenece aquí](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_esmeralda_duna)
 - [Raimundo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-esmeralda_raimundo) — [V_esmeralda_raimundo · La serie de avisos pequeños](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_esmeralda_raimundo)
+- [Herminia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-esmeralda_herminia) — encargos de su pueblo
+- [Quique](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-esmeralda_quique) — encargos de su pueblo
 
 ## Encuentro comunitario
 

@@ -41,6 +41,8 @@ El siguiente documento conserva la planificación original; el contrato anterior
 - [Anwar](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-senda_anwar) — [V_senda_anwar · La disculpa que no cobra](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_senda_anwar)
 - [Ofelia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-senda_ofelia) — [V_senda_ofelia · La casa que dejé esperando](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_senda_ofelia)
 - [Pablo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-senda_pablo) — [V_senda_pablo · Lo que no compra un perdón](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_senda_pablo)
+- [Lorenzo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-senda_lorenzo) — encargos de su pueblo
+- [Socorro](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-senda_socorro) — encargos de su pueblo
 
 ## Encuentro comunitario
 

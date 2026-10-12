@@ -1,6 +1,6 @@
 # Olivia
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `carpintera`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Entró en una cuadrilla donde cobraban por obra cerrada. Su primera puerta era i
 ## Lo que cambia y lo que todavía pesa
 
 Más tarde ganó un concurso con una fachada de tres niveles. El premio exigía que la ejecución fuera suya aunque la idea de las rampas procedía de una usuaria. Aceptó inicialmente y pasó una noche escribiendo cómo justificaría la firma. Al día siguiente pidió corregirla; perdió parte del contrato y la tranquilidad de un ingreso seguro. Renata supo cuánto le costó y dejó de creer que cobrar con justicia era un lujo reservado a quien ya tenía dinero. Olivia conserva el dibujo premiado, sin fingir que nunca quiso verlo con su nombre solo.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 

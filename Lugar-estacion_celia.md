@@ -41,6 +41,8 @@ El siguiente documento conserva la planificación original; el contrato anterior
 - [Ivo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-orbita_ivo) — [V_orbita_ivo · La distancia en dos libretas](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_orbita_ivo)
 - [Said](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-orbita_said) — [V_orbita_said · El turno de quien cuida](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_orbita_said)
 - [Rita](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-orbita_rita) — [V_orbita_rita · La caja en dos columnas](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_orbita_rita)
+- [Marisol](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-orbita_marisol) — encargos de su pueblo
+- [Teodoro](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-orbita_teodoro) — encargos de su pueblo
 
 ## Encuentro comunitario
 

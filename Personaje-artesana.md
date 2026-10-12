@@ -1,6 +1,6 @@
 # Renata
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `artesana`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ El jefe prometía exposición como si pudiera pagarse pan con gente mirando. Ren
 ## Lo que cambia y lo que todavía pesa
 
 Al diseñar para un festival aceptó tareas que excedían la jornada y luego se enfadó porque nadie notaba el sacrificio. Lía se ofreció a ayudar creyendo que una relación permitiría evitar hablar de dinero. Renata distinguió compañía, oficio y factura con torpeza inicial; la conversación les permitió una intimidad menos dependiente. Todavía siente miedo cuando entrega un precio nuevo. Su arco no acaba con una valentía que elimina esa sensación: aprende a sostener el importe aunque le tiemble la mano.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 

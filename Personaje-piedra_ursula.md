@@ -1,6 +1,6 @@
 # Úrsula
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `piedra_ursula`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ El artículo confundió lugar de compra y extracción. Había visto una etiqueta
 ## Lo que cambia y lo que todavía pesa
 
 Petra encontró clientes que conservaban el certificado antiguo. Úrsula quiso explicar que ya no lo usaba; Petra preguntó cómo iban a saberlo quienes no seguían su trabajo. La misión incluye contactar y publicar la cadena de transferencia. No convierte cada vendedor en culpable por asociación ni exige descender para valorar una piedra. Separa conocimiento de posesión y de viaje.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 

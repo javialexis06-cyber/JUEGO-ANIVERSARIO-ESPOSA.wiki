@@ -1,6 +1,6 @@
 # Lázaro
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `fragmentos_lazaro`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Contó cada traslado como hallazgo nuevo y los registros ofrecían más material
 ## Lo que cambia y lo que todavía pesa
 
 La misión distingue recuperación, custodia y transferencia por identidad. No destruye objetos útiles para enseñarle a soltar ni permite desarmar propiedad ajena sin autorización. Puede conservar una colección personal con espacio acordado y dejar de usarla como producción comercial. El campamento comparte recursos finitos, no restituye planetas destruidos.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 
@@ -79,6 +81,7 @@ Fuatia registra una extracción una vez aunque una caja viaje varias rutas. Láz
 ## Otras historias en las que participa
 
 - [E17 · El museo de cosas inútiles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E17)
+- [E_campamento_fragmentos_1 · Las latas de Lázaro](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_campamento_fragmentos_1)
 
 ## Relaciones y secretos
 

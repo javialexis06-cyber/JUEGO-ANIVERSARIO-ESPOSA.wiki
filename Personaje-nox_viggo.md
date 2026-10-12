@@ -1,6 +1,6 @@
 # Viggo
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `nox_viggo`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Los refuerzos ocultaron una grieta que Mirta encontró al seguir un movimiento i
 ## Lo que cambia y lo que todavía pesa
 
 La misión desmonta de forma controlada, deja registro de inspección y mantiene contención. No se rompen sellos de Nox para demostrar libertad ni se convierten celdas en zonas de cosecha. Viggo aprende que un límite fiable debe poder revisarse por personas diferentes. Puede conservar orgullo de ingeniería sin pedir confianza en una superficie perfecta.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 

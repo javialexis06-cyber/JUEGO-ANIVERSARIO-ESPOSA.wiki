@@ -1,6 +1,6 @@
 # Celeste
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `nieve_celeste`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Diseñó una llamada creyendo que una respuesta repetida se convertiría en serv
 ## Lo que cambia y lo que todavía pesa
 
 La misión trabaja señales, ancla y consentimiento sin entregar un grifo ilimitado. Celeste conserva el deseo de ayudar y aprende una ruta alternativa cuando no hay respuesta. Con Azucena también cuestiona la vigilancia que pretende organizar cada salida. Puede aceptar límites de una criatura y reclamar libertad responsable para humanos; ambos cuidados se necesitan.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 

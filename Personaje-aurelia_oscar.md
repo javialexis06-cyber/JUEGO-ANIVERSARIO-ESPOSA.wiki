@@ -1,6 +1,6 @@
 # Óscar
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `aurelia_oscar`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Las baterías perdían capacidad y ocupaban lugar de inspección. Óscar sumaba 
 ## Lo que cambia y lo que todavía pesa
 
 La misión mide capacidad, separa reparación y descarte seguro, conserva reserva útil sin un almacén infinito. No se destruye material para demostrar desprendimiento emocional. Óscar aprende a distinguir lo que puede sostener un retorno de aquello que únicamente lo tranquiliza al contarlo.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 
@@ -79,6 +81,7 @@ La diosa es fuego y aire, y Óscar no le pide almacenar calor sin consecuencia. 
 ## Otras historias en las que participa
 
 - [E14 · El picnic con sombra](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E14)
+- [E_huerto_aurelia_1 · El ventilador que suspira](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_huerto_aurelia_1)
 
 ## Relaciones y secretos
 

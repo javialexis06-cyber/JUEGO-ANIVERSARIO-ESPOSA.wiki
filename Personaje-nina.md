@@ -1,6 +1,6 @@
 # Nina
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `nina`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ El plantón de fresa le parecía un encargo adulto y quería cumplirlo sola. Cua
 ## Lo que cambia y lo que todavía pesa
 
 Durante un proyecto escolar quiso presentar una planta de crecimiento rápido para no volver a mostrar un fracaso. Leo propuso dibujar también lo que no brotaba y Nina lo acusó de querer hacerla quedar mal. Luego pudo ver que él dibujaba rutas sin saber aún todos sus destinos. La misión permite observar, regar según reglas y comparar sin atribuir moral al resultado. Nina puede seguir creyendo en historias de diosas sin sentir que debe obtener una cosecha perfecta para ser digna de protección.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 

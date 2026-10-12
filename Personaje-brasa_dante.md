@@ -1,6 +1,6 @@
 # Dante
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `brasa_dante`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Aceptó un recorrido con mala visibilidad por no devolver el pago. Dijo que cono
 ## Lo que cambia y lo que todavía pesa
 
 Las quejas le hicieron prometer nunca cancelar de nuevo, como si un servicio más heroico reparara el problema. La misión cambia cobro, preparación y devolución, además de una ruta alternativa con valor propio. Un visitante puede escoger no salir y recibir lo correspondiente. Dante conserva deseo de guiar, pero deja de medir talento por la capacidad de negar un límite.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 
@@ -79,6 +81,7 @@ Pediría a Fuatia un viento favorable y no usará esa petición como garantía c
 ## Otras historias en las que participa
 
 - [E05 · El mapa de las tazas](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E05)
+- [E_brasaviva_1 · El horno grande no se arregla solo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_brasaviva_1)
 
 ## Relaciones y secretos
 

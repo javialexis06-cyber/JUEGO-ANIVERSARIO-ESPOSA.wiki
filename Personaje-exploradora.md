@@ -1,6 +1,6 @@
 # Vera
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `exploradora`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Vendió una ruta como fácil porque necesitaba completar su ingreso y otras guí
 ## Lo que cambia y lo que todavía pesa
 
 Tras el rescate quiso impedir todo riesgo ajeno. Corregía planes sin preguntar, evitaba recomendar caminos que otros usaban y respondía a una duda con instrucciones adicionales. Paloma le señaló que estaba convirtiendo acompañar en obtener permiso. Vera dejó de hablarle una semana, convencida de que a nadie importaba la seguridad. Solo después pudo recordar que Ulises le había permitido decidir qué contar. Su arco no consiste en tomar riesgos mayores: aprende a repartir la autoridad sobre un recorrido.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 

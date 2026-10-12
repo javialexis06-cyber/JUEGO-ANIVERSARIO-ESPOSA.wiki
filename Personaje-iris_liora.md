@@ -1,6 +1,6 @@
 # Liora
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `iris_liora`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Sustituyó parte de una variedad local y después registró ganancia sin anotar 
 ## Lo que cambia y lo que todavía pesa
 
 La misión recupera diversidad posible y mantiene comercio con límites. No destruye una planta introducida por ser extranjera ni garantiza una variedad desaparecida mediante magia gratuita. Liora puede apreciar adaptación y conservar lo local sin reducir ambos a bandos. Las semillas regionales seguirán ofreciendo usos distintos, no una sola escalera de rendimiento.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 

@@ -1,6 +1,6 @@
 # Ciro
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `piedra_ciro`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Una tabla de energía le facilitó pedidos y también desplazó placer. Preparab
 ## Lo que cambia y lo que todavía pesa
 
 Simón le propuso probar variantes de efecto equivalente y Ciro preguntó para qué tantas si una rendía bien. Al oírse recordó su mesa inicial. La misión conserva presupuesto de energía y limita acumulación de efectos; además reserva una porción propia. Puede reconocer necesidad real de alimentación sin convertirla en el único significado de sentarse juntos.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 
@@ -79,6 +81,7 @@ Respeta el fuego de Fuatia por el calor que permite cocinar, pero no ofrece hamb
 ## Otras historias en las que participa
 
 - [E04 · La sinfonía de herramientas quietas](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E04)
+- [E_piedralumbre_2 · Botas para el primer turno](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_piedralumbre_2)
 
 ## Relaciones y secretos
 

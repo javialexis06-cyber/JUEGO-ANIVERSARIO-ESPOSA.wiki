@@ -1,6 +1,6 @@
 # Leo
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `nino`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Inventó un atajo para impresionar a Tina durante una actividad del pueblo con s
 ## Lo que cambia y lo que todavía pesa
 
 Alma pidió fechar una revisión y Leo quiso copiar un mapa adulto para que se viera profesional. Vera le mostró símbolos fáciles de leer y explicó que usar otro plano no haría desaparecer lo que faltaba comprobar. La misión mantiene rutas dentro de lugares seguros y distingue imaginación de dato. Tomás también modifica una explicación del canal; Leo descubre que revisar no es algo que adultos ya perfectos exigen a niños. No tiene que resolver el pasado del abuelo para seguir dibujando con él.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 

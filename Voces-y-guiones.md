@@ -1,10 +1,10 @@
 # Voces y guiones
 
-**Guiones completos; audio nuevo pendiente.**
+**Guiones completos; Claude produjo 3.581 tomas y 23 pistas de música.**
 
-2750 líneas para 152 voces; 2749 tomas únicas por hablante/texto, 181192 caracteres únicos. Duración estimada: 211.1 minutos a 145 palabras/minuto; no es una medición de audio ni un presupuesto.
+3590 líneas integradas para 188 voces. Serie inicial de 2750 líneas: 2749 tomas únicas por hablante/texto, 181192 caracteres únicos. Duración estimada: 211.1 minutos a 145 palabras/minuto; no es una medición de audio ni un presupuesto.
 
-No se ha ejecutado generación ni gasto en ElevenLabs. La promoción y los modelos deben comprobarse al producir; los diálogos de pareja necesitan su adaptación antes de ir a la edición de amigos.
+Este exportador no ejecuta generación ni gasto en ElevenLabs; documenta los archivos integrados. La promoción y los modelos deben comprobarse al producir; los diálogos de pareja necesitan su adaptación antes de ir a la edición de amigos.
 
 [Dirección, prioridades y encargos musicales originales; M23 se añade en el contrato de Astra](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Astra-Voces-musica-y-produccion)
 
@@ -162,3 +162,39 @@ No se ha ejecutado generación ni gasto en ElevenLabs. La promoción y los model
 - [Noemí](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-vigilia_noemi)
 - [Telmo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-vigilia_telmo)
 - [Ulises](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-vigilia_ulises)
+- [Ezequiel](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-ambar_ezequiel)
+- [Rocío](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-ambar_rocio)
+- [Greta](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-aurelia_greta)
+- [Jacinto](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-aurelia_jacinto)
+- [Azahar](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-brasa_azahar)
+- [Fermín](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-brasa_fermin)
+- [Fausto](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-bruma_fausto)
+- [Jacinta](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-bruma_jacinta)
+- [Casiano](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-eco_casiano)
+- [Gregoria](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-eco_gregoria)
+- [Herminia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-esmeralda_herminia)
+- [Quique](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-esmeralda_quique)
+- [Lino](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-fragmentos_lino)
+- [Remedios](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-fragmentos_remedios)
+- [Abel](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-hilos_abel)
+- [Hermelinda](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-hilos_hermelinda)
+- [Maia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-iris_maia)
+- [Nahuel](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-iris_nahuel)
+- [Carmela](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-lirios_carmela)
+- [Genaro](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-lirios_genaro)
+- [Casilda](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-nieve_casilda)
+- [Tadeo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-nieve_tadeo)
+- [Bernardo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-nocturna_bernardo)
+- [Celestina](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-nocturna_celestina)
+- [Griselda](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-nox_griselda)
+- [Leandro](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-nox_leandro)
+- [Marisol](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-orbita_marisol)
+- [Teodoro](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-orbita_teodoro)
+- [Amparo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-piedra_amparo)
+- [Lisandro](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-piedra_lisandro)
+- [Lorenzo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-senda_lorenzo)
+- [Socorro](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-senda_socorro)
+- [Aníbal](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-verdia_anibal)
+- [Eulalia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-verdia_eulalia)
+- [Brígida](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-vigilia_brigida)
+- [Evaristo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Voz-vigilia_evaristo)

@@ -1,6 +1,6 @@
 # Elvira
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `nocturna_elvira`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ La exposición la dañó. Elvira había insistido en rareza y no preguntó cuán
 ## Lo que cambia y lo que todavía pesa
 
 La misión programa observación compatible con oscuridad y regreso, sin poner una planta al servicio de cada visita. Elvira puede enseñar una especie mediante dibujo o explicación si no conviene mostrarla directamente. Su interés científico no depende de poseer un ejemplar cada vez ni de producir una escena más impresionante.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 
@@ -79,6 +81,7 @@ Fuatia siente agua y calor de una planta y Elvira quiere escuchar ese conocimien
 ## Otras historias en las que participa
 
 - [E15 · Cuentos del lado oscuro](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E15)
+- [E_vigia_nocturna_2 · La zorra de la baliza siete](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_vigia_nocturna_2)
 
 ## Relaciones y secretos
 

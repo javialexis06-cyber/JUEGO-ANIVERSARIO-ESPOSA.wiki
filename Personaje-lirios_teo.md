@@ -1,6 +1,6 @@
 # Teo
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `lirios_teo`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Aprendió navegación buscando un oficio que le diera placer propio. Una torment
 ## Lo que cambia y lo que todavía pesa
 
 Las cartas con Paloma terminaron enumerando sacrificios. Teo respondía tarde para que ella notara cuánto ocupaba su vida, aunque quería recibir otra noticia. El silencio le daba control y también lo dejaba más solo. Su misión propone relevo concreto y no exige que se convierta en viajero para demostrar amplitud. Puede preferir el puerto y dejar de cobrar esa preferencia como una deuda eterna a su hermana.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 
@@ -79,6 +81,7 @@ Defiende una ruta de salida incluso para quien Fuatia castigue. No por admirar a
 ## Otras historias en las que participa
 
 - [E02 · Una regata sin carrera](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E02)
+- [E_puerto_lirios_2 · El cuaderno de caldos](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_puerto_lirios_2)
 
 ## Relaciones y secretos
 

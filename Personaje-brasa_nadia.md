@@ -1,6 +1,6 @@
 # Nadia
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `brasa_nadia`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Prometió dos cosechas más y el sistema térmico funcionó en una muestra. Hab�
 ## Lo que cambia y lo que todavía pesa
 
 Después evitó proponer cualquier cambio frente al pueblo. Creía que así impediría repetir daño, pero también dejaba infraestructura envejeciendo sin la revisión que podía ofrecer. La misión introduce ensayo reversible y presupuesto comunitario. No concede cosechas extra que ignoren calendario ni autoriza una prueba solo porque puede apagarse: debe incluir qué devuelve y quién soporta una parada.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 
@@ -79,6 +81,7 @@ Quiere trabajar con Fuatia para entender intercambios y teme la tentación de ll
 ## Otras historias en las que participa
 
 - [T07 · Un calor que puede compartirse](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-T07)
+- [E_brasaviva_1 · El horno grande no se arregla solo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_brasaviva_1)
 
 ## Relaciones y secretos
 

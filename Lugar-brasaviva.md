@@ -41,6 +41,8 @@ El siguiente documento conserva la planificación original; el contrato anterior
 - [Dante](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-brasa_dante) — [V_brasa_dante · La excursión que no sale](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_brasa_dante)
 - [Rufina](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-brasa_rufina) — [V_brasa_rufina · El turno de quien abre](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_brasa_rufina)
 - [Yago](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-brasa_yago) — [V_brasa_yago · La grieta de arcilla fría](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_brasa_yago)
+- [Fermín](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-brasa_fermin) — encargos de su pueblo
+- [Azahar](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-brasa_azahar) — encargos de su pueblo
 
 ## Encuentro comunitario
 

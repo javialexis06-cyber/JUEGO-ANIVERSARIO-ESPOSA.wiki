@@ -1,6 +1,6 @@
 # Nazario
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `eco_nazario`. Naturaleza: `cuidador_de_verdia`.
 
@@ -40,6 +40,8 @@ Al conocer contratos de obediencia guardó el libro por vergüenza. Temía que o
 
 Murió con sesenta y seis años en AV 309 y eligió Verdia. La misión registra texto y contexto sin convertir su intimidad en exposición pública. Puede mostrar el libro y reservar detalles propios. Entender una captación no exige ridiculizar a quien buscó alivio ni declarar inocente a quien impuso obediencia.
 
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
+
 ## Vida cotidiana fuera de la misión
 
 Lee comedias que no necesita analizar y sigue encontrando frases bellas en obras imperfectas. Tras el arco separa consuelo personal de recomendación institucional. Puede discutir un mensaje de secta sin convertirse en guía automático de todos los testimonios del archivo.
@@ -78,7 +80,7 @@ Fuatia nace de resentimiento y Nazario comprende lo fácil que resulta escuchar 
 
 ## Otras historias en las que participa
 
-Su arco personal sostiene por ahora su participación escrita.
+- [E_jardines_eco_1 · Contarles a las abejas](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_jardines_eco_1)
 
 ## Relaciones y secretos
 

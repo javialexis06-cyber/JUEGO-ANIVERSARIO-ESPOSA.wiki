@@ -1,6 +1,6 @@
 # Silvana
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `bruma_silvana`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Protegió árboles visibles y permitió retirar otros junto al agua porque parec
 ## Lo que cambia y lo que todavía pesa
 
 Dalia le reclamó daño y Silvana respondió con la historia de AV 221, aunque ninguna había vivido aquel año. Ada encontró registros actuales; Roque pidió un permiso medido para una rampa. La misión exige firmarlo y reconocer una tala propia mal evaluada. No deja de cuidar árboles por compartir decisiones. Su dificultad más íntima es que revisar el relato de su madre se sienta como deslealtad a una persona amada.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 
@@ -79,6 +81,7 @@ Venera a Fuatia, pero no usará esa relación para anular a Roque. Le atrae que 
 ## Otras historias en las que participa
 
 - [F09 · Lo que sostiene una raíz](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-F09)
+- [E_brumaverde_1 · La casa bajo el aliso viejo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_brumaverde_1)
 
 ## Relaciones y secretos
 

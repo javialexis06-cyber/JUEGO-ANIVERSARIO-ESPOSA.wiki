@@ -1,6 +1,6 @@
 # Adela
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `veterinaria`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Con Zaira compartió estudio, vivienda temporal y una relación adulta que ambas
 ## Lo que cambia y lo que todavía pesa
 
 Una atención llegó tarde porque el propietario no entendió una indicación. Adela había escrito lo correcto con un vocabulario que solo colegas podían seguir. Primero defendió su letra y su receta; después comprobó que el error se había repetido en dos hogares. Cambió la ficha, pero mantuvo la anterior detrás de la nueva. Le avergüenza verla y también la necesita para recordar que explicar al final no devuelve un momento perdido. No convierte al propietario en culpable para preservar su autoridad.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 

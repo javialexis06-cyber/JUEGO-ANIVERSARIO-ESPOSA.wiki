@@ -35,6 +35,8 @@ El siguiente documento conserva la planificación original; el contrato anterior
 - [Pía](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-fragmentos_pia) — [V_fragmentos_pia · El prisma bajo otra luz](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_fragmentos_pia)
 - [Lázaro](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-fragmentos_lazaro) — [V_fragmentos_lazaro · Tres nombres para la misma pieza](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_fragmentos_lazaro)
 - [Uma](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-fragmentos_uma) — [V_fragmentos_uma · La reserva de quien rescata](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_fragmentos_uma)
+- [Remedios](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-fragmentos_remedios) — encargos de su pueblo
+- [Lino](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-fragmentos_lino) — encargos de su pueblo
 
 ## Encuentro comunitario
 

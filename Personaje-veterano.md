@@ -1,6 +1,6 @@
 # Aurelio
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `veterano`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Tenía treinta y tres años en AV 281. Firmó una orden ambigua de cierre para q
 ## Lo que cambia y lo que todavía pesa
 
 Al comenzar la Noche volvió a elegir información restringida para evitar pánico. En AV 305 pidió a Damián reservar un reverso mientras organizaban evacuaciones y dejó sin fecha el final de la reserva. Cuando el peligro inmediato cambió, podía revisar la decisión; eligió conservar capacidad de controlar el relato. Reconocerlo amenaza la reputación con la que aún obtiene obediencia. Su misión culmina entregando documentos y aceptando investigación, no celebrando un arrepentimiento privado. Gonzalo tiene derecho a no perdonarlo y el concejo puede relevarlo aunque muchas personas aún lo quieran.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 

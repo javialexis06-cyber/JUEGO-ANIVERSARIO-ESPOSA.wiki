@@ -1,6 +1,6 @@
 # Íñigo
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `nox_inigo`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Las cartas añadieron cláusulas de salida y él evitó preguntar mientras sigui
 ## Lo que cambia y lo que todavía pesa
 
 Su trabajo actual de perímetro incluye evaluación, límites y relevos. No dirige una secta secreta intercambiable con cualquier otro antiguo miembro. En P12 vuelve a Celia como testigo voluntario durante un relevo: no hay que entrar a Nox antes del permiso de campaña. La misión permite responder por su papel sin exigir que toda persona reclutada se declare culpable para recibir comida.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 
@@ -81,6 +83,7 @@ La neutralidad interesada de Fuatia le parece más honesta que una promesa de re
 - [P12 · Una mesa sin juramento](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-P12)
 - [F03 · El hambre detrás del altar](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-F03)
 - [S04 · Los recibos de una cama](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-S04)
+- [E_vigilia_2 · Pan sin firma](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_vigilia_2)
 
 ## Relaciones y secretos
 

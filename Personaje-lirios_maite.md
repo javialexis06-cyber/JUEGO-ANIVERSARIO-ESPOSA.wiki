@@ -1,6 +1,6 @@
 # Maite
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `lirios_maite`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ La compra llegó con instrucciones de densidad pensadas para otro lugar. Maite l
 ## Lo que cambia y lo que todavía pesa
 
 Asumió la pérdida de la especie, pero convirtió prudencia en rechazar cualquier ensayo nuevo. Si nada cambiaba, nadie podría atribuirle otro daño. Dalia le preguntó si la hostilidad protegería también plantas que necesitaban una recuperación distinta. En su misión acepta un ensayo reversible y registra una salida antes de buscar rendimiento. Todavía puede decir que no a un proveedor sin que sea falta de crecimiento personal.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 

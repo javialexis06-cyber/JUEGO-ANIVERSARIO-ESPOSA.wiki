@@ -38,6 +38,8 @@ El siguiente documento conserva la planificación original; el contrato anterior
 - [Nazario](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-eco_nazario) — [V_eco_nazario · La frase que casi creí](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_eco_nazario)
 - [Basilia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-eco_basilia) — [V_eco_basilia · La ofrenda que puede ser nada](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_eco_basilia)
 - [Oriel](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-eco_oriel) — [V_eco_oriel · El permiso de no contar](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-V_eco_oriel)
+- [Gregoria](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-eco_gregoria) — encargos de su pueblo
+- [Casiano](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Personaje-eco_casiano) — encargos de su pueblo
 
 ## Encuentro comunitario
 

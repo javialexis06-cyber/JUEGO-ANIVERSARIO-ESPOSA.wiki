@@ -1,6 +1,6 @@
 # Paloma
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `viajera`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Al trabajar para el Concejo aceptó la regla de no abrir paquetes y la extendió
 ## Lo que cambia y lo que todavía pesa
 
 Teo le reprochó irse cuando el puerto necesitaba trabajo difícil. Ella respondió enumerando peligros de sus viajes, como si el riesgo pudiera saldar cualquier ausencia. Pasaron cartas donde cada uno repetía lo que hacía y ninguno decía qué extrañaba. En su misión acuerdan turnos concretos, manifiestos y derecho de rechazo. No tiene que abandonar rutas para reconciliarse ni Teo tiene que admirar cada regreso. Podrán volver a discutir, ahora sobre una distribución que ambos pueden ver.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 

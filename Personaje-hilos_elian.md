@@ -1,6 +1,6 @@
 # Elián
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `hilos_elian`. Naturaleza: `alma_en_reparacion`.
 
@@ -39,6 +39,8 @@ Durante el incendio huyó dejando al hermano. El hermano sobrevivió: no se inve
 ## Lo que cambia y lo que todavía pesa
 
 Vael ofreció repetir el día anterior sin fuego ni culpa. La casa perfecta tenía gestos familiares y ninguna posibilidad real de decir que no. Elián conservó un recuerdo discrepante que el molde no podía hacer repetir; Tecla lo desestimó antes de escucharlo completo. Salir de la intrusión no lo absuelve ni lo condena a tortura. La misión permite reconocer, ofrecer un testimonio autorizado y aceptar que una respuesta del hermano no puede exigirse. El jugador no reemplaza su voluntad con una elección económica.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 
@@ -81,6 +83,7 @@ La crueldad paciente de Fuatia le recuerda una vida organizada alrededor de una 
 - [P15 · Una casa que no cambia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-P15)
 - [S07 · Una llave para volver tarde](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-S07)
 - [E11 · Nudos que no atan](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E11)
+- [E_refugio_hilos_2 · La canción que se repite](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_refugio_hilos_2)
 
 ## Relaciones y secretos
 

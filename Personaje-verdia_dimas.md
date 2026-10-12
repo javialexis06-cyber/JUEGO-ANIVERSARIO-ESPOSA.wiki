@@ -1,6 +1,6 @@
 # Dimas
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `verdia_dimas`. Naturaleza: `cuidador_de_verdia`.
 
@@ -39,6 +39,8 @@ Ocultó lotes fallidos para no perder confianza en la institución. Pensó que u
 ## Lo que cambia y lo que todavía pesa
 
 Eligió Verdia y empezó a estudiar crecimiento como proceso. Todavía se irritaba con registros de resultados nulos hasta que Amaranta señaló que buscaba defender la colección una vez más. La misión distingue muestra y promesa, anota lo que no brota y permite consultar sin comprar un premio espiritual. Ninguna alma demuestra bondad mediante cosecha perfecta.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 

@@ -1,6 +1,6 @@
 # Belén
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `lirios_belen`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Al ver juveniles en un lote, quiso diseñar una red que devolviera lo pequeño. 
 ## Lo que cambia y lo que todavía pesa
 
 Cora aceptó probar sin convertirla en salvadora del puerto. Belén tuvo que escribir resultados desfavorables y reconocer dónde el diseño anterior todavía funcionaba mejor. Su misión paga reparaciones y acuerda ensayos con quienes usan la red. Sigue buscando una mejora propia y puede desear que su nombre permanezca, siempre que no borre aportes ajenos ni prometa selectividad inexistente.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 
@@ -79,6 +81,7 @@ Ofrecería a Fuatia una red probada, nunca una pieza cuyo brillo garantice bonda
 ## Otras historias en las que participa
 
 - [E02 · Una regata sin carrera](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E02)
+- [E_puerto_lirios_2 · El cuaderno de caldos](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_puerto_lirios_2)
 
 ## Relaciones y secretos
 

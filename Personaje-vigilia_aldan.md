@@ -1,6 +1,6 @@
 # Aldán
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `vigilia_aldan`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ En AV 303 detuvo a una familia por un sello ilegible. Después la ayudó y regis
 ## Lo que cambia y lo que todavía pesa
 
 Su hijo se fue lejos por elección propia. Aldán intentaba conversar enviando recomendaciones como si fueran un itinerario. Ese vínculo no demuestra que sea monstruoso ni lo absuelve de los pasos cerrados. La misión crea apelación y corrige registro particular. Después puede seguir exigiendo equipo o un permiso seguro mientras alguien distinto revise su negativa.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 
@@ -79,6 +81,8 @@ Respeta que Fuatia distinga daño real y teme que convierta precisión en prohib
 ## Otras historias en las que participa
 
 - [P10 · La mañana de los nombres](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-P10)
+- [E_vigilia_2 · Pan sin firma](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_vigilia_2)
+- [E_bastion_velo_2 · Un relevo completo](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_bastion_velo_2)
 
 ## Relaciones y secretos
 

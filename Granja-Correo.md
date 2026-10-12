@@ -117,4 +117,4 @@ No se añaden gráficos ni se presentan las propuestas del reparto como NPC impl
 Siguiente bloque del motor: colecciones y lotes con entregas, progreso y desbloqueos persistidos (I09).
 
 
-Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/bb43f0833eddc749f1ab69193083d80a9337d1c6/juego/web/src/granja-v3/CORREO-INTEGRACION.md). Esta página no certifica la versión de la APK instalada.
+Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/5915a7f8d667f300ac845a6b32a64fbeb1017c76/juego/web/src/granja-v3/CORREO-INTEGRACION.md). Esta página no certifica la versión de la APK instalada.

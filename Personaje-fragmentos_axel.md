@@ -1,6 +1,6 @@
 # Axel
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `fragmentos_axel`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Aceptó una carga que pertenecía a una comunidad evacuada. El vendedor tenía p
 ## Lo que cambia y lo que todavía pesa
 
 La misión contrasta propiedad, custodia y permiso, permite devolución y recuperación autorizada. No abandona todo aprovechamiento de asteroides ni convierte a cada contratista en saqueador automático. Axel puede conservar ingreso por rescatar material que sí fue cedido. Hallar no basta para poseer; trasladar una caja no crea una nueva unidad en inventario.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 
@@ -79,6 +81,7 @@ Fuatia puede recuperar suelo y Axel necesita respetar también comunidad. Un per
 ## Otras historias en las que participa
 
 - [E17 · El museo de cosas inútiles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E17)
+- [E_campamento_fragmentos_2 · El compost que se enfrió](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_campamento_fragmentos_2)
 
 ## Relaciones y secretos
 

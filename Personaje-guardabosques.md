@@ -1,6 +1,6 @@
 # Gael
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `guardabosques`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Detuvo una tala legal que Roque había previsto para una rampa. Había leído el
 ## Lo que cambia y lo que todavía pesa
 
 Al ver la rampa terminada por otra vía, Gael quiso participar en su inauguración y recibió una negativa. Se enfadó porque la reparación le parecía suficiente para recuperar trato. Silvana preguntó a quién pretendía cuidar al insistir en asistir. Su arco revisa permisos reales y deja que Roque no ofrezca amistad inmediata. Puede conservar una defensa firme del bosque sin apropiarse de las necesidades humanas que deben discutir sus límites. No demuestra haber cambiado dejando que cualquier extracción pase.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 

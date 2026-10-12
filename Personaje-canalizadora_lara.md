@@ -1,6 +1,6 @@
 # Serena
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `canalizadora_lara`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Acompañó después a un vecino que no quiso aceptar su muerte. Otros le recomen
 ## Lo que cambia y lo que todavía pesa
 
 La primera extracción de una expedición fallida la dejó esperando una campana que finalmente sonó. Al recibir al grupo todos intentaron describir lo que habían conseguido y nadie quiso decir qué habían perdido. Serena pidió sentarse y encontró que una persona seguía sosteniendo un objeto sin saber para qué. Desde entonces su protocolo empieza por regreso, agua y espacio, no por victoria. Le avergüenza haber repetido una vez «al menos volvieron» demasiado pronto; sabe que una verdad puede convertirse en una manera de no escuchar.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 

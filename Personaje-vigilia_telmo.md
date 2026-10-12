@@ -1,6 +1,6 @@
 # Telmo
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `vigilia_telmo`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Perdió una bolsa en la primera salida y reconstruyó de memoria un mensaje para
 ## Lo que cambia y lo que todavía pesa
 
 Paloma mostró cómo marcar un resumen como tal y conservar fuente disponible. La misión reconstruye cadena y define cuándo no hay dato suficiente. Telmo aprende a explicar ausencia sin abandonar utilidad. No se convierte en narrador de cartas privadas para el jugador: el contenido consentido y la procedencia pública son cosas diferentes.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 
@@ -80,6 +82,7 @@ Le pediría a Fuatia no confundir llevar una sentencia con compartirla. También
 
 - [P02 · La carta sin campana](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-P02)
 - [E07 · La postal que no da noticias](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E07)
+- [E_travesia_2 · El cuaderno de recetas](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_travesia_2)
 
 ## Relaciones y secretos
 

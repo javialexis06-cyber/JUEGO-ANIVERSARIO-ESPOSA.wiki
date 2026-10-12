@@ -1,6 +1,6 @@
 # Fabián
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `senda_fabian`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Aceptó un lote sin reservar retorno. Sabía que dependía de otra disponibilida
 ## Lo que cambia y lo que todavía pesa
 
 La misión separa carga útil, combustible y regreso, manteniendo salidas aplazables. Fabián no puede entregar reserva de otra brigada solo porque su pedido resulte urgente. Reconoce la ayuda sin apropiársela como capacidad personal. Está vivo y no debe sustituir descanso por servicio eterno en un plano de reparación.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 
@@ -79,6 +81,7 @@ Fuatia puede compensar intercambios enormes y Fabián admira ese poder sin trata
 ## Otras historias en las que participa
 
 - [E10 · La tarde sin pruebas](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E10)
+- [EP_4 · La cuerda que vuelve](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-EP_4)
 
 ## Relaciones y secretos
 

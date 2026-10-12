@@ -1,6 +1,6 @@
 # Raimundo
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `esmeralda_raimundo`. Naturaleza: `persona_viva`.
 
@@ -39,6 +39,8 @@ Lo llamaron alarmista y dejó de enviar señales menores. Quería conservar empl
 ## Lo que cambia y lo que todavía pesa
 
 La misión distingue niveles de aviso, confirmación y parada, no convierte cada vibración en motivo de evacuación. Raimundo recupera voz sin exigir que todo termine como él proponía. Su edad le da historia de observación y no autoridad profética. El mineral regional se extrae en circuitos permitidos con retorno preparado.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 
@@ -79,6 +81,7 @@ Fuatia es tierra y Raimundo no espera que responda por toda presión con un terr
 ## Otras historias en las que participa
 
 - [E16 · Un dibujo de lo pequeño](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E16)
+- [E_cantera_esmeralda_1 · La primera guardia de Quique](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Mision-E_cantera_esmeralda_1)
 
 ## Relaciones y secretos
 

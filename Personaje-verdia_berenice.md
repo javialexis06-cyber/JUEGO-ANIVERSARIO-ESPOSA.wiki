@@ -1,6 +1,6 @@
 # Berenice
 
-**Estado: presencia, domicilio, misión personal y recuerdo posterior integrados; la utilidad del premio está conectada; las consecuencias sociales ampliadas siguen en desarrollo.**
+**Estado: presencia, domicilio, historias y vida social integrados. Los 24 vecinos originales conservan sus rutinas; los demás usan agenda, navegación y amistad ampliadas.**
 
 ID estable: `verdia_berenice`. Naturaleza: `cuidador_de_verdia`.
 
@@ -39,6 +39,8 @@ Guardó una carta para evitar un conflicto entre personas que conocía. Planeaba
 ## Lo que cambia y lo que todavía pesa
 
 Murió con sesenta y ocho años en AV 302 y permanecer en Verdia no le otorgó absolución por defecto ni una nueva oportunidad de entregar a un muerto lo que jamás leyó. La misión trabaja consentimiento, copias y devolución. Puede ofrecer acompañamiento sin retener un texto por miedo al resultado. Su historia distingue un arrepentimiento honesto de una fantasía donde el mundo debe conceder una escena de cierre.
+
+[Agenda, amistad, regalos y relaciones disponibles](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Vida-Astra)
 
 ## Vida cotidiana fuera de la misión
 
