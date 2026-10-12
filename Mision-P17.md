@@ -1,8 +1,22 @@
 # P17 · Una órbita con reservas
 
-**Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
+**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
 
-**Adaptación disponible:** el expediente del mismo ID permite investigar, leer testimonios y registrar una decisión. No acredita todos los retos originales ni entrega los efectos del premio diseñado. [Capacidades y límites del motor actual](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Astra-Integracion)
+## Objetivos disponibles en el motor
+
+Abre el menú y selecciona **Campaña**. Leer el expediente antiguo no completa esta misión. [Guardado, pruebas y límites](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Campana-Integracion)
+
+1. Comprobar nave construida, salida y espacio de carga. Lugar: `estacion_celia`, puesto 0, -9.6.
+2. Reservar combustible y energía para el ensayo orbital. Lugar: `estacion_celia`, puesto 0, -9.6.
+
+   Preparar una vez: 1 `combustible_estelar`, 1 `bateria`.
+
+3. Ensayar salida, contingencia y regreso. Lugar: `estacion_celia`, puesto 0, -9.6.
+
+   Orden: Verificar aire → Declarar consumo y reserva → Confirmar puerto de retorno → Ensayar aborto → Volver a puerto.
+
+
+Después de los objetivos, escuchar el giro, elegir el cierre y completar su escena. Reintentar conserva las reservas pagadas.
 
 ## Cómo iniciar
 

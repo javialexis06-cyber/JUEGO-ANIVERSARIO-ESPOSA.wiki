@@ -1,8 +1,22 @@
 # F12 · Confluencia puede cambiar
 
-**Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
+**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
 
-**Adaptación disponible:** el expediente del mismo ID permite investigar, leer testimonios y registrar una decisión. No acredita todos los retos originales ni entrega los efectos del premio diseñado. [Capacidades y límites del motor actual](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Astra-Integracion)
+## Objetivos disponibles en el motor
+
+Abre el menú y selecciona **Campaña**. Leer el expediente antiguo no completa esta misión. [Guardado, pruebas y límites](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Campana-Integracion)
+
+1. Verificar los cuatro sellos y la matriz terminada. Lugar: `confluencia`, puesto 0, -9.6.
+2. Aislar las cuatro amplificaciones antes de intervenir. Lugar: `confluencia`, puesto 0, -9.6.
+
+   Orden: Aislar calor → Aislar humedad → Distribuir soporte → Mantener presión → Separar el retorno falseado.
+
+3. Desmontar el circuito de Forma Fija en la Cámara de los Núcleos. Lugar: `confluencia`, puesto 0, -9.6.
+
+   Una solución de giros absolutos, de celda 1 a 9: 1, 1, 2, 0, 0, 0, 0, 0, 0. La celda 5 es el núcleo y permanece aislada.
+
+
+Después de los objetivos, escuchar el giro, elegir el cierre y completar su escena. Reintentar conserva las reservas pagadas.
 
 ## Cómo iniciar
 

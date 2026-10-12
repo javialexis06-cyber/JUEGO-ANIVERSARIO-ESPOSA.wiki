@@ -1,8 +1,26 @@
 # F03 · El hambre detrás del altar
 
-**Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
+**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
 
-**Adaptación disponible:** el expediente del mismo ID permite investigar, leer testimonios y registrar una decisión. No acredita todos los retos originales ni entrega los efectos del premio diseñado. [Capacidades y límites del motor actual](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Astra-Integracion)
+## Objetivos disponibles en el motor
+
+Abre el menú y selecciona **Campaña**. Leer el expediente antiguo no completa esta misión. [Guardado, pruebas y límites](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Campana-Integracion)
+
+1. Inspeccionar el contrato público del comedor. Lugar: `vigilia`, puesto 0, -9.6.
+2. Pedir permiso y escuchar la respuesta de cada participante. Lugar: `vigilia`.
+
+   Escuchar: nox_inigo (acepta); aplazar conserva una alternativa.
+
+3. Preparar la mesa alternativa antes del cierre. Lugar: `vigilia`, puesto 0, -9.6.
+
+   Preparar una vez: 2 `pan`, 4 `madera`.
+
+4. Cambiar el servicio sin interrumpir la atención. Lugar: `vigilia`, puesto 0, -9.6.
+
+   Orden: Abrir la mesa alternativa → Confirmar plazas y reserva → Trasladar a quien lo desea → Cerrar el horno contaminante → Conservar consulta voluntaria.
+
+
+Después de los objetivos, escuchar el giro, elegir el cierre y completar su escena. Reintentar conserva las reservas pagadas.
 
 ## Cómo iniciar
 

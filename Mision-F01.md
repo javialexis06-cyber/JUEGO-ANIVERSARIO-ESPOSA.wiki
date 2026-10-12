@@ -1,8 +1,23 @@
 # F01 · Lo que bebe un surco
 
-**Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
+**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
 
-**Adaptación disponible:** el expediente del mismo ID permite investigar, leer testimonios y registrar una decisión. No acredita todos los retos originales ni entrega los efectos del premio diseñado. [Capacidades y límites del motor actual](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Astra-Integracion)
+## Objetivos disponibles en el motor
+
+Abre el menú y selecciona **Campaña**. Leer el expediente antiguo no completa esta misión. [Guardado, pruebas y límites](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Campana-Integracion)
+
+1. Medir dos surcos y el canal público. Lugar: `pueblo_sol`, puesto 75.5, 23.4.
+2. Pedir permiso y escuchar la respuesta de cada participante. Lugar: `pueblo_sol`.
+
+   Escuchar: botanica (acepta); aplazar conserva una alternativa.
+
+3. Recorrer los destinos autorizados y conservar sus recibos. Lugar: `pueblo_sol`.
+4. Identificar la causa comprobada. Lugar: `pueblo_sol`, puesto 75.5, 23.4.
+
+   Conclusión comprobada: Un tramo de retorno está detenido.
+
+
+Después de los objetivos, escuchar el giro, elegir el cierre y completar su escena. Reintentar conserva las reservas pagadas.
 
 ## Cómo iniciar
 

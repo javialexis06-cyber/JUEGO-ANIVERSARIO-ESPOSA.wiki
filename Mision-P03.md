@@ -1,8 +1,22 @@
 # P03 · El oficio del regreso
 
-**Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
+**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
 
-**Adaptación disponible:** el expediente del mismo ID permite investigar, leer testimonios y registrar una decisión. No acredita todos los retos originales ni entrega los efectos del premio diseñado. [Capacidades y límites del motor actual](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Astra-Integracion)
+## Objetivos disponibles en el motor
+
+Abre el menú y selecciona **Campaña**. Leer el expediente antiguo no completa esta misión. [Guardado, pruebas y límites](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Campana-Integracion)
+
+1. Revisar herramientas, arma y ración del catálogo. Lugar: `pueblo_sol`, puesto 75.5, 23.4.
+2. Reservar ancla y comida para un ensayo de retorno. Lugar: `pueblo_sol`, puesto 75.5, 23.4.
+
+   Preparar una vez: 2 `madera`, 1 `pan`.
+
+3. Practicar extracción y retorno con una pieza inerte. Lugar: `pueblo_sol`, puesto 75.5, 23.4.
+
+   Orden: Declarar la reserva → Marcar la salida → Aislar la pieza de práctica → Retirar sin ocupar el paso → Regresar al ancla.
+
+
+Después de los objetivos, escuchar el giro, elegir el cierre y completar su escena. Reintentar conserva las reservas pagadas.
 
 ## Cómo iniciar
 

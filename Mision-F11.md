@@ -1,8 +1,22 @@
 # F11 · Cuatro cuentas y ninguna deuda oculta
 
-**Estado: diseño narrativo; estas misiones y sus premios todavía no están integrados al motor.**
+**Estado: contrato jugable en Campaña; el efecto especializado del premio y la producción final siguen en desarrollo.**
 
-**Adaptación disponible:** el expediente del mismo ID permite investigar, leer testimonios y registrar una decisión. No acredita todos los retos originales ni entrega los efectos del premio diseñado. [Capacidades y límites del motor actual](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Astra-Integracion)
+## Objetivos disponibles en el motor
+
+Abre el menú y selecciona **Campaña**. Leer el expediente antiguo no completa esta misión. [Guardado, pruebas y límites](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Campana-Integracion)
+
+1. Confirmar los cuatro sellos independientes de retorno. Lugar: `confluencia`, puesto 0, -9.6.
+2. Fabricar la matriz con componentes de las rutas autorizadas. Lugar: `confluencia`, puesto 0, -9.6.
+
+   Preparar una vez: 1 `confluencia_fuego_mineral`, 1 `confluencia_agua_mineral`, 1 `confluencia_tierra_mineral`, 1 `confluencia_aire_mineral`.
+
+3. Conectar la matriz sin contar una misma reserva dos veces. Lugar: `confluencia`, puesto 0, -9.6.
+
+   Una solución de giros absolutos, de celda 1 a 9: 1, 1, 2, 0, 0, 0, 0, 0, 0. La celda 5 es el núcleo y permanece aislada.
+
+
+Después de los objetivos, escuchar el giro, elegir el cierre y completar su escena. Reintentar conserva las reservas pagadas.
 
 ## Cómo iniciar
 

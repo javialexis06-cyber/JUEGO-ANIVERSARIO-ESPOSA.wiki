@@ -63,4 +63,4 @@ Referencia funcional consultada: [Stardew Valley Wiki — Skills](https://starde
 Quedan pendientes balance prolongado, recompensas adicionales de aprendizaje, habilidades narrativas de las regiones, cambios de profesión, dominio posterior al nivel 10 y progresión social. El bloque siguiente del plan es ganadería: especies que faltan, incubación y acciones productivas propias. Este documento registra una ampliación comprobada, no una entrega del motor completo.
 
 
-Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/17b457bb00dd3cc95446fccecc2d005e85161696/juego/web/src/granja-v3/HABILIDADES-INTEGRACION.md). Esta página no certifica la versión de la APK instalada.
+Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/d1c16f05d668686a8edd04a833fe36fbc6d619da/juego/web/src/granja-v3/HABILIDADES-INTEGRACION.md). Esta página no certifica la versión de la APK instalada.
