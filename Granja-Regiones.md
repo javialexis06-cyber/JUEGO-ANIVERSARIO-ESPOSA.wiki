@@ -87,4 +87,4 @@ escrows, renovación, 24 trabajos, módulos, cuidado, genética y datos dañados
 recursos y posiciones: no certifican economía desde cero, arte final ni rendimiento físico de teléfonos.
 
 
-Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/b60c39ccf20ecf383c921b2be7c067a40d06fb3c/juego/web/src/granja-v3/REGIONES-INTEGRACION.md). Esta página no certifica la versión de la APK instalada.
+Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/b8b042fbcb28f34e8266edf00e3c3b136ed08831/juego/web/src/granja-v3/REGIONES-INTEGRACION.md). Esta página no certifica la versión de la APK instalada.

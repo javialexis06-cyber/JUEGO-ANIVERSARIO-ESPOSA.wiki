@@ -102,4 +102,4 @@ persistencia con dibujo pausado tras arrancar; `verificar-demo.mjs` mantiene la 
 con WebGL real. El recorrido ordinario corresponde al bloque 7. Teléfonos físicos no disponibles.
 
 
-Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/b60c39ccf20ecf383c921b2be7c067a40d06fb3c/juego/web/src/granja-v3/COMUNIDAD-INTEGRACION.md). Esta página no certifica la versión de la APK instalada.
+Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/b8b042fbcb28f34e8266edf00e3c3b136ed08831/juego/web/src/granja-v3/COMUNIDAD-INTEGRACION.md). Esta página no certifica la versión de la APK instalada.

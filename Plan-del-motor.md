@@ -4,6 +4,29 @@
 
 # Plan del motor completo: capacidades, variedad y aceptación
 
+## Auditoría vigente · 12 de octubre de 2026
+
+Se recorren 36 contratos desde una partida nueva por acciones ordinarias y vía técnica. Se conserva
+la V5, los recursos iniciales y la economía; el perfil de Sangre se prepara como entrada externa.
+La prueba de progresión no certifica rendimiento de teléfonos ni todas las ramas de una partida humana.
+Ver [BALANCE-INTEGRACION.md](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Balance) y su evidencia, además de los contratos de cada bloque.
+
+| Frente | Capacidad disponible | Límite de esta entrega |
+|---|---|---|
+| Campaña | 36 principales, 181 adicionales, 727 objetivos y 217 premios únicos; 42 encargos de pueblos conservados | Ramas alternativas verificadas con preparación; recorrido ordinario por vía técnica |
+| Accesos | 28 regiones, 27 rutas, enlaces civiles por contratos y regreso transitable | Las expediciones avanzadas conservan sus construcciones y progresión |
+| Vida social | 178 residentes, 93 domicilios, 154 rutinas ampliadas, regalos, compras, 98 vínculos y recuerdos | Contenido adicional de futuras expansiones y romance configurable sin definir |
+| Regiones | 24 actividades renovables, habitats, cinco colonias con genética y cuidado, seis mecanismos | Formas finales y animación cinematográfica a cargo del frente visual |
+| Pesca y museo | 26 peces, seis artefactos, trampas, 26 colecciones nuevas, seis lotes anteriores y seis vitrinas | La captura manual usa el minijuego común; no 26 minijuegos físicos diferentes |
+| Producción y logística | Colas, reservas, cofres, conectores locales, exportación opcional y carga pagada entre archivos | Los cofres no forman un inventario global instantáneo; la carga necesita una noche y retirada |
+| Comunidad | Cuatro obras con servicios, pedidos semanales y encuentros pendientes recuperables | No se atribuyen nuevas visitas de NPC a obras cuya agenda no fue extendida |
+| Validación | Regresión, ambos builds, navegador, CI e instaladores con SHA concreto | Sin dispositivos físicos: FPS, batería y memoria de Android real no medidos |
+
+La matriz histórica de abajo conserva la línea base V4 del 7 de octubre; sus rótulos «pendiente» no
+son una lista vigente de funciones inexistentes. Tampoco se convierte esta auditoría en certificación
+de paridad completa con juegos o mods externos. El contenido futuro y la producción cinematográfica
+permanecen separados del motor entregado.
+
 ## Campaña, historias y premios integrados · 11 de octubre de 2026
 
 El reparto actual suma 178 NPC y 93 viviendas tras integrar las ampliaciones visuales. La campaña
@@ -18,7 +41,7 @@ La vida social ampliada está conectada para 154 residentes, con posiciones real
 stock y revisión de acuerdos. Ver `VIDA-ASTRA-INTEGRACION.md`.
 Los 24 territorios tienen actividades y conservación; cinco colonias cuentan con módulos y genética.
 Cuatro jefes elementales y dos cámaras conservan alternativas técnicas. Ver `REGIONES-INTEGRACION.md`.
-La lista vigente está en `ASTRA-INTEGRACION.md`: el bloque comunitario está integrado y queda el recorrido ordinario con balance del bloque 7. Los apartados históricos siguientes conservan su fecha
+La lista vigente está en `ASTRA-INTEGRACION.md`: los siete bloques de software están conectados; el recorrido ordinario y sus límites están en [BALANCE-INTEGRACION.md](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Balance). Los apartados históricos siguientes conservan su fecha
 original y no representan una certificación de paridad actual.
 
 ## Base de Astra para producción · 11 de octubre de 2026
@@ -43,7 +66,7 @@ con antorchas/energía o dos recetas más rápidas de cobre/vidrio con los mater
 Los efectos, descubrimientos y pagos persisten; importaciones incoherentes se rechazan y el guardado fallido
 revierte toda la operación. Se conserva V5 y se utilizan paneles sencillos, sin trabajo de arte.
 
-[LIBROS-INTEGRACION.md](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/b60c39ccf20ecf383c921b2be7c067a40d06fb3c/juego/web/src/granja-v3/LIBROS-INTEGRACION.md) documenta fuentes, costes, recetas, API y límites.
+[LIBROS-INTEGRACION.md](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/b8b042fbcb28f34e8266edf00e3c3b136ed08831/juego/web/src/granja-v3/LIBROS-INTEGRACION.md) documenta fuentes, costes, recetas, API y límites.
 K07 pasa a parcial: tres hallazgos y textos técnicos propuestos, sin canon nuevo; faltan libros regionales,
 variedad y conexiones narrativas. K06 sigue parcial aunque ya distingue cuaderno encontrado y leído.
 Siguiente bloque previsto: hallazgos mineros, identificación de geodas/tesoros/artefactos y uso en museo/equipo (F11).
@@ -156,7 +179,7 @@ El sistema de misiones sigue parcial: faltan ampliaciones de encargos especiales
 
 Se documenta la totalidad del reparto propuesto de granja, Ceniza y Sangre, reinos y Astra: **147 identidades**, 142 interlocutores/aliados y cinco figuras del lore. Son **19 núcleos habitados, 76 alojamientos y 142 ejemplos de encargos**. Los 24 IDs del pueblo actual se conservan; los 118 interlocutores nuevos y las escenas de las figuras narrativas siguen pendientes de implementación. Esta fase no cambia el runtime, el guardado ni el estado de aceptación de las capacidades.
 
-[REPARTO-COMPLETO.md](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Catalogo-tecnico-del-reparto) contiene todos los nombres, funciones y encargos. [PLAN-PUEBLOS-MUNDOS.md](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Plan-de-pueblos-y-mundos) contiene distribución, acceso, servicios, restauración, eventos y viviendas. [REPARTO-MUNDOS.json](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/b60c39ccf20ecf383c921b2be7c067a40d06fb3c/juego/web/src/granja-v3/REPARTO-MUNDOS.json) registra IDs y conexiones para futura integración; no se importa automáticamente al motor. La planificación distingue canon recibido de propuestas, conserva los diez destinos de aventura y evita interpretar Nox como una ciudad de almas inocentes o Verdia como una mina de combate.
+[REPARTO-COMPLETO.md](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Catalogo-tecnico-del-reparto) contiene todos los nombres, funciones y encargos. [PLAN-PUEBLOS-MUNDOS.md](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Plan-de-pueblos-y-mundos) contiene distribución, acceso, servicios, restauración, eventos y viviendas. [REPARTO-MUNDOS.json](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/b8b042fbcb28f34e8266edf00e3c3b136ed08831/juego/web/src/granja-v3/REPARTO-MUNDOS.json) registra IDs y conexiones para futura integración; no se importa automáticamente al motor. La planificación distingue canon recibido de propuestas, conserva los diez destinos de aventura y evita interpretar Nox como una ciudad de almas inocentes o Verdia como una mina de combate.
 
 Comprobación de integridad: identidades y nombres únicos, población por núcleo/mundo, viviendas asignadas una vez, 24 IDs actuales preservados, 19 núcleos alcanzables en el grafo propuesto y diez destinos de aventura referenciados. Es evidencia de coherencia de contenido, no de jugabilidad implementada ni de rendimiento físico.
 
@@ -678,4 +701,4 @@ Separar tres comprobaciones: **funciona la regla**, **se puede usar desde la int
 Los nombres e historias de Celia, Aura, Lara, Verdia, Senda, Nox y el espacio se mantienen como material recibido o etiquetas provisionales. La tecnología debe admitir contenido narrativo posterior sin que esta auditoría invente canon, diálogos definitivos o relaciones no autorizadas.
 
 
-Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/b60c39ccf20ecf383c921b2be7c067a40d06fb3c/juego/web/src/granja-v3/PLAN-MOTOR-COMPLETO.md). Esta página no certifica la versión de la APK instalada.
+Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/b8b042fbcb28f34e8266edf00e3c3b136ed08831/juego/web/src/granja-v3/PLAN-MOTOR-COMPLETO.md). Esta página no certifica la versión de la APK instalada.

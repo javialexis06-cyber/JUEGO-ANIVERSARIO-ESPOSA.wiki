@@ -64,4 +64,4 @@ Evidencia del workspace: `work/qa-motor/viviendas-regresion.json`, `viviendas-na
 Son interiores residenciales básicos: el dúplex es una sala compartida, sin planta superior física ni dormitorios privados con puertas propias. Faltan decoración exclusiva más elaborada, habitaciones por niveles de amistad, muebles interactivos, visitas y escenas puestas en escena, restauración mediante misiones y viviendas de los otros pueblos. No hay nuevos servicios de escuela u observatorio por construir una vivienda con ese nombre. No se certifica la paridad completa con Stardew Valley, Expanded o Automate.
 
 
-Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/b60c39ccf20ecf383c921b2be7c067a40d06fb3c/juego/web/src/granja-v3/VIVIENDAS-INTEGRACION.md). Esta página no certifica la versión de la APK instalada.
+Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/b8b042fbcb28f34e8266edf00e3c3b136ed08831/juego/web/src/granja-v3/VIVIENDAS-INTEGRACION.md). Esta página no certifica la versión de la APK instalada.

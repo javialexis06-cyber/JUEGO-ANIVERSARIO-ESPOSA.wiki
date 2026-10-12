@@ -11,7 +11,7 @@ historia, minijuegos, logros de «tal mapa con tal personaje») y el **modo infi
 más se baja. Nada de esto se ha programado todavía: primero se pule aquí.
 
 Fuente: la transcripción de la wiki oficial que hizo Él (deeprockgalactic.wiki.gg, páginas «Survivor:», 134
-páginas, octubre de 2026; guardada en [`docs/referencias/drg-survivor/wiki.md`](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/b60c39ccf20ecf383c921b2be7c067a40d06fb3c/docs/referencias/drg-survivor/wiki.md)),
+páginas, octubre de 2026; guardada en [`docs/referencias/drg-survivor/wiki.md`](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/b8b042fbcb28f34e8266edf00e3c3b136ed08831/docs/referencias/drg-survivor/wiki.md)),
 más las notas de la actualización del modo infinito (abril de 2026).
 
 ---
@@ -387,4 +387,4 @@ igual para los dos, la meta de dificultad de E y los tres minijuegos del refugio
 9. **El familiar** (L7): ¿lo metemos?
 
 
-Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/b60c39ccf20ecf383c921b2be7c067a40d06fb3c/docs/en-obra/sangre-propuesta.md). Esta página no certifica la versión de la APK instalada.
+Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/b8b042fbcb28f34e8266edf00e3c3b136ed08831/docs/en-obra/sangre-propuesta.md). Esta página no certifica la versión de la APK instalada.

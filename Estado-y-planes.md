@@ -8,16 +8,16 @@ La documentación distingue el juego existente de los diseños. El estado de una
 | Supermercado | Juego, niveles y logros existentes | Mejoras según la cola de trabajo |
 | Cien Puertas | 100 acertijos funcionales y revisión de pareja documentada | Continuar ajustes de presentación sin cambiar soluciones sin revisión |
 | Sangre y Ceniza 2 | Cinco fases de expansión completadas en la cola remota | Aceite de lámparas, sellos de Procesión, espejos del castillo y suelo de fuego de la abadía |
-| Lavarse la Cara 2 | Fases 1 y 2 completas; Don Jabón, Monedero y La Ducha integrados | Más escenarios de fase 3; después disfraces, cartas y aventuras |
+| Lavarse la Cara 2 | Fases 1 y 2, La Ducha y La Feria; disfraces, cartas y cajitas integrados por Claude | Más escenarios y aventuras según su cola |
 | Retrete Espacial | Juego existente y edición amigos | Revisión y ampliaciones según cola |
 | Cocina de Chef | Tres restaurantes existentes | Balance y mejoras según cola |
 | Juegos de Mesa | Cinco juegos existentes | Show pendiente de integrar desde rama separada |
 | Sala de Juegos | Seis familias de juegos para amigos | Mantener economías y contenido separados |
-| Granja | Motor V5 y módulos integrados parcialmente | Capacidades pendientes del plan del motor |
+| Granja | Siete bloques de software conectados; recorrido lógico ordinario de 36 contratos | No certifica paridad total ni rendimiento en teléfonos |
 | Cuadernos de mina K07 | Integrados: tres cuadernos, prospección y recetas alternativas | Ampliaciones del plan del motor |
-| Armas de granja | Espada, arco, bastón, cuatro invocaciones y cuatro arenas elementales con jefe propio en su tercer piso; 14 destinos | Museo, obras y balance |
-| Astra ampliada | 28 lugares, 27 rutas, 178 habitantes, 93 domicilios, recursos, 36 contratos principales y encargos de pueblos | vida social ampliada, actividades regionales adicionales y jefes propios |
-| Producción Astra | Catálogo de modelos, 2.750 líneas, 152 guiones y 23 briefs musicales; medios vacíos | Claude puede integrar arte, animaciones, voces y música usando Granja Astra Integracion |
+| Armas de granja | Siete familias, cuatro reguladores y dos cámaras; 16 destinos | Modelos y animación final; rendimiento físico |
+| Astra ampliada | 28 lugares, 27 rutas, 178 habitantes, 93 domicilios, 217 contratos propios y 42 encargos de pueblos | Expansiones, cinemáticas y prueba física |
+| Producción Astra | 3.590 líneas, 3.581 tomas existentes, 23 músicas y contrato de producción | Sustitución de kits, animaciones de historia y mediciones físicas |
 | Sótano de terror y teléfono de crímenes | Ideas iniciales | Diseñar; no existen campañas completas jugables ni guiones cerrados |
 
 El motor completo sigue en desarrollo. La base de regiones y presencia está integrada, incluida Confluencia; las lecturas de expedientes no acreditan los retos finales. Consultar Granja Astra Integracion y la revisión de código en Datos y fuentes.
