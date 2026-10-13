@@ -88,11 +88,11 @@ Para preparar la prueba de navegador: `PESCA_PARTIDA=/tmp/pesca-partida.json nod
 almacenamiento fallido. Usa un escenario preparado y pausa de dibujo declarada; la integración general
 casa/granja conserva WebGL real. No se certifica rendimiento o destreza en teléfonos físicos.
 
-La evidencia de entrega está en [PESCA-VERIFICACION.json](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/89f80a87fd3afe0090dbb2cc3a1298233c0d17ff/juego/web/src/granja-v3/PESCA-VERIFICACION.json): 45 suites sin
+La evidencia de entrega está en [PESCA-VERIFICACION.json](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/ea800a8784689775eab670be589f51a2483a518c/juego/web/src/granja-v3/PESCA-VERIFICACION.json): 45 suites sin
 fallos, 18 comprobaciones lógicas con las 26 especies y 17 comprobaciones de navegador
 (11 de pesca y seis de integración general con WebGL). Incluye firmas de las fuentes y alcance
 de cada escenario. Se incorporan las diez voces del prólogo del frente visual; sus archivos,
 IDs y duraciones se verifican sin generar audio.
 
 
-Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/89f80a87fd3afe0090dbb2cc3a1298233c0d17ff/juego/web/src/granja-v3/PESCA-INTEGRACION.md). Esta página no certifica la versión de la APK instalada.
+Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/ea800a8784689775eab670be589f51a2483a518c/juego/web/src/granja-v3/PESCA-INTEGRACION.md). Esta página no certifica la versión de la APK instalada.

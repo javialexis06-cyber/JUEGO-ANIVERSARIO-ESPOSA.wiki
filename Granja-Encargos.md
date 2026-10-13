@@ -133,4 +133,4 @@ El 11 de octubre se añaden cuatro pedidos por correspondencia, agrupados en dos
 Pendientes: más variedad de pedidos y etapas, ramificaciones y escenas regionales, museo y campañas de otros mundos. No se declaran implementados todos los encargos del reparto ni terminada la equivalencia con Stardew/Expanded/Automate. El siguiente bloque previsto es colecciones y lotes (I09).
 
 
-Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/89f80a87fd3afe0090dbb2cc3a1298233c0d17ff/juego/web/src/granja-v3/ENCARGOS-INTEGRACION.md). Esta página no certifica la versión de la APK instalada.
+Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/ea800a8784689775eab670be589f51a2483a518c/juego/web/src/granja-v3/ENCARGOS-INTEGRACION.md). Esta página no certifica la versión de la APK instalada.

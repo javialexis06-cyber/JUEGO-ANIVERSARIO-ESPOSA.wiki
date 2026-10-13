@@ -89,4 +89,4 @@ Referencia para contrastar los roles de ganado, mascotas y caballo: [Animales](h
 Los encargos de construcción por jornadas se integraron después de esta fase; ver [CARPINTERIA-INTEGRACION.md](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Carpinteria). Los establos nuevos ya utilizan el ciclo de encargo/emplazamiento/obra.
 
 
-Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/89f80a87fd3afe0090dbb2cc3a1298233c0d17ff/juego/web/src/granja-v3/COMPANIA-INTEGRACION.md). Esta página no certifica la versión de la APK instalada.
+Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/ea800a8784689775eab670be589f51a2483a518c/juego/web/src/granja-v3/COMPANIA-INTEGRACION.md). Esta página no certifica la versión de la APK instalada.

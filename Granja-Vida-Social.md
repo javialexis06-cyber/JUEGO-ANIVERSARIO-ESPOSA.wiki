@@ -46,4 +46,4 @@ Evidencia en `work/qa-motor/vida-social-regresion.json`, `social-navegador.json`
 Actualización posterior: los 17 interiores residenciales básicos están conectados; véase VIVIENDAS-INTEGRACION.md. Actualización posterior: los 24 dormitorios privados y sus puertas están integrados; véase DORMITORIOS-INTEGRACION.md. El calendario aún no organiza festivales jugables. Quedan encuentros de los otros 16 habitantes, correo, eventos de más corazones, puesta en escena, festivales y residentes de los otros mundos. No se certifica paridad con Stardew Valley, Expanded o Automate.
 
 
-Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/89f80a87fd3afe0090dbb2cc3a1298233c0d17ff/juego/web/src/granja-v3/VIDA-SOCIAL-INTEGRACION.md). Esta página no certifica la versión de la APK instalada.
+Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/ea800a8784689775eab670be589f51a2483a518c/juego/web/src/granja-v3/VIDA-SOCIAL-INTEGRACION.md). Esta página no certifica la versión de la APK instalada.

@@ -68,4 +68,4 @@ no certifican la economía desde cero ni el rendimiento de teléfonos. Las rutin
 introducen cambios en crecimiento al dormir, genética o cuidados de 48 horas reales.
 
 
-Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/89f80a87fd3afe0090dbb2cc3a1298233c0d17ff/juego/web/src/granja-v3/VIDA-ASTRA-INTEGRACION.md). Esta página no certifica la versión de la APK instalada.
+Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/ea800a8784689775eab670be589f51a2483a518c/juego/web/src/granja-v3/VIDA-ASTRA-INTEGRACION.md). Esta página no certifica la versión de la APK instalada.
