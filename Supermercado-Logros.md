@@ -70,4 +70,4 @@ Generado por `juego/datos/logros.py`.
 - **Leyendas del súper:** vitrinas con acabado dorado en todas las tiendas.
 
 
-Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/d4b3eeeb1b4ce61e495a8d975e52505787d5deec/docs/sistemas/logros.md). Esta página no certifica la versión de la APK instalada.
+Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/ef8c414aa43907ceb7fe3630f41d2b17260ed6d3/docs/sistemas/logros.md). Esta página no certifica la versión de la APK instalada.

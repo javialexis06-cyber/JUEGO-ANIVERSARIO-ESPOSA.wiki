@@ -115,4 +115,4 @@ Para cambiar una pista, se cambia su entrada en `MUSICA_GRANJA` y se vuelve a co
 - Las escenas premium siguen en los cuartos de la casa; los escenarios grandes propios están en `en-obra/escenas-premium.md`.
 
 
-Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/d4b3eeeb1b4ce61e495a8d975e52505787d5deec/docs/sistemas/musica.md). Esta página no certifica la versión de la APK instalada.
+Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/ef8c414aa43907ceb7fe3630f41d2b17260ed6d3/docs/sistemas/musica.md). Esta página no certifica la versión de la APK instalada.

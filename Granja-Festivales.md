@@ -89,4 +89,4 @@ Siguen pendientes concursos regionales más amplios, decoración final, premios 
 cola/prioridad general. Los festivales actuales y sus actividades usan guardado local: no añaden multijugador.
 
 
-Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/d4b3eeeb1b4ce61e495a8d975e52505787d5deec/juego/web/src/granja-v3/FESTIVALES-INTEGRACION.md). Esta página no certifica la versión de la APK instalada.
+Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/ef8c414aa43907ceb7fe3630f41d2b17260ed6d3/juego/web/src/granja-v3/FESTIVALES-INTEGRACION.md). Esta página no certifica la versión de la APK instalada.

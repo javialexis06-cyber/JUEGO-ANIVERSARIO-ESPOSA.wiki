@@ -4,7 +4,7 @@
 
 # Plan del motor completo: capacidades, variedad y aceptación
 
-## Auditoría vigente · 12 de octubre de 2026
+## Auditoría vigente · 13 de octubre de 2026
 
 Se recorren 36 contratos desde una partida nueva por acciones ordinarias y vía técnica. Se conserva
 la V5, los recursos iniciales y la economía; el perfil de Sangre se prepara como entrada externa.
@@ -18,7 +18,7 @@ Ver [BALANCE-INTEGRACION.md](https://github.com/javialexis06-cyber/JUEGO-ANIVERS
 | Vida social | 178 residentes, 93 domicilios, 154 rutinas ampliadas, regalos, compras, 98 vínculos y recuerdos | Contenido adicional de futuras expansiones y romance configurable sin definir |
 | Regiones | 24 actividades renovables, habitats, cinco colonias con genética y cuidado, seis mecanismos | Formas finales y animación cinematográfica a cargo del frente visual |
 | Pesca y museo | 26 peces con sesiones guardadas, picada y seis movimientos de sedal; artefactos, trampas y colecciones | Una misma familia de controles con 26 perfiles; destreza y rendimiento en teléfonos reales no medidos |
-| Cercos y compañeros | Tres vallas sólidas, portón guardado, protección del paso y llamada por rutas | Ganado fuera del corral, reproducción, equipamiento y monturas fantásticas pendientes |
+| Cercos y compañeros | Tres vallas sólidas, portón guardado, protección del paso, llamada y pastoreo libre por rutas con regreso | Bebida, gestación, reproducción y equipo de compañeros, monturas fantásticas y formación de manadas pendientes |
 | Producción y logística | Colas, reservas, cofres, conectores locales, exportación opcional y carga pagada entre archivos | Los cofres no forman un inventario global instantáneo; la carga necesita una noche y retirada |
 | Comunidad | Cuatro obras, pedidos semanales, 52 reuniones con 312 líneas y vecinos presentes; prioridades y decisiones recuperables | Rita e Ivo revisan la terminal; sin nuevas visitas al muelle, galería o banco. Las 312 voces nuevas siguen pendientes |
 | Navegación y rendimiento | Puertas y umbrales, mostradores, retratos, minimapa continuo, cachés acotadas y utilería por instancias | Primera carga y compilación de shaders siguen existiendo; hardware físico sin medir |
@@ -28,6 +28,14 @@ La matriz histórica de abajo conserva la línea base V4 del 7 de octubre; sus r
 son una lista vigente de funciones inexistentes. Tampoco se convierte esta auditoría en certificación
 de paridad completa con juegos o mods externos. El contenido futuro y la producción cinematográfica
 permanecen separados del motor entregado.
+
+## Pastoreo libre · 13 de octubre de 2026
+
+La manada puede salir por los pasos del corral, recorrer terreno propio respetando obstáculos y portones,
+regresar a petición, por lluvia o de noche y conservar posición al recargar. Se activa desde el comedero;
+las rutinas anteriores permanecen por defecto. El cálculo tiene un presupuesto compartido y cachés de sesión;
+caminar no modifica productos, genética o cuidado real. Ver [PASTOREO-INTEGRACION.md](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Pastoreo).
+Esta ampliación no cierra bebida, gestación ni las capacidades pendientes de compañía.
 
 ## Campaña, historias y premios integrados · 11 de octubre de 2026
 
@@ -68,7 +76,7 @@ con antorchas/energía o dos recetas más rápidas de cobre/vidrio con los mater
 Los efectos, descubrimientos y pagos persisten; importaciones incoherentes se rechazan y el guardado fallido
 revierte toda la operación. Se conserva V5 y se utilizan paneles sencillos, sin trabajo de arte.
 
-[LIBROS-INTEGRACION.md](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/d4b3eeeb1b4ce61e495a8d975e52505787d5deec/juego/web/src/granja-v3/LIBROS-INTEGRACION.md) documenta fuentes, costes, recetas, API y límites.
+[LIBROS-INTEGRACION.md](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/ef8c414aa43907ceb7fe3630f41d2b17260ed6d3/juego/web/src/granja-v3/LIBROS-INTEGRACION.md) documenta fuentes, costes, recetas, API y límites.
 K07 pasa a parcial: tres hallazgos y textos técnicos propuestos, sin canon nuevo; faltan libros regionales,
 variedad y conexiones narrativas. K06 sigue parcial aunque ya distingue cuaderno encontrado y leído.
 Siguiente bloque previsto: hallazgos mineros, identificación de geodas/tesoros/artefactos y uso en museo/equipo (F11).
@@ -181,7 +189,7 @@ El sistema de misiones sigue parcial: faltan ampliaciones de encargos especiales
 
 Se documenta la totalidad del reparto propuesto de granja, Ceniza y Sangre, reinos y Astra: **147 identidades**, 142 interlocutores/aliados y cinco figuras del lore. Son **19 núcleos habitados, 76 alojamientos y 142 ejemplos de encargos**. Los 24 IDs del pueblo actual se conservan; los 118 interlocutores nuevos y las escenas de las figuras narrativas siguen pendientes de implementación. Esta fase no cambia el runtime, el guardado ni el estado de aceptación de las capacidades.
 
-[REPARTO-COMPLETO.md](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Catalogo-tecnico-del-reparto) contiene todos los nombres, funciones y encargos. [PLAN-PUEBLOS-MUNDOS.md](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Plan-de-pueblos-y-mundos) contiene distribución, acceso, servicios, restauración, eventos y viviendas. [REPARTO-MUNDOS.json](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/d4b3eeeb1b4ce61e495a8d975e52505787d5deec/juego/web/src/granja-v3/REPARTO-MUNDOS.json) registra IDs y conexiones para futura integración; no se importa automáticamente al motor. La planificación distingue canon recibido de propuestas, conserva los diez destinos de aventura y evita interpretar Nox como una ciudad de almas inocentes o Verdia como una mina de combate.
+[REPARTO-COMPLETO.md](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Catalogo-tecnico-del-reparto) contiene todos los nombres, funciones y encargos. [PLAN-PUEBLOS-MUNDOS.md](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Plan-de-pueblos-y-mundos) contiene distribución, acceso, servicios, restauración, eventos y viviendas. [REPARTO-MUNDOS.json](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/ef8c414aa43907ceb7fe3630f41d2b17260ed6d3/juego/web/src/granja-v3/REPARTO-MUNDOS.json) registra IDs y conexiones para futura integración; no se importa automáticamente al motor. La planificación distingue canon recibido de propuestas, conserva los diez destinos de aventura y evita interpretar Nox como una ciudad de almas inocentes o Verdia como una mina de combate.
 
 Comprobación de integridad: identidades y nombres únicos, población por núcleo/mundo, viviendas asignadas una vez, 24 IDs actuales preservados, 19 núcleos alcanzables en el grafo propuesto y diez destinos de aventura referenciados. Es evidencia de coherencia de contenido, no de jugabilidad implementada ni de rendimiento físico.
 
@@ -703,4 +711,4 @@ Separar tres comprobaciones: **funciona la regla**, **se puede usar desde la int
 Los nombres e historias de Celia, Aura, Lara, Verdia, Senda, Nox y el espacio se mantienen como material recibido o etiquetas provisionales. La tecnología debe admitir contenido narrativo posterior sin que esta auditoría invente canon, diálogos definitivos o relaciones no autorizadas.
 
 
-Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/d4b3eeeb1b4ce61e495a8d975e52505787d5deec/juego/web/src/granja-v3/PLAN-MOTOR-COMPLETO.md). Esta página no certifica la versión de la APK instalada.
+Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/ef8c414aa43907ceb7fe3630f41d2b17260ed6d3/juego/web/src/granja-v3/PLAN-MOTOR-COMPLETO.md). Esta página no certifica la versión de la APK instalada.

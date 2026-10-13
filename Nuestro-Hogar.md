@@ -6,7 +6,7 @@
 
 El juego principal: una casita para Él y Ella. Cada uno abre la app en su celular (Bucaramanga y Medellín), cuida a
 su personaje y consiente al del otro. Lo que hace uno le llega al otro al instante (Supabase, ver
-[`supabase.md`](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/d4b3eeeb1b4ce61e495a8d975e52505787d5deec/docs/sistemas/supabase.md)). El súper de barrio (Súper Manía) queda como **minijuego** que paga monedas para la casa.
+[`supabase.md`](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/ef8c414aa43907ceb7fe3630f41d2b17260ed6d3/docs/sistemas/supabase.md)). El súper de barrio (Súper Manía) queda como **minijuego** que paga monedas para la casa.
 
 
 ## La casa
@@ -355,4 +355,4 @@ marcados (`scripts/generar-sprites-carga.mjs` → `public/carga/` y `src/carga_r
 - Las pestañas de las hojas (tienda, clóset…) no se encogen con listas largas (antes se tapaban los nombres).
 
 
-Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/d4b3eeeb1b4ce61e495a8d975e52505787d5deec/docs/sistemas/nuestro-hogar.md). Esta página no certifica la versión de la APK instalada.
+Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/ef8c414aa43907ceb7fe3630f41d2b17260ed6d3/docs/sistemas/nuestro-hogar.md). Esta página no certifica la versión de la APK instalada.

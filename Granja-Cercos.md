@@ -73,8 +73,8 @@ solo funciona en la granja. Rendimiento y destreza en teléfonos físicos requie
 46 suites sin fallos, 19 casos de cercos y 46 de compañía anterior; builds de pareja y amigos
 correctos. Navegador: 11 comprobaciones de cercos, 11 de pesca compatible y seis del recorrido
 con WebGL y fotos activos. Escenarios preparados, sin certificar teléfonos físicos.
-Evidencia: [CERCOS-VERIFICACION.json](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/d4b3eeeb1b4ce61e495a8d975e52505787d5deec/juego/web/src/granja-v3/CERCOS-VERIFICACION.json). Actos I/II, postales y
+Evidencia: [CERCOS-VERIFICACION.json](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/ef8c414aa43907ceb7fe3630f41d2b17260ed6d3/juego/web/src/granja-v3/CERCOS-VERIFICACION.json). Actos I/II, postales y
 Sangre y Ceniza de Claude integrados hasta `d783b728`; películas y lavado conservados.
 
 
-Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/d4b3eeeb1b4ce61e495a8d975e52505787d5deec/juego/web/src/granja-v3/CERCOS-INTEGRACION.md). Esta página no certifica la versión de la APK instalada.
+Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/ef8c414aa43907ceb7fe3630f41d2b17260ed6d3/juego/web/src/granja-v3/CERCOS-INTEGRACION.md). Esta página no certifica la versión de la APK instalada.

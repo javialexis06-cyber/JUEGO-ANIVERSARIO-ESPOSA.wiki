@@ -2,10 +2,10 @@
 
 La wiki se exporta desde documentos y catálogos estructurados; no carga estos datos automáticamente en el juego.
 
-- Documentación remota de juegos: [d4b3eee](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/tree/d4b3eeeb1b4ce61e495a8d975e52505787d5deec), rama `claude/supermarket-mania-minigame-xn2it8`.
+- Documentación remota de juegos: [ef8c414](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/tree/ef8c414aa43907ceb7fe3630f41d2b17260ed6d3), rama `claude/supermarket-mania-minigame-xn2it8`.
 - Show: [ab7d01a](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/tree/ab7d01a9ff836b529526b33a54c06e7b50bf14ab), rama `trabajo/show`, pendiente de integración.
-- Biblia Astra: [`docs/narrativa`](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/tree/d4b3eeeb1b4ce61e495a8d975e52505787d5deec/docs/narrativa), incorporada a la revisión del juego; base parcial de regiones, presencia, expedientes y reproducción de escenas integrada.
-- Base Astra, cuadernos K07 y armas: código integrado en la revisión `d4b3eee`; el motor completo y los efectos especializados de premios siguen en desarrollo; Campaña incorpora 36 contratos principales.
+- Biblia Astra: [`docs/narrativa`](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/tree/ef8c414aa43907ceb7fe3630f41d2b17260ed6d3/docs/narrativa), incorporada a la revisión del juego; base parcial de regiones, presencia, expedientes y reproducción de escenas integrada.
+- Base Astra, cuadernos K07 y armas: código integrado en la revisión `ef8c414`; el motor completo y los efectos especializados de premios siguen en desarrollo; Campaña incorpora 36 contratos principales.
 
 Para actualizar se usa `docs/wiki/generar.py` desde el repositorio del juego, con una revisión remota explícita y un checkout separado de la wiki. El exportador no hace commits ni pushes. Los NPC usan IDs estables y cada misión enlaza la recompensa de su catálogo.
 
@@ -30,6 +30,6 @@ Los recuerdos privados, las conversaciones personales y los datos de salud no se
 - [datos/vidas.json](https://raw.githubusercontent.com/wiki/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/datos/vidas.json)
 
 
-## Instaladores verificados
+## Publicación y compilación
 
-La versión [219](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/releases/tag/apk-219) compila `d4b3eeeb1b4ce61e495a8d975e52505787d5deec` e incluye este bloque del motor. Los cuatro trabajos terminaron correctamente y sus descargas respondieron HTTP 200. [Detalles y alcance](Granja-Fluidez). Esta verificación corresponde a esa versión; los avances posteriores de otras ramas requieren su propia compilación.
+El motor de pastoreo está publicado en `ef8c414a`; [alcance y comprobaciones](Granja-Pastoreo). Su instalador está pendiente de otra compilación manual. La última entrega de instaladores comprobada aquí es [219](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/releases/tag/apk-219), commit `d4b3eeeb`, con los cuatro trabajos correctos y descargas HTTP 200; no incluye el pastoreo posterior.

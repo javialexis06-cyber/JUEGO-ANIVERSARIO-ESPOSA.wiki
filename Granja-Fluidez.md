@@ -17,6 +17,8 @@ La navegación libre del ganado, la reproducción y el equipo de compañeros y l
 
 Comprobación registrada: `2026-10-13 America/Bogota (fecha del cliente)` (Colombia). [Evidencia de publicación y recorrido](https://raw.githubusercontent.com/wiki/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/verificacion/fluidez-publicacion219.json).
 
+El bloque posterior de [pastoreo libre](Granja-Pastoreo) requiere una compilación posterior a esta versión 219.
+
 **Estado: contrato de integración del motor. Consultar las limitaciones del documento.**
 
 # Puertas, mostradores, mapas y rendimiento
@@ -104,7 +106,7 @@ completo, de 8,5 a 3,5 ms. El dibujo pasa de 408 a 351 llamadas, con aproximadam
 más de triángulos por agrupación. La sincronización forzada mide 3,1 ms frente a 1,8 ms;
 la selección evita ese trabajo. Son mediciones del contenedor, no FPS físicos.
 
-Evidencia y límites: [FLUIDEZ-VERIFICACION.json](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/d4b3eeeb1b4ce61e495a8d975e52505787d5deec/juego/web/src/granja-v3/FLUIDEZ-VERIFICACION.json).
+Evidencia y límites: [FLUIDEZ-VERIFICACION.json](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/ef8c414aa43907ceb7fe3630f41d2b17260ed6d3/juego/web/src/granja-v3/FLUIDEZ-VERIFICACION.json).
 
 Los nuevos modelos de Claude de `dce94b06` (herramientas, monstruos, vetas, invernadero y envíos)
 se incorporaron antes de repetir regresión, ambos builds y los recorridos de navegador.
@@ -120,4 +122,4 @@ el recorrido general con dibujo/fotos y los once casos de cercos y compañeros; 
 del motor/navegación verificadas no cambian.
 
 
-Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/d4b3eeeb1b4ce61e495a8d975e52505787d5deec/juego/web/src/granja-v3/FLUIDEZ-INTEGRACION.md). Esta página no certifica la versión de la APK instalada.
+Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/ef8c414aa43907ceb7fe3630f41d2b17260ed6d3/juego/web/src/granja-v3/FLUIDEZ-INTEGRACION.md). Esta página no certifica la versión de la APK instalada.

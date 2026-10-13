@@ -9,7 +9,7 @@ Pedido de Él: terminar de completar Lavarse la cara con las armas, mejoras, mod
 y las clases serias). Nada de esto se ha programado todavía: primero se pule aquí con él.
 
 Fuente: la transcripción de la wiki de Vampire Survivors que hizo Él (vampire.survivors.wiki, ~1 870 páginas,
-octubre de 2026; en [`docs/referencias/vampire-survivors/`](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/d4b3eeeb1b4ce61e495a8d975e52505787d5deec/docs/referencias/vampire-survivors)), sobre todo las páginas
+octubre de 2026; en [`docs/referencias/vampire-survivors/`](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/ef8c414aa43907ceb7fe3630f41d2b17260ed6d3/docs/referencias/vampire-survivors)), sobre todo las páginas
 «Weapons», «Evolution», «Passive items», «Arcanas», «PowerUps», «Pickups», «Relics», «Stages», «Merchant», «Coffin»,
 «Limit Break», «Random Events» y «Adventures». Se toma el **juego base**; de las expansiones solo ideas sueltas que
 caen bien en el baño.
@@ -276,4 +276,4 @@ versión neutra para los amigos, y los ids nuevos no reemplazan ninguno viejo (n
    - les cancelaron los vuelos a Cartagena y a ella le tocó dormir en el aeropuerto mientras él dormía en un hotel.
 
 
-Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/d4b3eeeb1b4ce61e495a8d975e52505787d5deec/docs/en-obra/lavado-propuesta.md). Esta página no certifica la versión de la APK instalada.
+Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/ef8c414aa43907ceb7fe3630f41d2b17260ed6d3/docs/en-obra/lavado-propuesta.md). Esta página no certifica la versión de la APK instalada.
