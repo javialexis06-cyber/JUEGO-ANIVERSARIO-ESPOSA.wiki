@@ -18,6 +18,7 @@ Ver [BALANCE-INTEGRACION.md](https://github.com/javialexis06-cyber/JUEGO-ANIVERS
 | Vida social | 178 residentes, 93 domicilios, 154 rutinas ampliadas, regalos, compras, 98 vínculos y recuerdos | Contenido adicional de futuras expansiones y romance configurable sin definir |
 | Regiones | 24 actividades renovables, habitats, cinco colonias con genética y cuidado, seis mecanismos | Formas finales y animación cinematográfica a cargo del frente visual |
 | Pesca y museo | 26 peces con sesiones guardadas, picada y seis movimientos de sedal; artefactos, trampas y colecciones | Una misma familia de controles con 26 perfiles; destreza y rendimiento en teléfonos reales no medidos |
+| Cercos y compañeros | Tres vallas sólidas, portón guardado, protección del paso y llamada por rutas | Ganado fuera del corral, reproducción, equipamiento y monturas fantásticas pendientes |
 | Producción y logística | Colas, reservas, cofres, conectores locales, exportación opcional y carga pagada entre archivos | Los cofres no forman un inventario global instantáneo; la carga necesita una noche y retirada |
 | Comunidad | Cuatro obras, pedidos semanales, 52 reuniones con 312 líneas y vecinos presentes; prioridades y decisiones recuperables | Rita e Ivo revisan la terminal; sin nuevas visitas al muelle, galería o banco. Las 312 voces nuevas siguen pendientes |
 | Validación | Regresión, ambos builds, navegador, CI e instaladores con SHA concreto | Sin dispositivos físicos: FPS, batería y memoria de Android real no medidos |
@@ -66,7 +67,7 @@ con antorchas/energía o dos recetas más rápidas de cobre/vidrio con los mater
 Los efectos, descubrimientos y pagos persisten; importaciones incoherentes se rechazan y el guardado fallido
 revierte toda la operación. Se conserva V5 y se utilizan paneles sencillos, sin trabajo de arte.
 
-[LIBROS-INTEGRACION.md](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/3e661c2da15eee5ad13e07c898bf6ed016b426d2/juego/web/src/granja-v3/LIBROS-INTEGRACION.md) documenta fuentes, costes, recetas, API y límites.
+[LIBROS-INTEGRACION.md](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/89f80a87fd3afe0090dbb2cc3a1298233c0d17ff/juego/web/src/granja-v3/LIBROS-INTEGRACION.md) documenta fuentes, costes, recetas, API y límites.
 K07 pasa a parcial: tres hallazgos y textos técnicos propuestos, sin canon nuevo; faltan libros regionales,
 variedad y conexiones narrativas. K06 sigue parcial aunque ya distingue cuaderno encontrado y leído.
 Siguiente bloque previsto: hallazgos mineros, identificación de geodas/tesoros/artefactos y uso en museo/equipo (F11).
@@ -179,7 +180,7 @@ El sistema de misiones sigue parcial: faltan ampliaciones de encargos especiales
 
 Se documenta la totalidad del reparto propuesto de granja, Ceniza y Sangre, reinos y Astra: **147 identidades**, 142 interlocutores/aliados y cinco figuras del lore. Son **19 núcleos habitados, 76 alojamientos y 142 ejemplos de encargos**. Los 24 IDs del pueblo actual se conservan; los 118 interlocutores nuevos y las escenas de las figuras narrativas siguen pendientes de implementación. Esta fase no cambia el runtime, el guardado ni el estado de aceptación de las capacidades.
 
-[REPARTO-COMPLETO.md](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Catalogo-tecnico-del-reparto) contiene todos los nombres, funciones y encargos. [PLAN-PUEBLOS-MUNDOS.md](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Plan-de-pueblos-y-mundos) contiene distribución, acceso, servicios, restauración, eventos y viviendas. [REPARTO-MUNDOS.json](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/3e661c2da15eee5ad13e07c898bf6ed016b426d2/juego/web/src/granja-v3/REPARTO-MUNDOS.json) registra IDs y conexiones para futura integración; no se importa automáticamente al motor. La planificación distingue canon recibido de propuestas, conserva los diez destinos de aventura y evita interpretar Nox como una ciudad de almas inocentes o Verdia como una mina de combate.
+[REPARTO-COMPLETO.md](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Catalogo-tecnico-del-reparto) contiene todos los nombres, funciones y encargos. [PLAN-PUEBLOS-MUNDOS.md](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Plan-de-pueblos-y-mundos) contiene distribución, acceso, servicios, restauración, eventos y viviendas. [REPARTO-MUNDOS.json](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/89f80a87fd3afe0090dbb2cc3a1298233c0d17ff/juego/web/src/granja-v3/REPARTO-MUNDOS.json) registra IDs y conexiones para futura integración; no se importa automáticamente al motor. La planificación distingue canon recibido de propuestas, conserva los diez destinos de aventura y evita interpretar Nox como una ciudad de almas inocentes o Verdia como una mina de combate.
 
 Comprobación de integridad: identidades y nombres únicos, población por núcleo/mundo, viviendas asignadas una vez, 24 IDs actuales preservados, 19 núcleos alcanzables en el grafo propuesto y diez destinos de aventura referenciados. Es evidencia de coherencia de contenido, no de jugabilidad implementada ni de rendimiento físico.
 
@@ -701,4 +702,4 @@ Separar tres comprobaciones: **funciona la regla**, **se puede usar desde la int
 Los nombres e historias de Celia, Aura, Lara, Verdia, Senda, Nox y el espacio se mantienen como material recibido o etiquetas provisionales. La tecnología debe admitir contenido narrativo posterior sin que esta auditoría invente canon, diálogos definitivos o relaciones no autorizadas.
 
 
-Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/3e661c2da15eee5ad13e07c898bf6ed016b426d2/juego/web/src/granja-v3/PLAN-MOTOR-COMPLETO.md). Esta página no certifica la versión de la APK instalada.
+Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/89f80a87fd3afe0090dbb2cc3a1298233c0d17ff/juego/web/src/granja-v3/PLAN-MOTOR-COMPLETO.md). Esta página no certifica la versión de la APK instalada.

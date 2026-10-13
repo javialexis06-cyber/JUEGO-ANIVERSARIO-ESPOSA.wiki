@@ -17,6 +17,7 @@ La documentación distingue el juego existente de los diseños. El estado de una
 | Cuadernos de mina K07 | Integrados: tres cuadernos, prospección y recetas alternativas | Ampliaciones del plan del motor |
 | Armas de granja | Siete familias, cuatro reguladores y dos cámaras; 16 destinos | Modelos y animación final; rendimiento físico |
 | Pesca con sedal | 26 especies, seis familias de movimiento, picada, tensión y captura recuperable | Animaciones de caña y pez; destreza y rendimiento en teléfonos |
+| Cercos y compañeros | Tres vallas sólidas, portón guardado y llamada con rutas de las cuatro familias | Navegación libre del ganado, reproducción, equipamiento y monturas fantásticas |
 | Astra ampliada | 28 lugares, 27 rutas, 178 habitantes, 93 domicilios, 217 contratos propios y 42 encargos de pueblos | Expansiones, cinemáticas y prueba física |
 | Producción Astra | 3.590 líneas, 3.581 tomas existentes, 23 músicas y contrato de producción | Sustitución de kits, animaciones de historia y mediciones físicas |
 | Sótano de terror y teléfono de crímenes | Ideas iniciales | Diseñar; no existen campañas completas jugables ni guiones cerrados |

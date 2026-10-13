@@ -2,6 +2,13 @@
 
 **Estado: contrato de integración del motor. Consultar las limitaciones del documento.**
 
+# Actualización de cercos y llamada · 12 de octubre de 2026
+
+[CERCOS-INTEGRACION.md](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Cercos) conecta portones, colisiones de vallas y llamada
+de compañeros dentro de la granja. El caballo camina por rutas y espera ante cercos cerrados.
+La llamada de montura y colisiones de portones colocables dejan de estar pendientes; el resto
+del documento conserva la entrega original del 9 de octubre y sus cifras de verificación.
+
 # Compañeros y monturas: integración en el motor existente
 
 Fase integrada el **9 de octubre de 2026**, sobre `granja-v3`, guardado V5. No inicia un motor nuevo. Este documento registra una fase funcional; no certifica paridad con Stardew Valley, Expanded o Automate.
@@ -82,4 +89,4 @@ Referencia para contrastar los roles de ganado, mascotas y caballo: [Animales](h
 Los encargos de construcción por jornadas se integraron después de esta fase; ver [CARPINTERIA-INTEGRACION.md](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Carpinteria). Los establos nuevos ya utilizan el ciclo de encargo/emplazamiento/obra.
 
 
-Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/3e661c2da15eee5ad13e07c898bf6ed016b426d2/juego/web/src/granja-v3/COMPANIA-INTEGRACION.md). Esta página no certifica la versión de la APK instalada.
+Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/89f80a87fd3afe0090dbb2cc3a1298233c0d17ff/juego/web/src/granja-v3/COMPANIA-INTEGRACION.md). Esta página no certifica la versión de la APK instalada.

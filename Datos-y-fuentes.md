@@ -2,10 +2,10 @@
 
 La wiki se exporta desde documentos y catálogos estructurados; no carga estos datos automáticamente en el juego.
 
-- Documentación remota de juegos: [3e661c2](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/tree/3e661c2da15eee5ad13e07c898bf6ed016b426d2), rama `claude/supermarket-mania-minigame-xn2it8`.
+- Documentación remota de juegos: [89f80a8](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/tree/89f80a87fd3afe0090dbb2cc3a1298233c0d17ff), rama `claude/supermarket-mania-minigame-xn2it8`.
 - Show: [ab7d01a](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/tree/ab7d01a9ff836b529526b33a54c06e7b50bf14ab), rama `trabajo/show`, pendiente de integración.
-- Biblia Astra: [`docs/narrativa`](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/tree/3e661c2da15eee5ad13e07c898bf6ed016b426d2/docs/narrativa), incorporada a la revisión del juego; base parcial de regiones, presencia, expedientes y reproducción de escenas integrada.
-- Base Astra, cuadernos K07 y armas: código integrado en la revisión `3e661c2`; el motor completo y los efectos especializados de premios siguen en desarrollo; Campaña incorpora 36 contratos principales.
+- Biblia Astra: [`docs/narrativa`](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/tree/89f80a87fd3afe0090dbb2cc3a1298233c0d17ff/docs/narrativa), incorporada a la revisión del juego; base parcial de regiones, presencia, expedientes y reproducción de escenas integrada.
+- Base Astra, cuadernos K07 y armas: código integrado en la revisión `89f80a8`; el motor completo y los efectos especializados de premios siguen en desarrollo; Campaña incorpora 36 contratos principales.
 
 Para actualizar se usa `docs/wiki/generar.py` desde el repositorio del juego, con una revisión remota explícita y un checkout separado de la wiki. El exportador no hace commits ni pushes. Los NPC usan IDs estables y cada misión enlaza la recompensa de su catálogo.
 

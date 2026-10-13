@@ -1,6 +1,6 @@
 # Granja Cine
 
-**Estado: prólogo y 10 tomas de voz integrados por el frente visual; música propia pendiente.** El motor pausa las acciones del valle durante la película; una sesión de pesca activa exige recoger o cancelar antes de verla.
+**Estado: prólogo integrado y 389 tomas de cine declaradas por el frente visual; otras películas en producción.** El motor pausa las acciones del valle durante la película; una sesión de pesca activa exige recoger o cancelar antes de verla.
 
 # El cine de la granja
 
@@ -50,14 +50,89 @@ Mitología: `docs/mitologia.md` (Celia, las Diosas Hermanas y el Santuario Prote
   líneas. Las diosas pasan por un procesado celestial «suave» con ffmpeg (eco corto y discreto, un coro que casi no se
   nota y un poquito de brillo arriba); el narrador, por una sala cálida. Salen a `public/audio/cine/` y se declaran con su duración en
   `public/granja/cine/medios.json` (aparte de `granja/astra/medios.json`, que su script reescribe entero).
-- Música: `cine-prologo-cosmos` y `cine-prologo-valle` en `musica-guion/guion.mjs` (orquesta celestial con coro sin
-  letra, arpa y celesta; piano y flauta al amanecer). Mientras no existan suenan M12 («Heaven Theme Loop») y M13
-  («First Light Particles») de la granja.
+- Música: el prólogo usa M12 («Heaven Theme Loop») en el cosmos y M13 («First Light Particles») en el valle, CC0, de
+  la granja; a Él le gustaron y se quedan. Debajo de una voz la música baja a 0,3 (no a 0,18) para seguir
+  oyéndola.
 - **Hecho (12 de octubre de 2026)**: las 10 voces del prólogo. Reparto: narrador Josué Maya (el de la granja), Celia
-  «Alejandra» (joven y dulce), Aura «Valentina» (cálida y luminosa), Lara «Esperanza» (colombiana, serena). Falta la
-  música propia: `SOLO=granja node scripts/musica-ia.mjs` (mientras tanto suenan M12 y M13).
+  «Alejandra» (joven y dulce), Aura «Valentina» (cálida y luminosa), Lara «Esperanza» (colombiana, serena).
 
-Música propia del cine pendiente; se conservan M12 y M13. Esta exportación no ejecuta generación de medios. Las demás películas de la campaña continúan en planificación.
+## Las películas que faltan (las 14 cinemáticas de la campaña)
+
+Cada una sale al cerrar su contrato (`CINEMATICAS_ASTRA` en `astra.ts`). Hoy se juegan como escena de subtítulos con
+voz; falta hacerlas película con este motor, como el prólogo. Los guiones (planos, duración, sonido y líneas) están en
+`docs/narrativa/02-campana.md` (C01–C10) y `docs/narrativa/10-figuras-y-escenas.md` (C11–C14); las voces ya están
+generadas (`public/granja/astra/medios.json`) y la música, asignada (`MUSICA_ESCENAS_ASTRA`).
+
+| | Escena | Sale en | Duración | Voces | Música | Película |
+|---|---|---|---|---|---|---|
+| C01 | Dos surcos | P01 | 70–90 s | 12 | M01 (CC0) | falta |
+| C02 | La campana y la mesa | P03 | 100–120 s | 13 | M10 (compuesta) | falta |
+| C03 | La firma | P05 | 120–150 s | 13 | M09 (CC0) | falta |
+| C04 | La copa | P09 | 150–180 s | 16 | M11 (compuesta) | falta |
+| C05 | Una mañana que no basta | P10 | 90–110 s | 10 | M08 (CC0) | falta |
+| C06 | La casa de Elián | P15 | 150–180 s | 16 | M14 (compuesta) | falta |
+| C07 | El tratado | P21 | 120–150 s | 12 | M21 (compuesta) | falta |
+| C08 | El ceramista | P22 | 110–140 s | 13 | M22 (compuesta) | falta |
+| C09 | Una estrella sin dueño | P23 | 150–180 s | 14 | M19 (compuesta) | falta |
+| C10 | La parcela de mañana | P24 | 80–100 s | 11 | M20 (compuesta) | falta |
+| C11 | El agua que escucha | F01 | 2–3 min | 20 | M23 (CC0) | falta |
+| C12 | El día posterior al nacimiento | F04 | 3 min | 21 | M23 (CC0) | falta |
+| C13 | El precio de una alianza | F06 | 3 min | 20 | M23 (CC0) | falta |
+| C14 | La cuenta que ya no se cierra sola | F12 | 3–4 min | 20 | M23 (CC0) | falta |
+
+## Las películas del Acto I (12-13 de octubre de 2026)
+
+`src/granja-v3/cine-acto1.ts`, con su catálogo en `cine-catalogo.ts` (`PELICULAS[id]`, se cargan solo al verlas):
+
+| Id | Película | Escenario | Cómo se ve en el juego |
+|---|---|---|---|
+| C01 | Dos surcos | la granja de la tarde (dos surcos, cabaña, pozo, cerca) | botón «Ver C01» de la campaña (`accionAstra` → `verPelicula`) |
+| C11 | El agua que escucha (con la entrada de Fuatia) | la granja con el canal | «Ver C11» |
+| C02 | La campana y la mesa | la plaza del Pueblo del Sol, de tarde | «Ver C02» |
+| C03 | La firma | el archivo (cuarto con bibliotecas) | «Ver C03» |
+| SC0 | La Noche Eterna | terraza del castillo, la casa de noche y el altar de Lara | `__granjaV3.pelicula('SC0')` (falta llevarla al mapa de la Noche de Sangre y Ceniza) |
+| SC1 | Las Afueras | el cementerio hundido, la grieta y el grifo | `__granjaV3.pelicula('SC1')` (ídem) |
+| ELI | El brote que puede esperar | la plaza en la Fiesta del Despertar Dorado | `__granjaV3.pelicula('ELI')` (falta dispararla al cerrar la misión de Eliana) |
+
+Al terminar una película de la campaña, su escena queda leída (no se repiten los subtítulos). Las líneas de las 14
+cinemáticas salen de `granja/astra/produccion.json` con `node scripts/granja-v3/lineas-cinematicas.mjs`
+(`cine-lineas-campana.ts`); sus voces ya existían y `voces-cine.mjs` las declara en `granja/cine/medios.json` con su
+duración. Las líneas nuevas (Sangre y Ceniza, secundarias, el Altar, la boda, los lugares) están en
+`cine-lineas-historia.ts` y `cine-lineas-lugares.ts`, todas con voz.
+
+**La caja de herramientas** (`cine-kit.ts`): cielos por hora (día, tarde, atardecer, noche, noche roja) con estrellas,
+suelo con lomas, luces con sombras, luz que titila, fogata, motas (ceniza, polen, escarcha), la Constelación de los
+Amantes, `poner` (una pieza de un kit de Blender parada en el piso) y **la dirección automática de diálogos**
+(`tomasDialogo`): para cada línea escoge plano medio, sobre el hombro, de dos o general, sin meter la cámara en un
+obstáculo ni detrás de alguien, del lado del público (`audiencia`), dentro del cuarto en interiores (`dentro`), y con
+los muebles bajos (`bajos`) que se pueden mirar por encima. `actuarDialogo` mueve boca y manos del que habla y hace que
+los demás lo miren.
+
+**Actores** (`cine-actores.ts`): además de Él, Ella y las diosas, `actorDiosa('fuatia')` (vestido de los cuatro
+elementos), `actorVecino(id)` (cualquier habitante con su ropa; `sin` quita el sombrero o lo de la cara) y
+`actorVestido` (el Conde antes del pacto, la ropa de boda…).
+
+**Pruebas**: `node scripts/_cine.mjs <id> <carpeta> tomas` (con el servidor de pruebas en 5176) saca una foto por toma;
+`scripts/_peli_juego.mjs` la reproduce dentro de la granja.
+
+## Las películas del Acto II (13 de octubre de 2026)
+
+`src/granja-v3/cine-acto2.ts`:
+
+| Id | Película | Escenario | Cómo se ve |
+|---|---|---|---|
+| SC2 | El fuego bajo la piedra (Misterio 1: el mural, Aura y Lara ven apagarse un mundo, Vael'Thor) | la mina de los dragones (bioma de minas, La Cría, dragones) | Sangre: puerta del Subsuelo |
+| T03 | La cría que no quiere hablar | el corral al atardecer (granero, cría de unicornio, Fuatia) | al cerrar la historia T03 |
+| SC3 | El Santuario roto (Misterio 2: las prisiones de Vael'Thor) | la abadía en llamas, monjes rezándole a otro | Sangre: puerta del Santuario |
+| C04 | La copa (con el Misterio 3, el Lazo Primordial) | la terraza del trono, la grieta, Nath'Gora detrás, Lara se lleva al Conde | «Ver C04» en la granja y la puerta de la Corte en Sangre (es la misma película) |
+| C05 | Una mañana que no basta | el patio de Vigilia (camillas, la sopa) | «Ver C05» |
+| SC4 | El descenso («Todavía no») | el abismo de Astra, una estrella muerta | Sangre: justo después de La copa |
+
+Actores nuevos: `actorNathGora()` y `actorVaelThor()` (armados con el clóset; los modelos propios siguen pendientes).
+Las presentaciones de lugares viven en `postal.ts` (cámara del juego, franjas, nombre y narrador), se disparan al
+llegar a un lugar nuevo (`vigilarLugar` en `main.ts`) y se recuerdan en el teléfono (`granja-postales-vistas`).
+
+Esta exportación no ejecuta generación de medios. Las tomas y músicas declaradas no implican que todas las películas estén animadas; consultar el estado del documento.
 
 
-Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/3e661c2da15eee5ad13e07c898bf6ed016b426d2/docs/sistemas/cine-granja.md). Esta página no certifica la versión de la APK instalada.
+Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/89f80a87fd3afe0090dbb2cc3a1298233c0d17ff/docs/sistemas/cine-granja.md). Esta página no certifica la versión de la APK instalada.
