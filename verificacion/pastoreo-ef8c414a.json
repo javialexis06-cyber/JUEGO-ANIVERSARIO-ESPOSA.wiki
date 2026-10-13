@@ -186,14 +186,65 @@
   "publicacion": {
     "instaladorAnteriorVerificado": "apk-219",
     "shaAnterior": "d4b3eeeb1b4ce61e495a8d975e52505787d5deec",
-    "requiereCompilacionPosterior": true,
+    "requiereCompilacionPosterior": false,
     "shaPublicado": "ef8c414aa43907ceb7fe3630f41d2b17260ed6d3",
     "intentoCompilacion": {
       "rama": "work",
       "http": 422,
       "mensaje": "Actions has been disabled for this user",
-      "estado": "Pendiente de compilación manual"
-    }
+      "estado": "Resuelto mediante ejecución manual verificada"
+    },
+    "compilacionVerificada": {
+      "sha": "ef8c414aa43907ceb7fe3630f41d2b17260ed6d3",
+      "workflow": 38409233898,
+      "tag": "apk-220",
+      "conclusion": "success",
+      "jobs": [
+        {
+          "nombre": "apk",
+          "conclusion": "success"
+        },
+        {
+          "nombre": "exe",
+          "conclusion": "success"
+        },
+        {
+          "nombre": "apk-amigos",
+          "conclusion": "success"
+        },
+        {
+          "nombre": "exe-amigos",
+          "conclusion": "success"
+        }
+      ],
+      "archivos": [
+        {
+          "nombre": "NuestroHogar.apk",
+          "bytes": 263384937,
+          "http": 200,
+          "url": "https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/releases/download/apk-220/NuestroHogar.apk"
+        },
+        {
+          "nombre": "NuestroHogar.exe",
+          "bytes": 346238489,
+          "http": 200,
+          "url": "https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/releases/download/apk-220/NuestroHogar.exe"
+        },
+        {
+          "nombre": "NuestroHogar-Amigos.apk",
+          "bytes": 91763914,
+          "http": 200,
+          "url": "https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/releases/download/apk-220/NuestroHogar-Amigos.apk"
+        },
+        {
+          "nombre": "NuestroHogar-Amigos.exe",
+          "bytes": 183246146,
+          "http": 200,
+          "url": "https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/releases/download/apk-220/NuestroHogar-Amigos.exe"
+        }
+      ]
+    },
+    "fechaVerificacion": "2026-10-13"
   },
   "limites": [
     "Partidas, hora, recinto y posiciones de aproximación preparados; no certifica una campaña desde cero.",

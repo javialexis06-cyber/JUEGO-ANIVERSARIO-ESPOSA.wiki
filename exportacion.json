@@ -32,7 +32,7 @@
     "Colecciones-del-museo": "15e25d8b985cb15c46ba326a24d0989002a75c8016c13a97e7f8a1b6ff5c01e8",
     "Confluencia-y-recursos": "2ff959c6a12b7694d929c4399408e52ca7a7abf287aa59e6561e4edfad043829",
     "Dados": "7bf4c58408baa98b335b419a250186929da2c33ed9d238741c9729f3d2d0a15e",
-    "Datos-y-fuentes": "638c604903bd371418e41045596f8f8b5424fcc51462827bf378235569a3f6b0",
+    "Datos-y-fuentes": "67613e7a6bd00925803c0d80728650146345d230da095eafbf44f173e05d8506",
     "El-Show-de-Nosotros": "50ef1422497870ac50dbe4cab9111364513627551f18861bc2269ede3661aab6",
     "Enlace-nave_ensayo": "5e3dd93f599b1b11627780c273cccbadfc646f1d02d9b9da83ecaaa1829fb2e3",
     "Enlace-paso_nox": "6de2731ba62acc81dbaa4b7ad9d2a1702be817aea7b892710d517685fc7aa92d",
@@ -61,7 +61,7 @@
     "Granja-Ganaderia": "c5a3a8c0af7b4b6743868b8d42177db64beb7b176d7d3d005189e6e34ab77a01",
     "Granja-Habilidades": "2d2ed08ab502576ae44ea6a2741a5ec3b7a84f9134e093cf40e5f7ed9ed9707c",
     "Granja-Narrativa": "a6942b6ddfb3c9da620092d6f89f1f77e36959fd5e639230b68e40e0ac54e44a",
-    "Granja-Pastoreo": "c750d494ac6f5132f4c0e45492b0f8bd4c6dd1855b824536b750fd3ed3971212",
+    "Granja-Pastoreo": "5ead43c3637dee4ddcb8bd0a387098ad1aeb57cca42e45eec3d91e32580bb6eb",
     "Granja-Pesca": "789dbd4215a9240f56e3704b3878b693493ea621e7790f9eddda2f85bb192cfa",
     "Granja-Premios-Integracion": "cf5b5eca6c26825466be0b656692fb698afbd4de20828a0dbeaaea064492dbbd",
     "Granja-Pueblo": "e4d546accce6e24df8225fda8bb6b9af65540acb60753cb50bad19797bab562c",
@@ -885,6 +885,55 @@
   },
   "compilacion_pastoreo": {
     "sha": "ef8c414aa43907ceb7fe3630f41d2b17260ed6d3",
-    "estado": "Pendiente de ejecución manual"
+    "workflow": 38409233898,
+    "tag": "apk-220",
+    "conclusion": "success",
+    "jobs": [
+      {
+        "nombre": "apk",
+        "conclusion": "success"
+      },
+      {
+        "nombre": "exe",
+        "conclusion": "success"
+      },
+      {
+        "nombre": "apk-amigos",
+        "conclusion": "success"
+      },
+      {
+        "nombre": "exe-amigos",
+        "conclusion": "success"
+      }
+    ],
+    "archivos": [
+      {
+        "nombre": "NuestroHogar.apk",
+        "bytes": 263384937,
+        "http": 200,
+        "url": "https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/releases/download/apk-220/NuestroHogar.apk"
+      },
+      {
+        "nombre": "NuestroHogar.exe",
+        "bytes": 346238489,
+        "http": 200,
+        "url": "https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/releases/download/apk-220/NuestroHogar.exe"
+      },
+      {
+        "nombre": "NuestroHogar-Amigos.apk",
+        "bytes": 91763914,
+        "http": 200,
+        "url": "https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/releases/download/apk-220/NuestroHogar-Amigos.apk"
+      },
+      {
+        "nombre": "NuestroHogar-Amigos.exe",
+        "bytes": 183246146,
+        "http": 200,
+        "url": "https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/releases/download/apk-220/NuestroHogar-Amigos.exe"
+      }
+    ],
+    "estado": "Instaladores verificados",
+    "fecha": "2026-10-13",
+    "zonaHoraria": "America/Bogota"
   }
 }

@@ -4,7 +4,10 @@
 
 El bloque está publicado en [`work` y la rama del juego](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/commit/ef8c414aa43907ceb7fe3630f41d2b17260ed6d3), revisión `ef8c414a`. Pasó 48 suites, 20 comprobaciones específicas de lógica, 25 comprobaciones de navegador y las dos compilaciones. Los recorridos, métricas y límites están en el contrato de abajo.
 
-**Instalador nuevo pendiente:** GitHub rechazó iniciar la compilación desde esta credencial con HTTP 422: `Actions has been disabled for this user`. Se solicitó ejecutar [APK Android](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/actions/workflows/apk.yml) manualmente desde `work`. La versión 219 comprobada anteriormente contiene las puertas, los mostradores, los mapas y sus optimizaciones; todavía no contiene este pastoreo.
+**Instaladores 220 verificados:** la ejecución manual [38409233898](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/actions/runs/38409233898) compiló exactamente `ef8c414aa43907ceb7fe3630f41d2b17260ed6d3`. Los cuatro trabajos terminaron correctamente y las cuatro descargas respondieron HTTP 200. Esta entrega incluye el pastoreo; la 219 conserva el bloque anterior de puertas, mostradores, mapas y optimizaciones.
+
+- [Windows](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/releases/download/apk-220/NuestroHogar.exe) y [Android](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/releases/download/apk-220/NuestroHogar.apk).
+- Amigos: [Windows](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/releases/download/apk-220/NuestroHogar-Amigos.exe) y [Android](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/releases/download/apk-220/NuestroHogar-Amigos.apk).
 
 [Evidencia de este bloque](https://raw.githubusercontent.com/wiki/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/verificacion/pastoreo-ef8c414a.json). Estado registrado el 13 de octubre de 2026 (Colombia).
 
