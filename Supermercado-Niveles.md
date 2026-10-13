@@ -145,4 +145,4 @@ El local crece al abrirse el primer día de este tamaño (pasando la meta del d�
 | 100 | Gran final | 47 / 70 | 5 |  | Meta: vender 685 / 1025 monedas | Meta experta: vender 1085 / 1620 monedas | 85 % de clientes felices / 7 combos en pareja | 94 / 140 clientes · Vender 1675 monedas con máximo 11 clientes perdidos / Vender 2495 monedas con máximo 17 clientes perdidos |
 
 
-Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/ea800a8784689775eab670be589f51a2483a518c/docs/sistemas/niveles.md). Esta página no certifica la versión de la APK instalada.
+Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/d4b3eeeb1b4ce61e495a8d975e52505787d5deec/docs/sistemas/niveles.md). Esta página no certifica la versión de la APK instalada.

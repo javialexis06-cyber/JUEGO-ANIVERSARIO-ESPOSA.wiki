@@ -1,5 +1,22 @@
 # Granja Fluidez
 
+## Publicación comprobada: versión 219
+
+La compilación manual [APK Android 219](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/actions/runs/38342948353) terminó con sus cuatro trabajos correctos. Corresponde exactamente al commit [d4b3eeeb](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/commit/d4b3eeeb1b4ce61e495a8d975e52505787d5deec), que incluye el bloque del motor y los modelos de Claude integrados hasta esa revisión. Las cuatro descargas respondieron HTTP 200 y tienen contenido.
+
+- [NuestroHogar.apk](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/releases/download/apk-219/NuestroHogar.apk)
+- [NuestroHogar.exe](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/releases/download/apk-219/NuestroHogar.exe)
+- [NuestroHogar-Amigos.apk](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/releases/download/apk-219/NuestroHogar-Amigos.apk)
+- [NuestroHogar-Amigos.exe](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/releases/download/apk-219/NuestroHogar-Amigos.exe)
+
+El bloque pasó 47 suites del motor y 42 comprobaciones de navegador, con el alcance y los escenarios preparados descritos más abajo. Después de integrar los modelos de refugios y cercas se repitieron las pruebas correspondientes. Sobre el código exacto de la versión 219 se volvió a compilar el juego y se repitió el recorrido general de seis comprobaciones con WebGL y fotos activos: casa, teclado, correo, inventario, retorno por la puerta y recarga, sin errores ni recursos fallidos. Ambas versiones también compilaron en GitHub al producir los instaladores.
+
+De las 18 fuentes registradas en la prueba base, 17 permanecen iguales. `vista.ts` recibió los modelos de cercas, pérgola y guardián; conserva la selección del portón abierto o cerrado. Las métricas de rendimiento inferiores pertenecen a la prueba base indicada y no constituyen una medición nueva de los modelos posteriores ni de un computador físico.
+
+La navegación libre del ganado, la reproducción y el equipo de compañeros y las monturas fantásticas siguen pendientes. Esta publicación no declara terminado todo el motor.
+
+Comprobación registrada: `2026-10-13 America/Bogota (fecha del cliente)` (Colombia). [Evidencia de publicación y recorrido](https://raw.githubusercontent.com/wiki/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/verificacion/fluidez-publicacion219.json).
+
 **Estado: contrato de integración del motor. Consultar las limitaciones del documento.**
 
 # Puertas, mostradores, mapas y rendimiento
@@ -87,11 +104,20 @@ completo, de 8,5 a 3,5 ms. El dibujo pasa de 408 a 351 llamadas, con aproximadam
 más de triángulos por agrupación. La sincronización forzada mide 3,1 ms frente a 1,8 ms;
 la selección evita ese trabajo. Son mediciones del contenedor, no FPS físicos.
 
-Evidencia y límites: [FLUIDEZ-VERIFICACION.json](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/ea800a8784689775eab670be589f51a2483a518c/juego/web/src/granja-v3/FLUIDEZ-VERIFICACION.json).
+Evidencia y límites: [FLUIDEZ-VERIFICACION.json](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/d4b3eeeb1b4ce61e495a8d975e52505787d5deec/juego/web/src/granja-v3/FLUIDEZ-VERIFICACION.json).
 
 Los nuevos modelos de Claude de `dce94b06` (herramientas, monstruos, vetas, invernadero y envíos)
 se incorporaron antes de repetir regresión, ambos builds y los recorridos de navegador.
 La comparación de dibujo incluye también esos modelos nuevos; no los revierte para reducir el conteo.
 
+Se incorporan después los iconos de Blender de `ad5a6e80`; las 18 fuentes del motor y navegación
+comprobadas conservan su SHA256. Se repiten ambos builds y los diez pasos de tienda, puertas y
+mapas con esos iconos. La compilación por rama evita que los nuevos pushes del frente visual
+cancelen la verificación de instaladores de `work`.
 
-Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/ea800a8784689775eab670be589f51a2483a518c/juego/web/src/granja-v3/FLUIDEZ-INTEGRACION.md). Esta página no certifica la versión de la APK instalada.
+Los refugios de Blender de `7af0e4f5` se conservan. Tras integrarlos pasan ambos builds,
+el recorrido general con dibujo/fotos y los once casos de cercos y compañeros; las 18 fuentes
+del motor/navegación verificadas no cambian.
+
+
+Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/d4b3eeeb1b4ce61e495a8d975e52505787d5deec/juego/web/src/granja-v3/FLUIDEZ-INTEGRACION.md). Esta página no certifica la versión de la APK instalada.

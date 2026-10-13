@@ -180,4 +180,4 @@ aparato, volver a `./amigos.html`, el botón atrás).
   esperan a que las cosas pasen de verdad en vez de contar segundos fijos.
 
 
-Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/ea800a8784689775eab670be589f51a2483a518c/docs/sistemas/salas.md). Esta página no certifica la versión de la APK instalada.
+Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/d4b3eeeb1b4ce61e495a8d975e52505787d5deec/docs/sistemas/salas.md). Esta página no certifica la versión de la APK instalada.

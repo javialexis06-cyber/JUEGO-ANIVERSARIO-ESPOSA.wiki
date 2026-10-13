@@ -63,4 +63,4 @@ Referencia para contrastar el ciclo de servicios, obras y mejoras: [Carpintería
 La atención del Taller del Roble ahora respeta 09:00–17:00 y descansa los miércoles de la semana de la partida. Consultar [PUEBLO-INTEGRACION.md](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/wiki/Granja-Pueblo). Los contratos conservan sus plazos por noches; los días libres solo afectan la atención del mostrador.
 
 
-Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/ea800a8784689775eab670be589f51a2483a518c/juego/web/src/granja-v3/CARPINTERIA-INTEGRACION.md). Esta página no certifica la versión de la APK instalada.
+Fuente técnica: [documento de referencia](https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/blob/d4b3eeeb1b4ce61e495a8d975e52505787d5deec/juego/web/src/granja-v3/CARPINTERIA-INTEGRACION.md). Esta página no certifica la versión de la APK instalada.

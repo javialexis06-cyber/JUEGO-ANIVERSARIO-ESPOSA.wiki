@@ -1,0 +1,77 @@
+{
+  "fechaColombia": "2026-10-13 America/Bogota (fecha del cliente)",
+  "publicacion": {
+    "sha": "d4b3eeeb1b4ce61e495a8d975e52505787d5deec",
+    "workflow": 38342948353,
+    "tag": "apk-219",
+    "conclusion": "success",
+    "jobs": [
+      {
+        "nombre": "apk",
+        "conclusion": "success"
+      },
+      {
+        "nombre": "exe",
+        "conclusion": "success"
+      },
+      {
+        "nombre": "exe-amigos",
+        "conclusion": "success"
+      },
+      {
+        "nombre": "apk-amigos",
+        "conclusion": "success"
+      }
+    ],
+    "archivos": [
+      {
+        "nombre": "NuestroHogar.apk",
+        "bytes": 262371008,
+        "http": 200,
+        "url": "https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/releases/download/apk-219/NuestroHogar.apk"
+      },
+      {
+        "nombre": "NuestroHogar.exe",
+        "bytes": 345073545,
+        "http": 200,
+        "url": "https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/releases/download/apk-219/NuestroHogar.exe"
+      },
+      {
+        "nombre": "NuestroHogar-Amigos.apk",
+        "bytes": 91761646,
+        "http": 200,
+        "url": "https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/releases/download/apk-219/NuestroHogar-Amigos.apk"
+      },
+      {
+        "nombre": "NuestroHogar-Amigos.exe",
+        "bytes": 183244372,
+        "http": 200,
+        "url": "https://github.com/javialexis06-cyber/JUEGO-ANIVERSARIO-ESPOSA/releases/download/apk-219/NuestroHogar-Amigos.exe"
+      }
+    ]
+  },
+  "recorridoExactaVersion": {
+    "checks": [
+      "Botón de la casa abre la granja V5 sobre el build actual",
+      "Teclado mueve al personaje compartido actual",
+      "Mouse abre el buzón y conserva lectura",
+      "Inventario actual accesible en horizontal",
+      "Puertas de granja → casa real → granja conservan posición, inventario y jornada",
+      "Recarga conserva progreso y viewport horizontal sin desbordamiento"
+    ],
+    "errors": [],
+    "bad": [],
+    "viewport": [
+      844,
+      390
+    ],
+    "escenariosPreparados": "Cuarto habilitado, avatar posicionado y sesión local de casa preparada en contexto nuevo aislado.",
+    "dispositivosFisicos": []
+  },
+  "pruebaBase": {
+    "suitesMotor": 47,
+    "checksNavegador": 42,
+    "detalle": "juego/web/src/granja-v3/FLUIDEZ-VERIFICACION.json",
+    "metricasFisicas": false
+  }
+}
